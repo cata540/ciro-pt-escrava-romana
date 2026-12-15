@@ -78,7 +78,7 @@ const ESCENAS = {
   s10_rufo_canto: 'inside a humble Roman slave cabin at night, a strong but gentle-faced enslaved man sitting alone in the far corner away from a young woman, both looking down, sad resigned expressions, single oil lamp casting long shadows',
 
   // --- Escena 12: primeiro filho, registro ---
-  s12_parto_registro: 'inside a Roman slave cabin, a midwife holding up a newborn baby toward lamp light to check its sex, a stern woman overseer sitting nearby with a ledger notebook on her knees writing, the young mother watching anxiously from a straw bed',
+  s12_parto_registro: 'historical comic illustration: inside a Roman slave cabin, a midwife gently cradling a swaddled newborn baby wrapped in cloth near lamp light, a stern woman overseer sitting nearby with a wax tablet on her knees scratching a few simple tally notches (no readable letters or paper documents), the young mother watching anxiously from a straw bed, flat cel-shaded comic style',
 
   // --- Escena 13: Saturnais ---
   s13_saturnais: 'Roman villa courtyard during the Saturnalia festival at night, torches lit, enslaved people and the villa owner drinking wine together and playing dice, a thin Roman man in fine tunic smiling and raising a cup, temporary festive atmosphere amid humble surroundings',
