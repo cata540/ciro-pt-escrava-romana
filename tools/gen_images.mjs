@@ -60,7 +60,7 @@ const ESCENAS = {
 
   // --- Escena 5: mercado de escravos ---
   s05_feitor_tabua: 'a stern Roman farm overseer (vilicus) walking past slave cabins holding a wax tablet, counting and writing, a young enslaved woman standing by a doorway watching him nervously, dusty courtyard',
-  s05_mercado_estrado: 'ancient Roman slave market at Puteoli: a young woman standing on a raised wooden platform, oiled skin visible, a wooden sign with text hanging from her neck, several Roman men inspecting other slaves nearby, busy market square background',
+  s05_mercado_estrado: 'ancient Roman slave market at Puteoli: a young woman in a modest plain tunic standing on a raised wooden platform, a blank wooden sign with no text hanging from her neck (do not render any letters or words on it), several Roman men inspecting other slaves nearby, busy market square background',
   s05_publio_compra: 'close-up ancient Roman slave market: a thin man in a fine wool tunic inspecting the teeth of a young enslaved woman on an auction platform, counting coins into another man\'s hand, transactional cold expression',
 
   // --- Escena 6: nova propriedade, villa, cozinha ---
@@ -104,7 +104,7 @@ const ESCENAS = {
   s02_mae_trabalho: 'outdoor scene at a Roman farm: a young enslaved mother with a simple braid teaching her small daughter to grind grain with a hand quern, warm afternoon light, humble rural setting',
   s09_rufo_rosto: "close-up portrait of a strong enslaved Roman man in his thirties, downcast eyes, solemn resigned expression, dim oil lamp light, shallow depth of field",
   s10_rufo_rosto2: `close-up portrait: ${PROTAGONISTA}, young, sitting alone at night, resigned sad expression lit by a single oil lamp, looking down at her hands`,
-  s12_parteira_maos: "close-up of an elderly midwife's hands writing on a wax tablet ledger by lamp light, a swaddled newborn baby blurred in the background, warm interior light",
+  s12_parteira_maos: "close-up of an elderly midwife's hands scratching simple tally notches (no readable letters or words) onto a wax tablet by lamp light, a swaddled newborn baby blurred in the background, warm interior light",
   s13_saturnais_dados: 'close-up of enslaved Roman people playing dice and laughing by torchlight during the Saturnalia festival, wine cups on a wooden table, festive warm atmosphere',
   s14_flavia_criancas: 'a confident young Roman enslaved woman surrounded by three small children clinging to her tunic, standing outside a humble cabin, warm late afternoon light, protective expression',
   s17_publio_reacao: "close-up of a thin Roman man in a fine wool tunic (villa owner), surprised and slightly uneasy expression, other enslaved people blurred watching in the background, villa courtyard",
@@ -120,7 +120,7 @@ const ESCENAS = {
   s19_padarias_cestas: 'close-up of wicker baskets filled with fresh bread loaves on a Roman market stall counter, warm golden hour light, bustling market sounds implied by motion blur of passersby',
 
   // --- Cuarta ronda: una imagen por cada momento narrado concreto (cero repetición, pedido explícito del usuario) ---
-  s01_registro_livro: 'close-up of a wax tablet ledger page with tally marks next to clay amphorae and goats in a dim Roman storeroom, farm accounting record, warm lamp light',
+  s01_registro_livro: 'close-up of a wax tablet ledger page with simple scratched tally marks and lines (no real readable letters or words, just counting notches) next to clay amphorae and goats in a dim Roman storeroom, farm accounting record, warm lamp light',
   s02_pai_moinho: 'a distant enslaved man working at a Roman grain mill, seen from behind, partially obscured by shadow, anonymous and mysterious, dim warm interior light',
   s03_abraco_mae: "a Roman enslaved mother embracing her young daughter tightly at night outside a humble cabin, intense protective expression, moonlit warm light",
   s04_esteira_esconde: 'close-up of a small child\'s hand hiding a carved wooden toy horse under a straw sleeping mat, intimate warm firelight, secretive gesture',
@@ -138,7 +138,7 @@ const ESCENAS = {
   s10_mulher_antes: 'a faded ghostly memory-style image of a different young enslaved woman surrounded by three small children, desaturated warm sepia tones, as if recalled from memory',
   s10_vendida: 'a one-horse cart departing a Roman villa at dusk with a solitary enslaved woman looking back one last time, somber muted colors, distant figures',
   s12_bebe_lamparina: "close-up of a newborn baby held up toward oil lamp light by a midwife's hands, soft warm glow, intimate birth moment",
-  s12_contagem_dedos: "close-up of a stern woman's hand writing tally marks in a small notebook by candlelight, dim Roman villa cabin interior",
+  s12_contagem_dedos: "close-up of a stern woman's hand scratching simple counting notches (no readable letters or words) in a small notebook by candlelight, dim Roman villa cabin interior",
   s13_crianca_levada: 'a woman\'s arms reluctantly handing an eight-month-old baby to another caretaker woman outside a row of Roman slave cabins, bittersweet quiet expression, warm afternoon light',
   s13_publio_brinda: 'a thin Roman man in a fine tunic raising a wine cup in a toast toward enslaved people by torchlight, Saturnalia festival warm mood',
   s14_segunda_filha: 'an elderly enslaved Roman woman midwife, plain brown tunic, handing a swaddled baby girl to a tired young enslaved mother lying on a straw mat in a humble cabin, muted resigned mood, dim oil lamp light, no religious symbolism',
@@ -148,7 +148,7 @@ const ESCENAS = {
   s17_feitor_busca: 'a Roman overseer walking briskly across a villa courtyard to summon the villa owner, urgent posture, late afternoon warm light',
   s17_mulheres_olhando: 'a group of enslaved Roman women standing at a distance watching a tense negotiation unfold in a villa courtyard, warm late light, onlooker tension',
   s18_magistrado_vara: 'a Roman magistrate in a toga touching a ceremonial rod to the shoulder of a kneeling woman in a columned forum, formal manumission ritual, solemn onlookers',
-  s18_formula_recitada: 'a Roman magistrate reciting from a scroll in a columned forum, onlookers in togas standing respectfully, formal solemn daylight atmosphere',
+  s18_formula_recitada: 'a Roman magistrate reciting from a scroll held far enough that no text is readable (do not render any letters) in a columned forum, onlookers in togas standing respectfully, formal solemn daylight atmosphere',
   s18_imposto_moedas: 'close-up of coins being counted out and handed to a Roman tax official at a forum counting table, resigned tired expression, formal setting',
   s18_filhos_ficam: 'a woman looking back with grief at four children standing together outside a villa gate, somber farewell, warm fading afternoon light',
   s19_tres_paes: 'close-up of three fresh bread loaves being handed across a Roman market stall counter, warm hands exchanging goods, golden hour light',
