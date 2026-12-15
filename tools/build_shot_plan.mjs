@@ -123,26 +123,16 @@ for (const sc of scenes) {
   }
   const imgAssets = assets.filter((a) => a.startsWith('img:')).map((a) => a.split(':')[1]);
   if (imgAssets.length === 0) imgAssets.push('s01_fazenda');
-  // baraja la lista de imágenes de la escena para no repetir ninguna hasta agotarlas todas (round-robin sin orden fijo)
-  const pool = [...imgAssets];
-  for (let i = pool.length - 1; i > 0; i--) {
-    const j = (i * 2654435761) % (i + 1); // shuffle determinista (reproducible)
-    [pool[i], pool[j < 0 ? -j : j]] = [pool[j < 0 ? -j : j], pool[i]];
-  }
-  let pi = 0;
-  const nextImg = () => {
-    if (pi >= pool.length) pi = 0; // solo se repite tras usar TODAS las imágenes de la escena
-    return pool[pi++];
-  };
-  while (t < sc.end - 0.05) {
-    const remain = sc.end - t;
-    const d = remain < MAX_SHOT * 1.4 ? remain : MIN_SHOT + (fi % 3) * 0.5;
-    const img = nextImg();
+  // CERO REPETICIÓN: cada imagen de la escena se usa EXACTAMENTE una vez, repartiendo entre todas
+  // el tiempo visual que le queda a la escena (nunca se cicla ni se repite ninguna).
+  const remainDur = sc.end - t;
+  const perImg = remainDur / imgAssets.length;
+  for (const img of imgAssets) {
     const focus = FOCI[fi % FOCI.length];
     const zoomFrom = 1.0 + 0.1 * (fi % 3);
     const zoomTo = zoomFrom + 0.1 + 0.03 * (fi % 2);
-    shots.push({kind: 'img', img, durSec: +Math.min(d, remain).toFixed(3), focus, zoomFrom: +zoomFrom.toFixed(2), zoomTo: +zoomTo.toFixed(2), startAt: +t.toFixed(3)});
-    t += Math.min(d, remain);
+    shots.push({kind: 'img', img, durSec: +perImg.toFixed(3), focus, zoomFrom: +zoomFrom.toFixed(2), zoomTo: +zoomTo.toFixed(2), startAt: +t.toFixed(3)});
+    t += perImg;
     fi++;
   }
   // etiquetas (bocadillos): cada frase de la escena que tenga una palabra clave (no solo la primera)
