@@ -16,19 +16,19 @@ const SCENE_ASSETS = {
   5: ['img:s05_feitor_tabua', 'img:s05_mercado_estrado', 'img:s05_publio_compra', 'img:s05_oleo_pele', 'img:s05_cartaz_pescoco', 'img:s05_moedas'],
   6: ['img:s06_vila_imensa', 'img:s06_cozinha', 'img:s06_tunica_limpa', 'img:s06_mulheres_olhar', 'img:s06_barriga_toque'],
   7: ['img:s07_ergastulum', 'img:s07_fila_acorrentada', 'img:s07_sino_amanhecer'],
-  8: ['img:s07_fila_acorrentada', 'img:s07_sino_amanhecer'],
+  8: ['img:s08_patio_amanhecer', 'img:s08_corrente_detalhe'],
   9: ['img:s09_contubernium', 'img:s09_rufo_rosto', 'img:s09_feitor_chama', 'img:s09_homem_olhos', 'img:s09_mesma_tenda', 'img:s09_columela_livro', 'img:s09_publio_le', 'img:s09_estabulo'],
   10: ['img:s10_rufo_canto', 'img:s10_rufo_rosto2', 'img:s10_mulher_antes', 'img:s10_vendida'],
-  11: ['img:s09_mesma_tenda', 'img:s10_rufo_rosto2'],
+  11: ['img:s11_porta_noite', 'img:s11_mulheres_silencio'],
   12: ['img:s12_parto_registro', 'img:s12_parteira_maos', 'img:s12_bebe_lamparina', 'img:s12_contagem_dedos'],
   13: ['video:s13_saturnais', 'img:s13_saturnais_dados', 'img:s13_crianca_levada', 'img:s13_publio_brinda'],
   14: ['img:s14_flavia', 'img:s14_flavia_criancas', 'img:s14_segunda_filha', 'img:s14_terceiro_morre'],
-  15: ['img:s14_flavia'],
+  15: ['img:s15_vinhas_tarde'],
   16: ['video:s16_rufo_mao', 'img:s16_rufo_partida', 'img:s16_vulcao_distante', 'img:s16_trave_cai', 'img:s16_mina_enxofre'],
   17: ['img:s17_exigencia', 'img:s17_publio_reacao', 'img:s17_feitor_busca', 'img:s17_mulheres_olhando'],
   18: ['img:s18_manumissao', 'img:s18_gorro_feltro', 'img:s18_magistrado_vara', 'img:s18_formula_recitada', 'img:s18_imposto_moedas', 'img:s18_filhos_ficam'],
   19: ['img:s19_reencontro', 'img:s19_bolsa_couro', 'img:s19_padarias_cestas', 'img:s19_tres_paes', 'img:s19_filho_recomprar', 'img:s19_calculo_preco'],
-  20: ['img:s19_reencontro'],
+  20: ['img:s20_despedida', 'img:s20_mercado_tarde'],
 };
 
 const FOCI = ['center', 'top', 'bottom', 'left', 'right'];

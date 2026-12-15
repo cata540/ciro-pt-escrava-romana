@@ -150,6 +150,14 @@ const ESCENAS = {
   s19_tres_paes: 'close-up of three fresh bread loaves being handed across a Roman market stall counter, warm hands exchanging goods, golden hour light',
   s19_filho_recomprar: 'a young Roman boy around seven years old standing near a market stall, looking toward his mother with a hopeful expression, warm late afternoon light',
   s19_calculo_preco: 'close-up of a middle-aged woman\'s face in quiet complicated contemplation behind a market stall counter, golden hour light, bittersweet expression',
+
+  // --- Quinta ronda: cero repetición absoluta (escenas 8, 11, 15, 20 ya no comparten imagen con su vecina) ---
+  s08_patio_amanhecer: 'wide shot of a Roman villa courtyard entrance at dawn, cold blue light, empty stone steps leading down into shadow, ominous quiet atmosphere',
+  s08_corrente_detalhe: 'close-up of rusted iron chain links against a damp stone wall, dim underground light, foreboding texture detail',
+  s11_porta_noite: 'a closed wooden cabin door at night lit by one distant torch, silent Roman villa courtyard, tense anticipation',
+  s11_mulheres_silencio: 'a group of enslaved Roman women sitting together in silence at dusk, avoiding eye contact, unspoken shared burden, muted warm light',
+  s15_vinhas_tarde: 'wide shot of endless Roman vineyard rows stretching to the horizon at late afternoon, golden light, isolated quiet beauty hiding harsh labor',
+  s20_mercado_tarde: 'wide shot of a bustling Roman marketplace at late afternoon, warm golden light, ordinary life continuing, bittersweet quiet mood',
 };
 
 const args = process.argv.slice(2);

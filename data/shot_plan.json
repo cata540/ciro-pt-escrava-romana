@@ -388,7 +388,7 @@
   },
   {
    "kind": "img",
-   "img": "s07_fila_acorrentada",
+   "img": "s08_patio_amanhecer",
    "durSec": 5.5,
    "focus": "center",
    "zoomFrom": 1,
@@ -397,7 +397,7 @@
   },
   {
    "kind": "img",
-   "img": "s07_sino_amanhecer",
+   "img": "s08_corrente_detalhe",
    "durSec": 5.518,
    "focus": "top",
    "zoomFrom": 1.1,
@@ -550,7 +550,7 @@
   },
   {
    "kind": "img",
-   "img": "s09_mesma_tenda",
+   "img": "s11_porta_noite",
    "durSec": 5.5,
    "focus": "center",
    "zoomFrom": 1,
@@ -559,7 +559,7 @@
   },
   {
    "kind": "img",
-   "img": "s10_rufo_rosto2",
+   "img": "s11_mulheres_silencio",
    "durSec": 6,
    "focus": "top",
    "zoomFrom": 1.1,
@@ -568,7 +568,7 @@
   },
   {
    "kind": "img",
-   "img": "s09_mesma_tenda",
+   "img": "s11_porta_noite",
    "durSec": 6.5,
    "focus": "bottom",
    "zoomFrom": 1.2,
@@ -577,7 +577,7 @@
   },
   {
    "kind": "img",
-   "img": "s10_rufo_rosto2",
+   "img": "s11_mulheres_silencio",
    "durSec": 3.331,
    "focus": "left",
    "zoomFrom": 1,
@@ -737,7 +737,7 @@
   },
   {
    "kind": "img",
-   "img": "s14_flavia",
+   "img": "s15_vinhas_tarde",
    "durSec": 8.491,
    "focus": "center",
    "zoomFrom": 1,
@@ -1005,7 +1005,7 @@
   },
   {
    "kind": "img",
-   "img": "s19_reencontro",
+   "img": "s20_despedida",
    "durSec": 9.167,
    "focus": "center",
    "zoomFrom": 1,
