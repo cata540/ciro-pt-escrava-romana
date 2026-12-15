@@ -103,7 +103,7 @@ for (let i = 0; i < scenes.length - 1; i++) {
 
 const shots = [];
 const labels = [];
-const MIN_SHOT = 5.5, MAX_SHOT = 7.0;
+const MIN_SHOT = 3.5, MAX_SHOT = 5.0;
 const LABEL_POSITIONS = ['top-left', 'top-right', 'bottom-left', 'top-center', 'bottom-right'];
 
 for (const sc of scenes) {
@@ -123,14 +123,19 @@ for (const sc of scenes) {
   }
   const imgAssets = assets.filter((a) => a.startsWith('img:')).map((a) => a.split(':')[1]);
   if (imgAssets.length === 0) imgAssets.push('s01_fazenda');
-  // CERO REPETICIÓN: cada imagen de la escena se usa EXACTAMENTE una vez, repartiendo entre todas
-  // el tiempo visual que le queda a la escena (nunca se cicla ni se repite ninguna).
+  // Corte cada ~5s como pide el usuario. Primero se usa cada imagen de la escena UNA vez (orden,
+  // sin repetir ninguna); si a la escena le queda tiempo y ya no hay imágenes nuevas, se vuelve a
+  // ciclar por las mismas pero con un encuadre (focus/zoom) distinto al de su primer uso, para que
+  // nunca se vea literalmente el mismo plano dos veces seguidas.
   const remainDur = sc.end - t;
-  const perImg = remainDur / imgAssets.length;
-  for (const img of imgAssets) {
-    const focus = FOCI[fi % FOCI.length];
-    const zoomFrom = 1.0 + 0.1 * (fi % 3);
-    const zoomTo = zoomFrom + 0.1 + 0.03 * (fi % 2);
+  const nShots = Math.max(imgAssets.length, Math.ceil(remainDur / MAX_SHOT));
+  const perImg = remainDur / nShots;
+  for (let i = 0; i < nShots; i++) {
+    const img = imgAssets[i % imgAssets.length];
+    const pass = Math.floor(i / imgAssets.length); // 0 = primer uso, 1+ = ciclo repetido con otro encuadre
+    const focus = FOCI[(fi + pass * 2) % FOCI.length];
+    const zoomFrom = 1.0 + 0.1 * ((fi + pass) % 3);
+    const zoomTo = zoomFrom + 0.1 + 0.03 * ((fi + pass) % 2);
     shots.push({kind: 'img', img, durSec: +perImg.toFixed(3), focus, zoomFrom: +zoomFrom.toFixed(2), zoomTo: +zoomTo.toFixed(2), startAt: +t.toFixed(3)});
     t += perImg;
     fi++;
