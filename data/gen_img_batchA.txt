@@ -1,0 +1,10 @@
+ok s01_registro_livro (433 KB) · gasto acumulado ≈ $2.90
+ok s02_pai_moinho (344 KB) · gasto acumulado ≈ $2.95
+ok s03_abraco_mae (287 KB) · gasto acumulado ≈ $3.00
+ok s04_esteira_esconde (521 KB) · gasto acumulado ≈ $3.05
+ok s05_oleo_pele (474 KB) · gasto acumulado ≈ $3.10
+ok s05_cartaz_pescoco (320 KB) · gasto acumulado ≈ $3.15
+ok s05_moedas (443 KB) · gasto acumulado ≈ $3.20
+ok s06_mulheres_olhar (423 KB) · gasto acumulado ≈ $3.25
+ok s06_barriga_toque (309 KB) · gasto acumulado ≈ $3.30
+fin: 9 imágenes nuevas · gasto acumulado ≈ $3.30 (tope $6)

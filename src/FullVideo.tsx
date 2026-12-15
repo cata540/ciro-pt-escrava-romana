@@ -12,7 +12,8 @@ type Shot =
   | {kind: 'video'; src: string; durSec: number; playbackRate: number};
 
 const SHOTS = shotPlan.shots as Shot[];
-const LABEL_CUES = shotPlan.labels as {text: string; start: number; end: number}[];
+import type {LabelCue} from './Label';
+const LABEL_CUES = shotPlan.labels as LabelCue[];
 const SUBSCRIBE_CUES = shotPlan.subscribeCues as {start: number; end: number}[];
 
 export const FullVideo: React.FC = () => {

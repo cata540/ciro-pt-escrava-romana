@@ -1,0 +1,10 @@
+ok s02_mae_trabalho (441 KB) · gasto acumulado ≈ $2.15
+ok s09_rufo_rosto (311 KB) · gasto acumulado ≈ $2.20
+ok s10_rufo_rosto2 (261 KB) · gasto acumulado ≈ $2.25
+ok s12_parteira_maos (367 KB) · gasto acumulado ≈ $2.30
+ok s13_saturnais_dados (378 KB) · gasto acumulado ≈ $2.35
+ok s14_flavia_criancas (456 KB) · gasto acumulado ≈ $2.40
+ok s17_publio_reacao (311 KB) · gasto acumulado ≈ $2.45
+ok s18_gorro_feltro (501 KB) · gasto acumulado ≈ $2.50
+ok s20_despedida (349 KB) · gasto acumulado ≈ $2.55
+fin: 9 imágenes nuevas · gasto acumulado ≈ $2.55 (tope $6)

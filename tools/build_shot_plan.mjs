@@ -9,25 +9,25 @@ const {totalDur, items} = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'gu
 
 // Assets por escena: 'img:<id>' (foco/zoom se asigna rotando) o 'video:<id>' (clip animado, dura lo que dure el mp4).
 const SCENE_ASSETS = {
-  1: ['img:s01_fazenda', 'img:s01_parto', 'img:s01_limpieza', 'video:s01_aviso', 'img:s02_registro', 'img:s02_bezerro'],
-  2: ['img:s02_mae_cabana'],
-  3: ['img:s03_azeitonas', 'img:s03_agua_vara', 'img:s03_venda_menino'],
-  4: ['img:s04_noite_verao', 'img:s04_cavalinho'],
-  5: ['img:s05_feitor_tabua', 'img:s05_mercado_estrado', 'img:s05_publio_compra'],
-  6: ['img:s06_vila_imensa', 'img:s06_cozinha'],
-  7: ['img:s07_ergastulum', 'img:s07_fila_acorrentada'],
-  8: ['img:s07_ergastulum'],
-  9: ['img:s09_contubernium'],
-  10: ['img:s10_rufo_canto'],
-  11: ['img:s09_contubernium', 'img:s10_rufo_canto'],
-  12: ['img:s12_parto_registro'],
-  13: ['video:s13_saturnais', 'img:s12_parto_registro'],
-  14: ['img:s14_flavia'],
+  1: ['img:s01_fazenda', 'img:s01_parto', 'img:s01_limpieza', 'video:s01_aviso', 'img:s02_registro', 'img:s02_bezerro', 'img:s01_registro_livro'],
+  2: ['img:s02_mae_cabana', 'img:s02_mae_trabalho', 'img:s02_pai_moinho'],
+  3: ['img:s03_azeitonas', 'img:s03_agua_vara', 'img:s03_venda_menino', 'img:s03_tito_ossinhos', 'img:s03_abraco_mae'],
+  4: ['img:s04_noite_verao', 'img:s04_cavalinho', 'img:s04_tito_orelhas', 'img:s04_esteira_esconde'],
+  5: ['img:s05_feitor_tabua', 'img:s05_mercado_estrado', 'img:s05_publio_compra', 'img:s05_oleo_pele', 'img:s05_cartaz_pescoco', 'img:s05_moedas'],
+  6: ['img:s06_vila_imensa', 'img:s06_cozinha', 'img:s06_tunica_limpa', 'img:s06_mulheres_olhar', 'img:s06_barriga_toque'],
+  7: ['img:s07_ergastulum', 'img:s07_fila_acorrentada', 'img:s07_sino_amanhecer'],
+  8: ['img:s07_fila_acorrentada', 'img:s07_sino_amanhecer'],
+  9: ['img:s09_contubernium', 'img:s09_rufo_rosto', 'img:s09_feitor_chama', 'img:s09_homem_olhos', 'img:s09_mesma_tenda', 'img:s09_columela_livro', 'img:s09_publio_le', 'img:s09_estabulo'],
+  10: ['img:s10_rufo_canto', 'img:s10_rufo_rosto2', 'img:s10_mulher_antes', 'img:s10_vendida'],
+  11: ['img:s09_mesma_tenda', 'img:s10_rufo_rosto2'],
+  12: ['img:s12_parto_registro', 'img:s12_parteira_maos', 'img:s12_bebe_lamparina', 'img:s12_contagem_dedos'],
+  13: ['video:s13_saturnais', 'img:s13_saturnais_dados', 'img:s13_crianca_levada', 'img:s13_publio_brinda'],
+  14: ['img:s14_flavia', 'img:s14_flavia_criancas', 'img:s14_segunda_filha', 'img:s14_terceiro_morre'],
   15: ['img:s14_flavia'],
-  16: ['video:s16_rufo_mao', 'img:s16_rufo_partida'],
-  17: ['img:s17_exigencia'],
-  18: ['img:s18_manumissao'],
-  19: ['img:s19_reencontro', 'img:s19_bolsa_couro'],
+  16: ['video:s16_rufo_mao', 'img:s16_rufo_partida', 'img:s16_vulcao_distante', 'img:s16_trave_cai', 'img:s16_mina_enxofre'],
+  17: ['img:s17_exigencia', 'img:s17_publio_reacao', 'img:s17_feitor_busca', 'img:s17_mulheres_olhando'],
+  18: ['img:s18_manumissao', 'img:s18_gorro_feltro', 'img:s18_magistrado_vara', 'img:s18_formula_recitada', 'img:s18_imposto_moedas', 'img:s18_filhos_ficam'],
+  19: ['img:s19_reencontro', 'img:s19_bolsa_couro', 'img:s19_padarias_cestas', 'img:s19_tres_paes', 'img:s19_filho_recomprar', 'img:s19_calculo_preco'],
   20: ['img:s19_reencontro'],
 };
 
@@ -40,17 +40,40 @@ function videoDur(id) {
   return (videoDurCache[id] = Number(out));
 }
 
-// palabras clave para las etiquetas (bocadillos): términos propios / históricos del guion.
-const KEYWORDS = [
-  'Camila', 'Tito', 'Rufo', 'Públio', 'Flávia', 'Columela', 'contubernium', 'ergastulum', 'Saturnais',
-  'Puteoli', 'Cápua', 'feitor', 'vilicus', 'manumissão', 'vigésima parte', 'registro', 'cavalinho',
-  'livro de contas', 'quatrocentos escravos', 'três filhos', 'quatro filhos', 'mina de enxofre',
-  'gorro de feltro', 'imposto', 'dívidas', 'mercado de escravos', 'tábua de cera', 'Saturnalia',
+// etiquetas (bocadillos): datos cortos y naturales (edad, lugar, nombre, cifra), no el término técnico suelto.
+// [patrón a buscar en la frase, texto exacto del rótulo]
+const KEYWORD_RULES = [
+  [/primeiro século/, '1º século d.C.'],
+  [/[Cc]amila/, 'Camila, sua mãe'],
+  [/[Tt]ito/, 'Tito'],
+  [/dez anos/, '10 anos'],
+  [/dezessete/, '17 anos'],
+  [/Puteoli/, 'Puteoli'],
+  [/[Pp]úblio/, 'Públio'],
+  [/C[áa]pua/, 'Cápua'],
+  [/quatrocentos escravos/, '400+ escravos'],
+  [/ergastulum/, 'ergastulum'],
+  [/[Rr]ufo/, 'Rufo'],
+  [/contubernium/, 'contubernium'],
+  [/Columela/, 'Columela (agrônomo romano real)'],
+  [/três ou mais filhos/, '3+ filhos = liberdade'],
+  [/[Ff]l[áa]via/, 'Flávia'],
+  [/três anos antes/, '+3 anos na vila'],
+  [/trave esmaga/, 'acidente'],
+  [/mina de enxofre/, 'mina de enxofre'],
+  [/vinte e cinco anos/, '25 anos'],
+  [/quarto filho/, '4º filho'],
+  [/magistrado/, 'magistrado'],
+  [/gorro de feltro/, 'gorro de feltro (liberta)'],
+  [/vig[ée]sima parte/, 'imposto: 1/20 do valor'],
+  [/[Aa]nos depois/, 'anos depois'],
+  [/trinta e dois anos/, '32 anos'],
+  [/cinco filhos/, '5 filhos'],
 ];
 
 function pickLabel(text) {
-  for (const kw of KEYWORDS) {
-    if (text.includes(kw)) return kw;
+  for (const [re, label] of KEYWORD_RULES) {
+    if (re.test(text)) return label;
   }
   return null;
 }
@@ -80,7 +103,8 @@ for (let i = 0; i < scenes.length - 1; i++) {
 
 const shots = [];
 const labels = [];
-const MIN_SHOT = 3.0, MAX_SHOT = 3.8;
+const MIN_SHOT = 5.5, MAX_SHOT = 7.0;
+const LABEL_POSITIONS = ['top-left', 'top-right', 'bottom-left', 'top-center', 'bottom-right'];
 
 for (const sc of scenes) {
   const assets = SCENE_ASSETS[sc.scene] || ['img:s01_fazenda'];
@@ -88,7 +112,7 @@ for (const sc of scenes) {
   sc.end = sc.visEnd;
   const sceneDur = sc.end - sc.start;
   let t = sc.start;
-  let ai = 0, fi = 0;
+  let fi = 0;
   // coloca primero cualquier 'video' del listado una vez, al principio de la escena
   const videoAsset = assets.find((a) => a.startsWith('video:'));
   if (videoAsset) {
@@ -99,24 +123,37 @@ for (const sc of scenes) {
   }
   const imgAssets = assets.filter((a) => a.startsWith('img:')).map((a) => a.split(':')[1]);
   if (imgAssets.length === 0) imgAssets.push('s01_fazenda');
+  // baraja la lista de imágenes de la escena para no repetir ninguna hasta agotarlas todas (round-robin sin orden fijo)
+  const pool = [...imgAssets];
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = (i * 2654435761) % (i + 1); // shuffle determinista (reproducible)
+    [pool[i], pool[j < 0 ? -j : j]] = [pool[j < 0 ? -j : j], pool[i]];
+  }
+  let pi = 0;
+  const nextImg = () => {
+    if (pi >= pool.length) pi = 0; // solo se repite tras usar TODAS las imágenes de la escena
+    return pool[pi++];
+  };
   while (t < sc.end - 0.05) {
     const remain = sc.end - t;
-    const d = remain < MAX_SHOT * 1.4 ? remain : MIN_SHOT + (ai % 2) * 0.5;
-    const img = imgAssets[ai % imgAssets.length];
+    const d = remain < MAX_SHOT * 1.4 ? remain : MIN_SHOT + (fi % 3) * 0.5;
+    const img = nextImg();
     const focus = FOCI[fi % FOCI.length];
     const zoomFrom = 1.0 + 0.1 * (fi % 3);
-    const zoomTo = zoomFrom + 0.08 + 0.02 * (ai % 2);
+    const zoomTo = zoomFrom + 0.1 + 0.03 * (fi % 2);
     shots.push({kind: 'img', img, durSec: +Math.min(d, remain).toFixed(3), focus, zoomFrom: +zoomFrom.toFixed(2), zoomTo: +zoomTo.toFixed(2), startAt: +t.toFixed(3)});
     t += Math.min(d, remain);
-    ai++; fi++;
+    fi++;
   }
   // etiquetas (bocadillos): cada frase de la escena que tenga una palabra clave (no solo la primera)
+  // posición rotativa (nunca siempre arriba-izquierda, como pide el usuario)
   let lastLabelEnd = -10;
   for (const it of sc.items) {
     const kw = pickLabel(it.text);
     if (kw && it.start - lastLabelEnd > 1.0) {
       const end = +Math.min(it.start + 1.8, it.end).toFixed(2);
-      labels.push({text: kw, start: +(it.start + 0.15).toFixed(2), end});
+      const pos = LABEL_POSITIONS[labels.length % LABEL_POSITIONS.length];
+      labels.push({text: kw, start: +(it.start + 0.15).toFixed(2), end, pos});
       lastLabelEnd = end;
     }
   }

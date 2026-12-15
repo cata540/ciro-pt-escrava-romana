@@ -1,0 +1,7 @@
+ok s03_tito_ossinhos (327 KB) · gasto acumulado ≈ $2.60
+ok s04_tito_orelhas (245 KB) · gasto acumulado ≈ $2.65
+ok s06_tunica_limpa (406 KB) · gasto acumulado ≈ $2.70
+ok s07_sino_amanhecer (483 KB) · gasto acumulado ≈ $2.75
+ok s16_vulcao_distante (305 KB) · gasto acumulado ≈ $2.80
+ok s19_padarias_cestas (468 KB) · gasto acumulado ≈ $2.85
+fin: 6 imágenes nuevas · gasto acumulado ≈ $2.85 (tope $6)

@@ -9,7 +9,9 @@ const IN_DIR = path.join(ROOT, 'data', 'voice_raw');
 const OUT_DIR = path.join(ROOT, 'data', 'voice_final');
 fs.mkdirSync(OUT_DIR, {recursive: true});
 
-const FILTER = 'asetrate=24000*0.92,aresample=24000,bass=g=8:f=130:w=0.7,treble=g=-7:f=2800:w=0.6,atempo=1.20';
+// Lumenon entrega los mp3 a 44100Hz (NO 24000: ese fue el bug del primer lote — asetrate asumía 24000 y
+// machacaba el tono/velocidad reales, dejando la voz ininteligible). asetrate debe partir de la tasa REAL.
+const FILTER = 'asetrate=44100*0.92,aresample=24000,bass=g=8:f=130:w=0.7,treble=g=-7:f=2800:w=0.6,atempo=1.20';
 
 const files = fs.readdirSync(IN_DIR).filter((f) => f.endsWith('.mp3')).sort();
 console.log(`${files.length} frases a procesar`);
