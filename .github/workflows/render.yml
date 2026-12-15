@@ -1,0 +1,20 @@
+name: Render video
+on: workflow_dispatch
+
+jobs:
+  render:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install
+      - name: Render FullVideo
+        run: npx remotion render src/index.ts FullVideo out/ciro_pt_final.mp4 --concurrency=100%
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ciro_pt_final
+          path: out/ciro_pt_final.mp4
+          retention-days: 3
