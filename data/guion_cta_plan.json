@@ -1,0 +1,23 @@
+{
+  "nota": "Corregido 15-dic por el usuario: el CTA1 de Ciro está demasiado lejos (min 6). Para nuestro guion, el CTA1 va en el minuto 1:30, DICHO por el narrador dentro de la frase (no solo mostrado en pantalla). Mínimo 3 CTAs en todo el vídeo.",
+  "ctas": [
+    {
+      "id": 1,
+      "minuto_objetivo": "01:30",
+      "texto_narrado": "Antes de você ver o que esse homem faz na primeira noite, inscreva-se e ative o sininho, se ainda não fez isso. Me ajuda muito.",
+      "overlay": "tarjeta de suscripción (avatar + nombre canal + INSCREVA-SE + campana) durante la frase"
+    },
+    {
+      "id": 2,
+      "minuto_objetivo": "meio do vídeo (~09:00)",
+      "texto_narrado": "Se você ainda não se inscreveu, inscreva-se e ative o sininho agora, antes de ver o que vem a seguir.",
+      "overlay": "misma tarjeta"
+    },
+    {
+      "id": 3,
+      "minuto_objetivo": "final (~17:30)",
+      "texto_narrado": "E se você quiser saber que vida vai viver na próxima vez, inscreva-se e ative o sininho. Obrigado por assistir.",
+      "overlay": "misma tarjeta"
+    }
+  ]
+}

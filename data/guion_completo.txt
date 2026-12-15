@@ -1,0 +1,126 @@
+GUION COMPLETO — "Por que era um inferno ser uma escrava na Roma Antiga"
+Canal: Ciro-PT (pt-BR) — adaptado da estrutura/ritmo do vídeo "Por qué es un infierno ser una esclava romana" do canal Ciro (@HistoriasDeCiro)
+Duração alvo: ~17-18 min a ritmo natural pt-BR
+Voz: pt-BR-AntonioNeural, +6%, 0 silêncios ≥0,6s
+Visual: 100% ilustração 2D cômic histórico (paleta ocre/terracota romana), corte a cada 6-10s com pan/zoom, zero fotos de arquivo, zero SVG
+
+NOTA DE VERSÃO (lido antes de montar): o guião abaixo é a versão aprovada pelo usuário na íntegra (20 cenas). Em 15-dez o usuário corrigiu, à parte, a posição e o texto exato das 3 CTAs (o CTA1 original — "no pivô dramático", cena 8 — ficava longe demais; o usuário pediu que o CTA1 caia no minuto 1:30, dito pelo narrador dentro da frase). As falas das 3 CTAs abaixo já estão atualizadas com o texto final corrigido (data/guion_cta_plan.json). O reposicionamento do CTA1 para o minuto 1:30 (ou seja, movê-lo para perto da Cena 2/3) ainda não foi reintegrado na ordem das cenas em nenhuma revisão posterior do guião encontrada na conversa — sinalizado aqui para quem for montar o vídeo.
+
+---
+
+[CENA 1 — fazenda ao sul de Roma, amanhecer, ano 70 d.C.]
+
+Você nasce numa grande fazenda ao sul de Roma, no primeiro século depois de Cristo. Sua mãe dá à luz sobre a palha, numa cabana que cheira a fumaça, a leite azedo e a óleo de lamparina. Uma escrava velha te pega, te vira, te esfrega — e você grita.
+
+Alguém sai correndo para avisar o feitor. Não é para dar boa notícia. É para o registro.
+
+Porque em Roma, um bebê nascido de uma escrava pertence ao dono da sua mãe, do mesmo jeito que um bezerro pertence ao dono da vaca. Você tem dez segundos de vida e já está anotada num livro de contas, entre as ânforas de azeite e as cabras.
+
+[CENA 2 — cabana, você criança, mãe te conta sobre o pai]
+
+Sua mãe se chama Camila. Não é o nome dela de verdade — é o que deram quando a compraram. Do seu pai você nunca vai saber nada ao certo. Ela diz que era um escravo do moinho. As outras mulheres sorriem quando ela diz isso.
+
+[CENA 3 — infância, marcos de idade]
+
+Aos três anos, você cata azeitonas caídas, uma a uma, numa cesta maior que você. Aos cinco, carrega água — derruba um balde uma vez, apanham na sua mão com uma vara de salgueiro. Nunca mais derruba.
+
+Aos sete anos, você vê pela primeira vez venderem alguém: um menino da sua idade, com quem você jogava com ossinhos. Uma carroça, um homem contando moedas. Ele nem olha para trás.
+
+Naquela noite sua mãe te abraça forte e diz uma frase que você ainda não entende: "Aqui, não se apegue a nada que respira."
+
+[CENA 4 — noites de verão, amizade com Tito, cavalinho entalhado]
+
+Mas a vida não é só isso. Há as noites de verão, os homens voltando do campo, alguém tocando flauta, crianças dançando descalças na poeira. Tem Tito, filho do ferreiro, também escravo, dois anos mais velho, magro, orelhas de abano. Aos dez anos ele te dá um cavalinho entalhado num pedaço de madeira. Você esconde debaixo da sua esteira. É a única coisa no mundo que é sua.
+
+[CENA 5 — mercado de escravos, venda]
+
+Aos dezessete, o feitor passa pelas cabanas com uma tábua de cera. Conta, anota. Para na sua frente um pouco tempo demais. A fazenda tem dívidas. Precisa vender.
+
+Uma semana depois você está sobre um estrado de madeira no mercado de escravos de Puteoli. Esfregaram óleo na sua pele para brilhar. Penduraram um cartaz no seu pescoço: idade, origem, uma frase em letras grandes — "saudável, nunca esteve doente."
+
+Homens sobem no estrado, olham seus dentes como se olha os de um cavalo. Um homem magro, de túnica de lã boa, não olha seus dentes. Só pergunta se sua mãe teve filhos saudáveis. Paga sem discutir.
+
+[CENA 6 — nova propriedade, villa imensa, cozinha]
+
+Seu novo dono se chama Públio. Tem uma vila imensa perto de Cápua, vinhas até onde a vista alcança, centenas de escravos. Os primeiros dias são estranhamente doces: túnica limpa, mais pão do que você já comeu. Não vão te mandar para o campo — vão te colocar na cozinha.
+
+As outras mulheres te olham de um jeito esquisito. Uma escrava velha que faz pão toca sua barriga de passagem e suspira: "Estão te engordando, bonita." Você ri, acha que é brincadeira.
+
+[CENA 7 — hierarquia da vila, ergastulum]
+
+A vila tem quatrocentos escravos, talvez mais. Um sino acorda todo mundo antes do sol. Debaixo do pátio há uma prisão — chamam de ergastulum, um porão sem janelas onde dormem acorrentados os que tentaram fugir. Toda manhã eles sobem em fila, acorrentados, e vão para o campo sem dizer palavra.
+
+Uma escrava velha te segura pelo braço: "Olhe bem. Aqui só existem duas formas de estar: ser útil, ou estar lá embaixo."
+
+[CENA 8 — CTA 1]
+(Texto final corrigido 15-dez. Posição narrativa original: aqui, no pivô dramático antes da Cena 9. Posição-alvo pedida pelo usuário: minuto 1:30 do vídeo — ainda não reintegrada na ordem das cenas.)
+
+Antes de você ver o que esse homem faz na primeira noite, inscreva-se e ative o sininho, se ainda não fez isso. Me ajuda muito.
+
+[CENA 9 — contubernium, revelação da regra]
+
+Uma noite o feitor manda te chamar. Há um homem que você nunca viu, alto, de uns trinta anos, escravo das vinhas. Ele baixa os olhos. O feitor diz que ele é forte, nunca adoece, já deu bons filhos à fazenda. A partir de hoje vocês dividem a cabana.
+
+Você pergunta se é um casamento. O feitor ri. Em Roma a lei não reconhece casamento entre escravos. Chamam isso de contubernium — compartilhar a mesma tenda, como dois soldados ou dois animais no mesmo estábulo.
+
+E aí você entende, finalmente, a pergunta do mercado. Públio não te comprou para a cozinha. Comprou para fabricar escravos de graça, para sempre.
+
+Um agrônomo romano de verdade — Columela, que existiu e escreveu sobre isso — deixou escrito nos seus tratados de agricultura que o dono devia libertar a escrava que desse três ou mais filhos vivos à propriedade. Públio leu esse livro. E decidiu aplicar a regra.
+
+[CENA 10 — rotina, Rufo, relação forçada]
+
+O homem se chama Rufo. Na primeira noite senta no canto mais longe possível. Não te toca. Diz, bem baixinho, que sente muito. Conta que teve outra mulher antes, em outra cabana. Deu três filhos a ela. Depois a venderam, porque não conseguia mais engravidar.
+
+Você entende que ele não escolheu mais do que você.
+
+[CENA 11 — as outras noites]
+
+E depois tem as outras noites — essas de que as mulheres da vila nunca falam entre si. De vez em quando um rapaz da casa vem buscar uma delas. Não precisa dizer para quê. Em Roma, o corpo de uma escrava pertence ao seu dono. Não é segredo, nem crime. É a lei.
+
+[CENA 12 — primeiro filho, registro]
+
+Você dá à luz na primavera. Uma parteira segura suas mãos. A capataz-mulher da vila está num canto, caderno sobre os joelhos. Quando termina, a parteira ergue o bebê até a lamparina. Olha entre as pernas. Escreve algo.
+
+Um menino. Um. Faltam dois ou três, dependendo de como Públio decidir contar.
+
+[CENA 13 — filhos levados, Saturnais]
+
+O menino tem oito meses quando o levam para ficar com as outras crianças da fazenda — porque mulher que ainda amamenta engravida mais devagar, e a fazenda não tem tempo para esperar.
+
+Em dezembro há as Saturnais: alguns dias em que o mundo vira de cabeça para baixo, escravos podem beber, jogar dados, dizer o que pensam. Nesse ano, Públio mesmo te oferece uma taça de vinho, pergunta pelo seu filho mais velho pelo nome. Por uma noite, você quase sente que é alguém. No dia seguinte, a festa acabou, e o feitor já está lembrando que faz quase um ano do seu último filho.
+
+[CENA 14 — segundo filho (menina), terceiro (morre), rival Flávia]
+
+A segunda é menina. Não conta — uma menina rende menos. O terceiro é menino, morre de febre com três semanas. Também não conta. Na cabana ao lado está Flávia: chegou três anos antes de você, já tem três filhos vivos. Mais um e será livre. No começo ela te ajuda. Depois, com seu segundo filho, algo muda entre vocês — ela tem medo. Quanto mais mulheres derem filhos, menos pressa o dono tem de libertar alguém.
+
+[CENA 15 — CTA 2 (texto final corrigido 15-dez), meio do vídeo (~09:00)]
+
+Se você ainda não se inscreveu, inscreva-se e ative o sininho agora, antes de ver o que vem a seguir.
+
+[CENA 16 — Rufo mutilado, vendido para as minas]
+
+Um ano depois, uma trave esmaga a mão de Rufo. Três dedos param de se mexer. Um escravo das vinhas que não pode mais podar não serve para nada. O feitor não bate nele — nem cuida. Anota na tábua. Um mês depois vendem Rufo para uma mina de enxofre junto a um vulcão. Ninguém volta de lá.
+
+Na manhã em que o levam, ele passa devagar pela sua cabana e desliza na mão do seu filho mais novo um cavalinho de madeira entalhado com a mão boa. O mesmo cavalinho de Tito, anos atrás. Ele não sabia. Você sabe. É a primeira vez que você chora desde que chegou à vila.
+
+[CENA 17 — quarto filho, exigência de liberdade]
+
+Você tem o quarto filho vivo aos vinte e cinco anos. Parece ter quarenta. Vai até o feitor, exige sua liberdade. Ele vai buscar Públio. Públio nem lembra seu nome — mas lembra do próprio livro. Um dono que não cumpre a palavra é ruim para o trabalho dos outros. As outras mulheres estão olhando. Ele diz que sim.
+
+[CENA 18 — manumissão, imposto, twist final]
+
+Levam você à cidade, diante de um magistrado. Tocam seu ombro com uma vara, alguém recita uma fórmula. Colocam na sua cabeça o gorro de feltro dos libertos. Você é livre. Quase — falta um detalhe: Roma cobra um imposto sobre cada escravo liberado, a vigésima parte do seu valor, e cabe a você pagar. Você deve dinheiro ao Estado pelo direito de não pertencer a ninguém.
+
+E então vem a última regra, a que ninguém te contou antes: um filho nascido de escrava é escravo para sempre, mesmo que a mãe seja libertada depois. Seus quatro filhos continuam sendo de Públio. Você pagou sua liberdade com eles.
+
+[CENA 19 — encerramento, reencontro, âncora]
+
+Anos depois, numa cidade próxima, um homem de cabelo grisalho e orelhas de abano para diante da sua banca no mercado. É Tito. Libertaram-no também, há anos. Pergunta se você guardou o cavalinho de madeira. Você diz que não — ficou debaixo de uma esteira vinte anos atrás. Mas que seu filho tem um quase igual.
+
+Ele compra três pães, volta no dia seguinte, e no outro. Um dia deixa sobre sua banca uma bolsa de couro. Diz que é para o primeiro filho — para recomprá-lo.
+
+Você tem trinta e dois anos, cinco filhos para recomprar e sabe exatamente quanto custa uma criança forte de sete anos criada na fazenda. Sabe muito bem. Foi você quem a fabricou.
+
+[CENA 20 — CTA 3 (texto final corrigido 15-dez), final (~17:30)]
+
+E se você quiser saber que vida vai viver na próxima vez, inscreva-se e ative o sininho. Obrigado por assistir.

@@ -1,0 +1,25 @@
+ok s02_mae_cabana (443 KB) · gasto acumulado ≈ $0.95
+ok s03_azeitonas (431 KB) · gasto acumulado ≈ $1.00
+ok s03_agua_vara (383 KB) · gasto acumulado ≈ $1.05
+ok s03_venda_menino (379 KB) · gasto acumulado ≈ $1.10
+ok s04_noite_verao (525 KB) · gasto acumulado ≈ $1.15
+ok s04_cavalinho (326 KB) · gasto acumulado ≈ $1.20
+ok s05_feitor_tabua (457 KB) · gasto acumulado ≈ $1.25
+ok s05_mercado_estrado (369 KB) · gasto acumulado ≈ $1.30
+ok s05_publio_compra (542 KB) · gasto acumulado ≈ $1.35
+ok s06_vila_imensa (470 KB) · gasto acumulado ≈ $1.40
+ok s06_cozinha (493 KB) · gasto acumulado ≈ $1.45
+ok s07_ergastulum (532 KB) · gasto acumulado ≈ $1.50
+ok s07_fila_acorrentada (571 KB) · gasto acumulado ≈ $1.55
+ok s09_contubernium (465 KB) · gasto acumulado ≈ $1.60
+ok s10_rufo_canto (337 KB) · gasto acumulado ≈ $1.65
+ok s12_parto_registro (12 KB) · gasto acumulado ≈ $1.70
+ok s13_saturnais (552 KB) · gasto acumulado ≈ $1.75
+ok s14_flavia (505 KB) · gasto acumulado ≈ $1.80
+ok s16_rufo_mao (557 KB) · gasto acumulado ≈ $1.85
+ok s16_rufo_partida (364 KB) · gasto acumulado ≈ $1.90
+ok s17_exigencia (526 KB) · gasto acumulado ≈ $1.95
+ok s18_manumissao (436 KB) · gasto acumulado ≈ $2.00
+ok s19_reencontro (470 KB) · gasto acumulado ≈ $2.05
+ok s19_bolsa_couro (633 KB) · gasto acumulado ≈ $2.10
+fin: 24 imágenes nuevas · gasto acumulado ≈ $2.10 (tope $6)

@@ -1,0 +1,6 @@
+file 's_0001.wav'
+file 's_0002.wav'
+file 's_0003.wav'
+file 's_0004.wav'
+file 's_0005.wav'
+file 's_0006.wav'

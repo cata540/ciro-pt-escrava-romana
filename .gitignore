@@ -1,0 +1,16 @@
+node_modules/
+out/
+data/voice_raw/
+data/tmp_concat/
+data/studio_log.txt
+data/render_log.txt
+data/gen_*.log
+assets/img/raw/
+assets/video/*.mp4
+assets/video/*check*.jpg
+public/audio/voz_master.wav
+public/audio/mezcla_final.wav
+data/audio/
+data/tmp_concat/
+.env
+.scratch*
