@@ -132,7 +132,7 @@ const ESCENAS = {
   s09_feitor_chama: 'a stern Roman overseer gesturing for someone to follow him across a villa courtyard at dusk, commanding posture, long shadows',
   s09_homem_olhos: 'close-up of a tall strong enslaved Roman man lowering his eyes submissively, standing in a dim cabin doorway, oil lamp light',
   s09_mesma_tenda: 'wide shot of two straw sleeping mats inside a cramped humble Roman cabin, a single oil lamp between them, oppressive intimate empty space, no people visible',
-  s09_columela_livro: 'an open ancient Roman scroll with Latin agricultural text illuminated by lamp light, a stylus resting beside it, historical document close-up, parchment texture',
+  s09_columela_livro: 'an open ancient Roman scroll with dense illegible scratched ink marks (no real readable letters, just texture suggesting old handwriting) illuminated by lamp light, a stylus resting beside it, historical document close-up, parchment texture',
   s09_publio_le: 'a thin Roman man in a fine tunic reading a scroll by lamplight in a villa study, calculating thoughtful expression, shelves of scrolls in background',
   s09_estabulo: 'close-up of two horses sharing the same stable stall at night, straw and wooden beams, warm lamp light, quiet animal scene',
   s10_mulher_antes: 'a faded ghostly memory-style image of a different young enslaved woman surrounded by three small children, desaturated warm sepia tones, as if recalled from memory',
@@ -161,6 +161,10 @@ const ESCENAS = {
   s11_porta_noite: 'a closed wooden cabin door at night lit by one distant torch, silent Roman villa courtyard, tense anticipation',
   s11_mulheres_silencio: 'a group of enslaved Roman women sitting together in silence at dusk, avoiding eye contact, unspoken shared burden, muted warm light',
   s15_vinhas_tarde: 'wide shot of endless Roman vineyard rows stretching to the horizon at late afternoon, golden light, isolated quiet beauty hiding harsh labor',
+  s15_vinhas_trabalhadores: 'closer shot of enslaved Roman farm workers bent over harvesting grapes between vineyard rows, overseer watching from a distance, late afternoon golden light',
+  s11_dia_seguinte: 'a group of enslaved Roman women working silently side by side the next morning, eyes downcast, weaving wool in a villa courtyard, muted tense atmosphere',
+  s07_velha_aviso: `close-up: ${PROTAGONISTA}, young, being firmly gripped by the arm by an older enslaved Roman woman whispering a warning to her, dim villa courtyard at dawn, tense intimate moment`,
+  s13_saturnais_brinde_publio: 'close-up of a thin Roman villa owner handing a wine cup directly to a young enslaved woman by torchlight, Saturnalia festival, warm intimate but tense moment',
   s20_mercado_tarde: 'wide shot of an ancient Roman marketplace street with stone columns and clay-tiled roofs, people in simple tunics at wooden market stalls, late afternoon golden light, ordinary life continuing, bittersweet quiet mood',
 };
 
