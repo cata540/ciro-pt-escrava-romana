@@ -33,6 +33,10 @@ const ESTILO =
   'historical comic illustration style: clean black ink outlines around characters, flat cel-shaded colors, ' +
   'muted dusty ochre and brown color palette, static illustrated character poses, simple backgrounds, 16:9 composition';
 
+// Descriptor fijo de la protagonista (ella, "você" en el guion) para repetirlo en todas sus apariciones
+// y reducir que cambie de cara entre escenas: pelo castaño ondulado, ojos marrones, piel olivácea, rostro ovalado.
+const PROTAGONISTA = 'the protagonist woman (consistent appearance across all her appearances): wavy dark brown hair, brown eyes, oval face, light olive skin';
+
 const ESCENAS = {
   s01_fazenda: 'wide establishing shot of a large Roman farming estate (villa rustica) south of Rome, 1st century AD, olive groves and vineyards at dawn, small slave cabins in the foreground, a few enslaved field workers and sheep, warm sunrise light',
   s01_parto: 'Ancient Rome: a young woman lying on straw inside a humble farm cabin, just after giving birth, an older woman crouching beside her holding a newborn baby wrapped in cloth, oil lamp light, clay jars nearby',
@@ -87,7 +91,7 @@ const ESCENAS = {
   s16_rufo_partida: 'a one-horse cart departing a Roman villa at dawn carrying a solemn enslaved man with a bandaged hand, a young woman watching from a cabin doorway holding a small child, distant smoking volcano on the horizon, somber farewell',
 
   // --- Escena 17: quarto filho, exigência ---
-  s17_exigencia: 'a Roman villa courtyard: a tired-looking enslaved woman around 25 but looking older, standing firmly before a surprised thin man in a fine tunic (villa owner), other enslaved women watching from a distance, tense negotiation moment',
+  s17_exigencia: `a Roman villa courtyard: ${PROTAGONISTA}, tired-looking around 25 but looking older, standing firmly before a surprised thin man in a fine tunic (villa owner), other enslaved women watching from a distance, tense negotiation moment`,
 
   // --- Escena 18: manumissão, imposto ---
   s18_manumissao: 'ancient Roman forum scene: a magistrate touching a rod to the shoulder of a kneeling enslaved woman as part of a manumission ceremony, a felt liberty cap (pileus) being placed on her head, onlookers in togas, columned building backdrop, solemn formal atmosphere',
@@ -99,13 +103,13 @@ const ESCENAS = {
   // --- Imágenes extra para escenas que tenían solo 1 imagen (demasiada repetición, queja del usuario) ---
   s02_mae_trabalho: 'outdoor scene at a Roman farm: a young enslaved mother with a simple braid teaching her small daughter to grind grain with a hand quern, warm afternoon light, humble rural setting',
   s09_rufo_rosto: "close-up portrait of a strong enslaved Roman man in his thirties, downcast eyes, solemn resigned expression, dim oil lamp light, shallow depth of field",
-  s10_rufo_rosto2: 'close-up portrait of a young enslaved Roman woman sitting alone at night, resigned sad expression lit by a single oil lamp, looking down at her hands',
+  s10_rufo_rosto2: `close-up portrait: ${PROTAGONISTA}, young, sitting alone at night, resigned sad expression lit by a single oil lamp, looking down at her hands`,
   s12_parteira_maos: "close-up of an elderly midwife's hands writing on a wax tablet ledger by lamp light, a swaddled newborn baby blurred in the background, warm interior light",
   s13_saturnais_dados: 'close-up of enslaved Roman people playing dice and laughing by torchlight during the Saturnalia festival, wine cups on a wooden table, festive warm atmosphere',
   s14_flavia_criancas: 'a confident young Roman enslaved woman surrounded by three small children clinging to her tunic, standing outside a humble cabin, warm late afternoon light, protective expression',
   s17_publio_reacao: "close-up of a thin Roman man in a fine wool tunic (villa owner), surprised and slightly uneasy expression, other enslaved people blurred watching in the background, villa courtyard",
   s18_gorro_feltro: 'close-up of a felt liberty cap (pileus) being placed on the head of a kneeling woman by a magistrate\'s hand, Roman forum columns blurred in background, solemn warm light',
-  s20_despedida: 'a wide shot of a Roman marketplace at golden hour, a middle-aged woman and a grey-haired man walking away together down a sunlit street lined with stalls, warm nostalgic mood',
+  s20_despedida: `a wide shot of an ancient Roman marketplace street at golden hour, stone columns, ${PROTAGONISTA}, now middle-aged, walking away together with a grey-haired man down a sunlit street lined with stalls, warm nostalgic mood`,
 
   // --- Tercera ronda: ninguna escena se queda con menos de 3 imágenes distintas ---
   s03_tito_ossinhos: 'two small Roman slave children, barefoot, playing a game with knucklebones (small animal bones) sitting on dusty ground, late afternoon farm light, innocent childhood moment',
@@ -121,7 +125,7 @@ const ESCENAS = {
   s03_abraco_mae: "a Roman enslaved mother embracing her young daughter tightly at night outside a humble cabin, intense protective expression, moonlit warm light",
   s04_esteira_esconde: 'close-up of a small child\'s hand hiding a carved wooden toy horse under a straw sleeping mat, intimate warm firelight, secretive gesture',
   s05_oleo_pele: "close-up of oil being rubbed onto the bare arm of a young enslaved woman by a market handler, preparing her for a Roman slave auction, tense atmosphere",
-  s05_cartaz_pescoco: 'close-up of a wooden placard with painted Latin text hanging from a cord around a young woman\'s neck at a Roman slave market, anonymous crowd blurred behind',
+  s05_cartaz_pescoco: 'close-up of a crude wooden placard with illegible scratched marks (no real readable letters) hanging from a cord around a young enslaved woman\'s neck at an ancient Roman slave market stall, stone columns behind, anonymous crowd in togas blurred',
   s05_moedas: 'close-up of a thin Roman man in a fine wool tunic counting silver coins into another man\'s open hand at a slave market, transactional cold mood',
   s06_mulheres_olhar: 'several enslaved Roman kitchen women glancing sideways with knowing uneasy expressions at a newcomer, villa kitchen interior, warm firelight',
   s06_barriga_toque: "close-up of an elderly woman's hand touching the belly of a young woman in passing, dim villa kitchen corridor, warm low light",
@@ -137,7 +141,7 @@ const ESCENAS = {
   s12_contagem_dedos: "close-up of a stern woman's hand writing tally marks in a small notebook by candlelight, dim Roman villa cabin interior",
   s13_crianca_levada: 'a woman\'s arms reluctantly handing an eight-month-old baby to another caretaker woman outside a row of Roman slave cabins, bittersweet quiet expression, warm afternoon light',
   s13_publio_brinda: 'a thin Roman man in a fine tunic raising a wine cup in a toast toward enslaved people by torchlight, Saturnalia festival warm mood',
-  s14_segunda_filha: 'a Roman midwife handing a swaddled baby girl to a tired young mother lying on a straw bed, muted resigned mood, dim oil lamp light',
+  s14_segunda_filha: 'an elderly enslaved Roman woman midwife, plain brown tunic, handing a swaddled baby girl to a tired young enslaved mother lying on a straw mat in a humble cabin, muted resigned mood, dim oil lamp light, no religious symbolism',
   s14_terceiro_morre: 'a small empty straw cradle beside a flickering oil lamp in a dim humble Roman cabin, quiet somber grief implied, no people visible',
   s16_trave_cai: 'a heavy wooden support beam collapsing mid-air in a Roman vineyard trellis, dust and splinters flying, dramatic action freeze-frame moment, harsh daylight',
   s16_mina_enxofre: 'distant laborers silhouetted against a smoking sulfur mine near a volcano, harsh yellow-grey toxic haze, grim ancient Roman mining labor scene',
@@ -148,8 +152,8 @@ const ESCENAS = {
   s18_imposto_moedas: 'close-up of coins being counted out and handed to a Roman tax official at a forum counting table, resigned tired expression, formal setting',
   s18_filhos_ficam: 'a woman looking back with grief at four children standing together outside a villa gate, somber farewell, warm fading afternoon light',
   s19_tres_paes: 'close-up of three fresh bread loaves being handed across a Roman market stall counter, warm hands exchanging goods, golden hour light',
-  s19_filho_recomprar: 'a young Roman boy around seven years old standing near a market stall, looking toward his mother with a hopeful expression, warm late afternoon light',
-  s19_calculo_preco: 'close-up of a middle-aged woman\'s face in quiet complicated contemplation behind a market stall counter, golden hour light, bittersweet expression',
+  s19_filho_recomprar: 'historical comic illustration: a young Roman boy around seven years old, simple plain tunic, standing near an ancient market stall with amphorae and bread, looking toward his mother with a hopeful expression, stone columns background, warm late afternoon light',
+  s19_calculo_preco: `close-up: ${PROTAGONISTA}, now middle-aged, in a simple ancient tunic, quiet complicated expression, behind a wooden market stall with amphorae and bread, ancient Roman marketplace columns blurred behind, golden hour light`,
 
   // --- Quinta ronda: cero repetición absoluta (escenas 8, 11, 15, 20 ya no comparten imagen con su vecina) ---
   s08_patio_amanhecer: 'wide shot of a Roman villa courtyard entrance at dawn, cold blue light, empty stone steps leading down into shadow, ominous quiet atmosphere',
@@ -157,7 +161,7 @@ const ESCENAS = {
   s11_porta_noite: 'a closed wooden cabin door at night lit by one distant torch, silent Roman villa courtyard, tense anticipation',
   s11_mulheres_silencio: 'a group of enslaved Roman women sitting together in silence at dusk, avoiding eye contact, unspoken shared burden, muted warm light',
   s15_vinhas_tarde: 'wide shot of endless Roman vineyard rows stretching to the horizon at late afternoon, golden light, isolated quiet beauty hiding harsh labor',
-  s20_mercado_tarde: 'wide shot of a bustling Roman marketplace at late afternoon, warm golden light, ordinary life continuing, bittersweet quiet mood',
+  s20_mercado_tarde: 'wide shot of an ancient Roman marketplace street with stone columns and clay-tiled roofs, people in simple tunics at wooden market stalls, late afternoon golden light, ordinary life continuing, bittersweet quiet mood',
 };
 
 const args = process.argv.slice(2);

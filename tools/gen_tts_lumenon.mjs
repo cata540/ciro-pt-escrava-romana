@@ -12,7 +12,7 @@ if (!API_KEY) throw new Error('falta LUMENON_API_KEY en .env');
 const VOICE_ID = 'wHnxjlY53t8X9Oi14Awz'; // Juliano Magalhães - Clear and Deep
 const MODEL_ID = 'turbo_v2_5'; // modelo verificado para pt-BR en esta voz
 const SPEED = 1.0; // el ritmo final se ajusta después con atempo (ver post_process_voice.mjs)
-const CONCURRENCY = 12;
+const CONCURRENCY = 4; // bajado de 12: la API devuelve "maximum number of tasks" con mas concurrencia
 
 const [, , scriptDir] = process.argv;
 if (!scriptDir) throw new Error('uso: gen_tts_lumenon.mjs <carpeta con s_0001.txt, s_0002.txt, ...>');

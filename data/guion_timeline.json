@@ -1,5 +1,5 @@
 {
-  "totalDur": 683.349,
+  "totalDur": 867.099,
   "items": [
     {
       "name": "s_0001",
@@ -7,1340 +7,1412 @@
       "scene_title": "fazenda ao sul de Roma, amanhecer, ano 70 d.C.",
       "text": "Você nasce numa grande fazenda ao sul de Roma, no primeiro século depois de Cristo.",
       "start": 0,
-      "end": 5.681,
-      "dur": 5.681
+      "end": 7.168,
+      "dur": 7.168
     },
     {
       "name": "s_0002",
       "scene": 1,
       "scene_title": "fazenda ao sul de Roma, amanhecer, ano 70 d.C.",
       "text": "Sua mãe dá à luz sobre a palha, numa cabana que cheira a fumaça, a leite azedo e a óleo de lamparina.",
-      "start": 6.061,
-      "end": 13.55,
-      "dur": 7.489
+      "start": 7.548,
+      "end": 16.785,
+      "dur": 9.238
     },
     {
       "name": "s_0003",
       "scene": 1,
       "scene_title": "fazenda ao sul de Roma, amanhecer, ano 70 d.C.",
       "text": "Uma escrava velha te pega, te vira, te esfrega — e você grita.",
-      "start": 13.93,
-      "end": 19.19,
-      "dur": 5.26
+      "start": 17.165,
+      "end": 23.627,
+      "dur": 6.461
     },
     {
       "name": "s_0004",
       "scene": 1,
       "scene_title": "fazenda ao sul de Roma, amanhecer, ano 70 d.C.",
       "text": "Alguém sai correndo para avisar o feitor.",
-      "start": 19.57,
-      "end": 22.264,
-      "dur": 2.694
+      "start": 24.007,
+      "end": 27.389,
+      "dur": 3.382
     },
     {
       "name": "s_0005",
       "scene": 1,
       "scene_title": "fazenda ao sul de Roma, amanhecer, ano 70 d.C.",
       "text": "Não é para dar boa notícia.",
-      "start": 22.644,
-      "end": 24.58,
-      "dur": 1.936
+      "start": 27.769,
+      "end": 30.091,
+      "dur": 2.322
     },
     {
       "name": "s_0006",
       "scene": 1,
       "scene_title": "fazenda ao sul de Roma, amanhecer, ano 70 d.C.",
       "text": "É para o registro.",
-      "start": 24.96,
-      "end": 26.348,
-      "dur": 1.388
+      "start": 30.471,
+      "end": 32.136,
+      "dur": 1.666
     },
     {
       "name": "s_0007",
       "scene": 1,
       "scene_title": "fazenda ao sul de Roma, amanhecer, ano 70 d.C.",
       "text": "Porque em Roma, um bebê nascido de uma escrava pertence ao dono da sua mãe, do mesmo jeito que um bezerro pertence ao dono da vaca.",
-      "start": 26.728,
-      "end": 36.573,
-      "dur": 9.845
+      "start": 32.516,
+      "end": 44.328,
+      "dur": 11.812
     },
     {
       "name": "s_0008",
       "scene": 1,
       "scene_title": "fazenda ao sul de Roma, amanhecer, ano 70 d.C.",
       "text": "Você tem dez segundos de vida e já está anotada num livro de contas, entre as ânforas de azeite e as cabras.",
-      "start": 36.953,
-      "end": 45.199,
-      "dur": 8.247
+      "start": 44.708,
+      "end": 54.4,
+      "dur": 9.692
     },
     {
       "name": "s_0009",
-      "scene": 2,
-      "scene_title": "cabana, você criança, mãe te conta sobre o pai",
-      "text": "Sua mãe se chama Camila.",
-      "start": 45.949,
-      "end": 47.674,
-      "dur": 1.724
+      "scene": 1,
+      "scene_title": "fazenda ao sul de Roma, amanhecer, ano 70 d.C.",
+      "text": "A fazenda onde você nasce tem uns trinta escravos, contando crianças.",
+      "start": 54.78,
+      "end": 61.544,
+      "dur": 6.764
     },
     {
       "name": "s_0010",
-      "scene": 2,
-      "scene_title": "cabana, você criança, mãe te conta sobre o pai",
-      "text": "Não é o nome dela de verdade — é o que deram quando a compraram.",
-      "start": 48.054,
-      "end": 52.428,
-      "dur": 4.374
+      "scene": 1,
+      "scene_title": "fazenda ao sul de Roma, amanhecer, ano 70 d.C.",
+      "text": "Trabalham a terra, prensam azeite, tecem lã.",
+      "start": 61.924,
+      "end": 66.568,
+      "dur": 4.644
     },
     {
       "name": "s_0011",
-      "scene": 2,
-      "scene_title": "cabana, você criança, mãe te conta sobre o pai",
-      "text": "Do seu pai você nunca vai saber nada ao certo.",
-      "start": 52.808,
-      "end": 56.301,
-      "dur": 3.493
+      "scene": 1,
+      "scene_title": "fazenda ao sul de Roma, amanhecer, ano 70 d.C.",
+      "text": "Ninguém ali escolheu nascer escravo — simplesmente nasceram de uma mulher que já era.",
+      "start": 66.948,
+      "end": 74.116,
+      "dur": 7.168
     },
     {
       "name": "s_0012",
-      "scene": 2,
-      "scene_title": "cabana, você criança, mãe te conta sobre o pai",
-      "text": "Ela diz que era um escravo do moinho.",
-      "start": 56.681,
-      "end": 59.206,
-      "dur": 2.526
+      "scene": 1,
+      "scene_title": "fazenda ao sul de Roma, amanhecer, ano 70 d.C.",
+      "text": "É assim que funciona: a condição passa pelo ventre, não pelo nome do pai, nem pela vontade de ninguém.",
+      "start": 74.496,
+      "end": 83.633,
+      "dur": 9.137
     },
     {
       "name": "s_0013",
       "scene": 2,
       "scene_title": "cabana, você criança, mãe te conta sobre o pai",
-      "text": "As outras mulheres sorriem quando ela diz isso.",
-      "start": 59.586,
-      "end": 62.826,
-      "dur": 3.24
+      "text": "Sua mãe se chama Camila.",
+      "start": 84.383,
+      "end": 86.452,
+      "dur": 2.07
     },
     {
       "name": "s_0014",
-      "scene": 3,
-      "scene_title": "infância, marcos de idade",
-      "text": "Aos três anos, você cata azeitonas caídas, uma a uma, numa cesta maior que você.",
-      "start": 63.576,
-      "end": 70.098,
-      "dur": 6.521
+      "scene": 2,
+      "scene_title": "cabana, você criança, mãe te conta sobre o pai",
+      "text": "Não é o nome dela de verdade — é o que deram quando a compraram.",
+      "start": 86.832,
+      "end": 92.032,
+      "dur": 5.199
     },
     {
       "name": "s_0015",
-      "scene": 3,
-      "scene_title": "infância, marcos de idade",
-      "text": "Aos cinco, carrega água — derruba um balde uma vez, apanham na sua mão com uma vara de salgueiro.",
-      "start": 70.478,
-      "end": 77.798,
-      "dur": 7.321
+      "scene": 2,
+      "scene_title": "cabana, você criança, mãe te conta sobre o pai",
+      "text": "Do seu pai você nunca vai saber nada ao certo.",
+      "start": 92.412,
+      "end": 96.298,
+      "dur": 3.887
     },
     {
       "name": "s_0016",
-      "scene": 3,
-      "scene_title": "infância, marcos de idade",
-      "text": "Nunca mais derruba.",
-      "start": 78.178,
-      "end": 79.608,
-      "dur": 1.43
+      "scene": 2,
+      "scene_title": "cabana, você criança, mãe te conta sobre o pai",
+      "text": "Ela diz que era um escravo do moinho.",
+      "start": 96.678,
+      "end": 99.556,
+      "dur": 2.877
     },
     {
       "name": "s_0017",
-      "scene": 3,
-      "scene_title": "infância, marcos de idade",
-      "text": "Aos sete anos, você vê pela primeira vez venderem alguém: um menino da sua idade, com quem você jogava com ossinhos.",
-      "start": 79.988,
-      "end": 88.025,
-      "dur": 8.036
+      "scene": 2,
+      "scene_title": "cabana, você criança, mãe te conta sobre o pai",
+      "text": "As outras mulheres sorriem quando ela diz isso.",
+      "start": 99.936,
+      "end": 103.974,
+      "dur": 4.038
     },
     {
       "name": "s_0018",
-      "scene": 3,
-      "scene_title": "infância, marcos de idade",
-      "text": "Uma carroça, um homem contando moedas.",
-      "start": 88.405,
-      "end": 91.393,
-      "dur": 2.988
+      "scene": 2,
+      "scene_title": "cabana, você criança, mãe te conta sobre o pai",
+      "text": "Na fazenda quase ninguém sabe ao certo quem é filho de quem — os donos nunca se importaram em perguntar, e as mães aprenderam a não contar tudo.",
+      "start": 104.354,
+      "end": 116.772,
+      "dur": 12.418
     },
     {
       "name": "s_0019",
       "scene": 3,
       "scene_title": "infância, marcos de idade",
-      "text": "Ele nem olha para trás.",
-      "start": 91.773,
-      "end": 93.709,
-      "dur": 1.936
+      "text": "Aos três anos, você cata azeitonas caídas, uma a uma, numa cesta maior que você.",
+      "start": 117.522,
+      "end": 125.295,
+      "dur": 7.774
     },
     {
       "name": "s_0020",
       "scene": 3,
       "scene_title": "infância, marcos de idade",
-      "text": "Naquela noite sua mãe te abraça forte e diz uma frase que você ainda não entende: \"Aqui, não se apegue a nada que respira.\"",
-      "start": 94.089,
-      "end": 103.934,
-      "dur": 9.845
+      "text": "Aos cinco, carrega água — derruba um balde uma vez, apanham na sua mão com uma vara de salgueiro.",
+      "start": 125.675,
+      "end": 134.307,
+      "dur": 8.632
     },
     {
       "name": "s_0021",
-      "scene": 4,
-      "scene_title": "noites de verão, amizade com Tito, cavalinho entalhado",
-      "text": "Mas a vida não é só isso.",
-      "start": 104.684,
-      "end": 106.62,
-      "dur": 1.936
+      "scene": 3,
+      "scene_title": "infância, marcos de idade",
+      "text": "Nunca mais derruba.",
+      "start": 134.687,
+      "end": 136.555,
+      "dur": 1.868
     },
     {
       "name": "s_0022",
-      "scene": 4,
-      "scene_title": "noites de verão, amizade com Tito, cavalinho entalhado",
-      "text": "Há as noites de verão, os homens voltando do campo, alguém tocando flauta, crianças dançando descalças na poeira.",
-      "start": 107,
-      "end": 115.204,
-      "dur": 8.204
+      "scene": 3,
+      "scene_title": "infância, marcos de idade",
+      "text": "Aos sete anos, você vê pela primeira vez venderem alguém: um menino da sua idade, com quem você jogava com ossinhos.",
+      "start": 136.935,
+      "end": 147.081,
+      "dur": 10.146
     },
     {
       "name": "s_0023",
-      "scene": 4,
-      "scene_title": "noites de verão, amizade com Tito, cavalinho entalhado",
-      "text": "Tem Tito, filho do ferreiro, também escravo, dois anos mais velho, magro, orelhas de abano.",
-      "start": 115.584,
-      "end": 122.945,
-      "dur": 7.361
+      "scene": 3,
+      "scene_title": "infância, marcos de idade",
+      "text": "Uma carroça, um homem contando moedas.",
+      "start": 147.461,
+      "end": 151.045,
+      "dur": 3.584
     },
     {
       "name": "s_0024",
-      "scene": 4,
-      "scene_title": "noites de verão, amizade com Tito, cavalinho entalhado",
-      "text": "Aos dez anos ele te dá um cavalinho entalhado num pedaço de madeira.",
-      "start": 123.325,
-      "end": 128.122,
-      "dur": 4.797
+      "scene": 3,
+      "scene_title": "infância, marcos de idade",
+      "text": "Ele nem olha para trás.",
+      "start": 151.425,
+      "end": 153.697,
+      "dur": 2.272
     },
     {
       "name": "s_0025",
-      "scene": 4,
-      "scene_title": "noites de verão, amizade com Tito, cavalinho entalhado",
-      "text": "Você esconde debaixo da sua esteira.",
-      "start": 128.502,
-      "end": 130.944,
-      "dur": 2.442
+      "scene": 3,
+      "scene_title": "infância, marcos de idade",
+      "text": "Ninguém na fazenda fala do assunto depois — como se falar trouxesse azar, ou pior, atenção.",
+      "start": 154.077,
+      "end": 162.355,
+      "dur": 8.278
     },
     {
       "name": "s_0026",
-      "scene": 4,
-      "scene_title": "noites de verão, amizade com Tito, cavalinho entalhado",
-      "text": "É a única coisa no mundo que é sua.",
-      "start": 131.324,
-      "end": 134.017,
-      "dur": 2.693
+      "scene": 3,
+      "scene_title": "infância, marcos de idade",
+      "text": "Naquela noite sua mãe te abraça forte e diz uma frase que você ainda não entende: \"Aqui, não se apegue a nada que respira.\"",
+      "start": 162.735,
+      "end": 175.153,
+      "dur": 12.418
     },
     {
       "name": "s_0027",
-      "scene": 5,
-      "scene_title": "mercado de escravos, venda",
-      "text": "Aos dezessete, o feitor passa pelas cabanas com uma tábua de cera.",
-      "start": 134.767,
-      "end": 139.901,
-      "dur": 5.134
+      "scene": 3,
+      "scene_title": "infância, marcos de idade",
+      "text": "Você pergunta por que ela disse isso.",
+      "start": 175.533,
+      "end": 178.763,
+      "dur": 3.231
     },
     {
       "name": "s_0028",
-      "scene": 5,
-      "scene_title": "mercado de escravos, venda",
-      "text": "Conta, anota.",
-      "start": 140.281,
-      "end": 141.922,
-      "dur": 1.641
+      "scene": 3,
+      "scene_title": "infância, marcos de idade",
+      "text": "Ela só balança a cabeça e apaga a lamparina.",
+      "start": 179.143,
+      "end": 183.131,
+      "dur": 3.988
     },
     {
       "name": "s_0029",
-      "scene": 5,
-      "scene_title": "mercado de escravos, venda",
-      "text": "Para na sua frente um pouco tempo demais.",
-      "start": 142.302,
-      "end": 145.542,
-      "dur": 3.24
+      "scene": 4,
+      "scene_title": "noites de verão, amizade com Tito, cavalinho entalhado",
+      "text": "Mas a vida não é só isso.",
+      "start": 183.881,
+      "end": 186.153,
+      "dur": 2.272
     },
     {
       "name": "s_0030",
-      "scene": 5,
-      "scene_title": "mercado de escravos, venda",
-      "text": "A fazenda tem dívidas.",
-      "start": 145.922,
-      "end": 147.69,
-      "dur": 1.768
+      "scene": 4,
+      "scene_title": "noites de verão, amizade com Tito, cavalinho entalhado",
+      "text": "Há as noites de verão, os homens voltando do campo, alguém tocando flauta, crianças dançando descalças na poeira.",
+      "start": 186.533,
+      "end": 196.426,
+      "dur": 9.894
     },
     {
       "name": "s_0031",
-      "scene": 5,
-      "scene_title": "mercado de escravos, venda",
-      "text": "Precisa vender.",
-      "start": 148.07,
-      "end": 149.291,
-      "dur": 1.221
+      "scene": 4,
+      "scene_title": "noites de verão, amizade com Tito, cavalinho entalhado",
+      "text": "Tem Tito, filho do ferreiro, também escravo, dois anos mais velho, magro, orelhas de abano.",
+      "start": 196.806,
+      "end": 205.438,
+      "dur": 8.632
     },
     {
       "name": "s_0032",
-      "scene": 5,
-      "scene_title": "mercado de escravos, venda",
-      "text": "Uma semana depois você está sobre um estrado de madeira no mercado de escravos de Puteoli.",
-      "start": 149.671,
-      "end": 156.488,
-      "dur": 6.817
+      "scene": 4,
+      "scene_title": "noites de verão, amizade com Tito, cavalinho entalhado",
+      "text": "Aos dez anos ele te dá um cavalinho entalhado num pedaço de madeira.",
+      "start": 205.818,
+      "end": 211.825,
+      "dur": 6.007
     },
     {
       "name": "s_0033",
-      "scene": 5,
-      "scene_title": "mercado de escravos, venda",
-      "text": "Esfregaram óleo na sua pele para brilhar.",
-      "start": 156.868,
-      "end": 159.77,
-      "dur": 2.903
+      "scene": 4,
+      "scene_title": "noites de verão, amizade com Tito, cavalinho entalhado",
+      "text": "Você esconde debaixo da sua esteira.",
+      "start": 212.205,
+      "end": 215.133,
+      "dur": 2.928
     },
     {
       "name": "s_0034",
-      "scene": 5,
-      "scene_title": "mercado de escravos, venda",
-      "text": "Penduraram um cartaz no seu pescoço: idade, origem, uma frase em letras grandes — \"saudável, nunca esteve doente.\"",
-      "start": 160.15,
-      "end": 169.405,
-      "dur": 9.255
+      "scene": 4,
+      "scene_title": "noites de verão, amizade com Tito, cavalinho entalhado",
+      "text": "É a única coisa no mundo que é sua.",
+      "start": 215.513,
+      "end": 218.693,
+      "dur": 3.18
     },
     {
       "name": "s_0035",
       "scene": 5,
       "scene_title": "mercado de escravos, venda",
-      "text": "Homens sobem no estrado, olham seus dentes como se olha os de um cavalo.",
-      "start": 169.785,
-      "end": 174.96,
-      "dur": 5.175
+      "text": "Aos dezessete, o feitor passa pelas cabanas com uma tábua de cera.",
+      "start": 219.443,
+      "end": 225.45,
+      "dur": 6.007
     },
     {
       "name": "s_0036",
       "scene": 5,
       "scene_title": "mercado de escravos, venda",
-      "text": "Um homem magro, de túnica de lã boa, não olha seus dentes.",
-      "start": 175.34,
-      "end": 179.548,
-      "dur": 4.208
+      "text": "Conta, anota.",
+      "start": 225.83,
+      "end": 227.799,
+      "dur": 1.969
     },
     {
       "name": "s_0037",
       "scene": 5,
       "scene_title": "mercado de escravos, venda",
-      "text": "Só pergunta se sua mãe teve filhos saudáveis.",
-      "start": 179.928,
-      "end": 183.041,
-      "dur": 3.113
+      "text": "Para na sua frente um pouco tempo demais.",
+      "start": 228.179,
+      "end": 231.712,
+      "dur": 3.534
     },
     {
       "name": "s_0038",
       "scene": 5,
       "scene_title": "mercado de escravos, venda",
-      "text": "Paga sem discutir.",
-      "start": 183.421,
-      "end": 184.979,
-      "dur": 1.558
+      "text": "A fazenda tem dívidas.",
+      "start": 232.092,
+      "end": 234.263,
+      "dur": 2.171
     },
     {
       "name": "s_0039",
-      "scene": 6,
-      "scene_title": "nova propriedade, villa imensa, cozinha",
-      "text": "Seu novo dono se chama Públio.",
-      "start": 185.729,
-      "end": 187.791,
-      "dur": 2.063
+      "scene": 5,
+      "scene_title": "mercado de escravos, venda",
+      "text": "Precisa vender.",
+      "start": 234.643,
+      "end": 236.157,
+      "dur": 1.514
     },
     {
       "name": "s_0040",
-      "scene": 6,
-      "scene_title": "nova propriedade, villa imensa, cozinha",
-      "text": "Tem uma vila imensa perto de Cápua, vinhas até onde a vista alcança, centenas de escravos.",
-      "start": 188.171,
-      "end": 194.693,
-      "dur": 6.521
+      "scene": 5,
+      "scene_title": "mercado de escravos, venda",
+      "text": "Uma semana depois você está sobre um estrado de madeira no mercado de escravos de Puteoli.",
+      "start": 236.537,
+      "end": 244.412,
+      "dur": 7.875
     },
     {
       "name": "s_0041",
-      "scene": 6,
-      "scene_title": "nova propriedade, villa imensa, cozinha",
-      "text": "Os primeiros dias são estranhamente doces: túnica limpa, mais pão do que você já comeu.",
-      "start": 195.073,
-      "end": 201.51,
-      "dur": 6.437
+      "scene": 5,
+      "scene_title": "mercado de escravos, venda",
+      "text": "Esfregaram óleo na sua pele para brilhar.",
+      "start": 244.792,
+      "end": 248.325,
+      "dur": 3.534
     },
     {
       "name": "s_0042",
-      "scene": 6,
-      "scene_title": "nova propriedade, villa imensa, cozinha",
-      "text": "Não vão te mandar para o campo — vão te colocar na cozinha.",
-      "start": 201.89,
-      "end": 205.72,
-      "dur": 3.83
+      "scene": 5,
+      "scene_title": "mercado de escravos, venda",
+      "text": "Penduraram um cartaz no seu pescoço: idade, origem, uma frase em letras grandes — \"saudável, nunca esteve doente.\"",
+      "start": 248.705,
+      "end": 260.214,
+      "dur": 11.509
     },
     {
       "name": "s_0043",
-      "scene": 6,
-      "scene_title": "nova propriedade, villa imensa, cozinha",
-      "text": "As outras mulheres te olham de um jeito esquisito.",
-      "start": 206.1,
-      "end": 210.056,
-      "dur": 3.956
+      "scene": 5,
+      "scene_title": "mercado de escravos, venda",
+      "text": "Homens sobem no estrado, olham seus dentes como se olha os de um cavalo.",
+      "start": 260.594,
+      "end": 266.904,
+      "dur": 6.31
     },
     {
       "name": "s_0044",
-      "scene": 6,
-      "scene_title": "nova propriedade, villa imensa, cozinha",
-      "text": "Uma escrava velha que faz pão toca sua barriga de passagem e suspira: \"Estão te engordando, bonita.\"",
-      "start": 210.436,
-      "end": 218.177,
-      "dur": 7.741
+      "scene": 5,
+      "scene_title": "mercado de escravos, venda",
+      "text": "Um homem magro, de túnica de lã boa, não olha seus dentes.",
+      "start": 267.284,
+      "end": 272.534,
+      "dur": 5.25
     },
     {
       "name": "s_0045",
-      "scene": 6,
-      "scene_title": "nova propriedade, villa imensa, cozinha",
-      "text": "Você ri, acha que é brincadeira.",
-      "start": 218.557,
-      "end": 220.745,
-      "dur": 2.188
+      "scene": 5,
+      "scene_title": "mercado de escravos, venda",
+      "text": "Só pergunta se sua mãe teve filhos saudáveis.",
+      "start": 272.914,
+      "end": 276.75,
+      "dur": 3.836
     },
     {
       "name": "s_0046",
-      "scene": 7,
-      "scene_title": "hierarquia da vila, ergastulum",
-      "text": "A vila tem quatrocentos escravos, talvez mais.",
-      "start": 221.495,
-      "end": 225.156,
-      "dur": 3.661
+      "scene": 5,
+      "scene_title": "mercado de escravos, venda",
+      "text": "Paga sem discutir.",
+      "start": 277.13,
+      "end": 279.149,
+      "dur": 2.019
     },
     {
       "name": "s_0047",
-      "scene": 7,
-      "scene_title": "hierarquia da vila, ergastulum",
-      "text": "Um sino acorda todo mundo antes do sol.",
-      "start": 225.536,
-      "end": 228.438,
-      "dur": 2.902
+      "scene": 6,
+      "scene_title": "nova propriedade, villa imensa, cozinha",
+      "text": "Seu novo dono se chama Públio.",
+      "start": 279.899,
+      "end": 282.373,
+      "dur": 2.473
     },
     {
       "name": "s_0048",
-      "scene": 7,
-      "scene_title": "hierarquia da vila, ergastulum",
-      "text": "Debaixo do pátio há uma prisão — chamam de ergastulum, um porão sem janelas onde dormem acorrentados os que tentaram fugir.",
-      "start": 228.818,
-      "end": 238.242,
-      "dur": 9.424
+      "scene": 6,
+      "scene_title": "nova propriedade, villa imensa, cozinha",
+      "text": "Tem uma vila imensa perto de Cápua, vinhas até onde a vista alcança, centenas de escravos.",
+      "start": 282.753,
+      "end": 290.88,
+      "dur": 8.127
     },
     {
       "name": "s_0049",
-      "scene": 7,
-      "scene_title": "hierarquia da vila, ergastulum",
-      "text": "Toda manhã eles sobem em fila, acorrentados, e vão para o campo sem dizer palavra.",
-      "start": 238.622,
-      "end": 245.144,
-      "dur": 6.521
+      "scene": 6,
+      "scene_title": "nova propriedade, villa imensa, cozinha",
+      "text": "Os primeiros dias são estranhamente doces: túnica limpa, mais pão do que você já comeu.",
+      "start": 291.26,
+      "end": 298.983,
+      "dur": 7.723
     },
     {
       "name": "s_0050",
-      "scene": 7,
-      "scene_title": "hierarquia da vila, ergastulum",
-      "text": "Uma escrava velha te segura pelo braço: \"Olhe bem.",
-      "start": 245.524,
-      "end": 249.731,
-      "dur": 4.208
+      "scene": 6,
+      "scene_title": "nova propriedade, villa imensa, cozinha",
+      "text": "Não vão te mandar para o campo — vão te colocar na cozinha.",
+      "start": 299.363,
+      "end": 304.209,
+      "dur": 4.846
     },
     {
       "name": "s_0051",
-      "scene": 7,
-      "scene_title": "hierarquia da vila, ergastulum",
-      "text": "Aqui só existem duas formas de estar: ser útil, ou estar lá embaixo.\"",
-      "start": 250.111,
-      "end": 255.792,
-      "dur": 5.681
+      "scene": 6,
+      "scene_title": "nova propriedade, villa imensa, cozinha",
+      "text": "As outras mulheres te olham de um jeito esquisito.",
+      "start": 304.589,
+      "end": 309.081,
+      "dur": 4.493
     },
     {
       "name": "s_0052",
-      "scene": 8,
-      "scene_title": "CTA 1",
-      "text": "Antes de você ver o que esse homem faz na primeira noite, inscreva-se e ative o sininho, se ainda não fez isso.",
-      "start": 256.542,
-      "end": 265.167,
-      "dur": 8.625
+      "scene": 6,
+      "scene_title": "nova propriedade, villa imensa, cozinha",
+      "text": "Uma escrava velha que faz pão toca sua barriga de passagem e suspira: \"Estão te engordando, bonita.\"",
+      "start": 309.461,
+      "end": 318.447,
+      "dur": 8.985
     },
     {
       "name": "s_0053",
-      "scene": 8,
-      "scene_title": "CTA 1",
-      "text": "Me ajuda muito.",
-      "start": 265.547,
-      "end": 266.81,
-      "dur": 1.263
+      "scene": 6,
+      "scene_title": "nova propriedade, villa imensa, cozinha",
+      "text": "Você ri, acha que é brincadeira.",
+      "start": 318.827,
+      "end": 321.502,
+      "dur": 2.675
     },
     {
       "name": "s_0054",
-      "scene": 9,
-      "scene_title": "contubernium, revelação da regra",
-      "text": "Uma noite o feitor manda te chamar.",
-      "start": 267.56,
-      "end": 270.044,
-      "dur": 2.484
+      "scene": 7,
+      "scene_title": "hierarquia da vila, ergastulum",
+      "text": "A vila tem quatrocentos escravos, talvez mais.",
+      "start": 322.252,
+      "end": 326.492,
+      "dur": 4.24
     },
     {
       "name": "s_0055",
-      "scene": 9,
-      "scene_title": "contubernium, revelação da regra",
-      "text": "Há um homem que você nunca viu, alto, de uns trinta anos, escravo das vinhas.",
-      "start": 270.424,
-      "end": 276.651,
-      "dur": 6.226
+      "scene": 7,
+      "scene_title": "hierarquia da vila, ergastulum",
+      "text": "Um sino acorda todo mundo antes do sol.",
+      "start": 326.872,
+      "end": 330.456,
+      "dur": 3.584
     },
     {
       "name": "s_0056",
-      "scene": 9,
-      "scene_title": "contubernium, revelação da regra",
-      "text": "Ele baixa os olhos.",
-      "start": 277.031,
-      "end": 278.419,
-      "dur": 1.388
+      "scene": 7,
+      "scene_title": "hierarquia da vila, ergastulum",
+      "text": "Debaixo do pátio há uma prisão — chamam de ergastulum, um porão sem janelas onde dormem acorrentados os que tentaram fugir.",
+      "start": 330.836,
+      "end": 341.84,
+      "dur": 11.004
     },
     {
       "name": "s_0057",
-      "scene": 9,
-      "scene_title": "contubernium, revelação da regra",
-      "text": "O feitor diz que ele é forte, nunca adoece, já deu bons filhos à fazenda.",
-      "start": 278.799,
-      "end": 284.269,
-      "dur": 5.47
+      "scene": 7,
+      "scene_title": "hierarquia da vila, ergastulum",
+      "text": "Toda manhã eles sobem em fila, acorrentados, e vão para o campo sem dizer palavra.",
+      "start": 342.22,
+      "end": 349.893,
+      "dur": 7.673
     },
     {
       "name": "s_0058",
-      "scene": 9,
-      "scene_title": "contubernium, revelação da regra",
-      "text": "A partir de hoje vocês dividem a cabana.",
-      "start": 284.649,
-      "end": 287.804,
-      "dur": 3.155
+      "scene": 7,
+      "scene_title": "hierarquia da vila, ergastulum",
+      "text": "Uma escrava velha te segura pelo braço: \"Olhe bem.",
+      "start": 350.273,
+      "end": 355.119,
+      "dur": 4.846
     },
     {
       "name": "s_0059",
-      "scene": 9,
-      "scene_title": "contubernium, revelação da regra",
-      "text": "Você pergunta se é um casamento.",
-      "start": 288.184,
-      "end": 290.372,
-      "dur": 2.188
+      "scene": 7,
+      "scene_title": "hierarquia da vila, ergastulum",
+      "text": "Aqui só existem duas formas de estar: ser útil, ou estar lá embaixo.\"",
+      "start": 355.499,
+      "end": 362.061,
+      "dur": 6.562
     },
     {
       "name": "s_0060",
-      "scene": 9,
-      "scene_title": "contubernium, revelação da regra",
-      "text": "O feitor ri.",
-      "start": 290.752,
-      "end": 291.848,
-      "dur": 1.095
+      "scene": 8,
+      "scene_title": "CTA 1",
+      "text": "Antes de você ver o que esse homem faz na primeira noite, inscreva-se e ative o sininho, se ainda não fez isso.",
+      "start": 362.811,
+      "end": 373.109,
+      "dur": 10.298
     },
     {
       "name": "s_0061",
-      "scene": 9,
-      "scene_title": "contubernium, revelação da regra",
-      "text": "Em Roma a lei não reconhece casamento entre escravos.",
-      "start": 292.228,
-      "end": 296.267,
-      "dur": 4.04
+      "scene": 8,
+      "scene_title": "CTA 1",
+      "text": "Me ajuda muito.",
+      "start": 373.489,
+      "end": 375.003,
+      "dur": 1.514
     },
     {
       "name": "s_0062",
       "scene": 9,
       "scene_title": "contubernium, revelação da regra",
-      "text": "Chamam isso de contubernium — compartilhar a mesma tenda, como dois soldados ou dois animais no mesmo estábulo.",
-      "start": 296.647,
-      "end": 305.23,
-      "dur": 8.583
+      "text": "Uma noite o feitor manda te chamar.",
+      "start": 375.753,
+      "end": 379.085,
+      "dur": 3.332
     },
     {
       "name": "s_0063",
       "scene": 9,
       "scene_title": "contubernium, revelação da regra",
-      "text": "E aí você entende, finalmente, a pergunta do mercado.",
-      "start": 305.61,
-      "end": 309.691,
-      "dur": 4.081
+      "text": "Há um homem que você nunca viu, alto, de uns trinta anos, escravo das vinhas.",
+      "start": 379.465,
+      "end": 386.885,
+      "dur": 7.42
     },
     {
       "name": "s_0064",
       "scene": 9,
       "scene_title": "contubernium, revelação da regra",
-      "text": "Públio não te comprou para a cozinha.",
-      "start": 310.071,
-      "end": 312.429,
-      "dur": 2.357
+      "text": "Ele baixa os olhos.",
+      "start": 387.265,
+      "end": 389.082,
+      "dur": 1.817
     },
     {
       "name": "s_0065",
       "scene": 9,
       "scene_title": "contubernium, revelação da regra",
-      "text": "Comprou para fabricar escravos de graça, para sempre.",
-      "start": 312.809,
-      "end": 316.68,
-      "dur": 3.872
+      "text": "O feitor diz que ele é forte, nunca adoece, já deu bons filhos à fazenda.",
+      "start": 389.462,
+      "end": 396.277,
+      "dur": 6.815
     },
     {
       "name": "s_0066",
       "scene": 9,
       "scene_title": "contubernium, revelação da regra",
-      "text": "Um agrônomo romano de verdade — Columela, que existiu e escreveu sobre isso — deixou escrito nos seus tratados de agricultura que o dono devia libertar a escrava que desse três ou mais filhos vivos à propriedade.",
-      "start": 317.06,
-      "end": 332.291,
-      "dur": 15.23
+      "text": "A partir de hoje vocês dividem a cabana.",
+      "start": 396.657,
+      "end": 400.089,
+      "dur": 3.433
     },
     {
       "name": "s_0067",
       "scene": 9,
       "scene_title": "contubernium, revelação da regra",
-      "text": "Públio leu esse livro.",
-      "start": 332.671,
-      "end": 334.101,
-      "dur": 1.431
+      "text": "Você pergunta se é um casamento.",
+      "start": 400.469,
+      "end": 402.993,
+      "dur": 2.524
     },
     {
       "name": "s_0068",
       "scene": 9,
       "scene_title": "contubernium, revelação da regra",
-      "text": "E decidiu aplicar a regra.",
-      "start": 334.481,
-      "end": 336.417,
-      "dur": 1.936
+      "text": "O feitor ri.",
+      "start": 403.373,
+      "end": 404.635,
+      "dur": 1.262
     },
     {
       "name": "s_0069",
-      "scene": 10,
-      "scene_title": "rotina, Rufo, relação forçada",
-      "text": "O homem se chama Rufo.",
-      "start": 337.167,
-      "end": 338.893,
-      "dur": 1.726
+      "scene": 9,
+      "scene_title": "contubernium, revelação da regra",
+      "text": "Em Roma a lei não reconhece casamento entre escravos.",
+      "start": 405.015,
+      "end": 409.912,
+      "dur": 4.896
     },
     {
       "name": "s_0070",
-      "scene": 10,
-      "scene_title": "rotina, Rufo, relação forçada",
-      "text": "Na primeira noite senta no canto mais longe possível.",
-      "start": 339.273,
-      "end": 343.566,
-      "dur": 4.292
+      "scene": 9,
+      "scene_title": "contubernium, revelação da regra",
+      "text": "Chamam isso de contubernium — compartilhar a mesma tenda, como dois soldados ou dois animais no mesmo estábulo.",
+      "start": 410.292,
+      "end": 419.933,
+      "dur": 9.641
     },
     {
       "name": "s_0071",
-      "scene": 10,
-      "scene_title": "rotina, Rufo, relação forçada",
-      "text": "Não te toca.",
-      "start": 343.946,
-      "end": 345.083,
-      "dur": 1.137
+      "scene": 9,
+      "scene_title": "contubernium, revelação da regra",
+      "text": "E aí você entende, finalmente, a pergunta do mercado.",
+      "start": 420.313,
+      "end": 424.805,
+      "dur": 4.493
     },
     {
       "name": "s_0072",
-      "scene": 10,
-      "scene_title": "rotina, Rufo, relação forçada",
-      "text": "Diz, bem baixinho, que sente muito.",
-      "start": 345.463,
-      "end": 348.574,
-      "dur": 3.112
+      "scene": 9,
+      "scene_title": "contubernium, revelação da regra",
+      "text": "Públio não te comprou para a cozinha.",
+      "start": 425.185,
+      "end": 428.164,
+      "dur": 2.978
     },
     {
       "name": "s_0073",
-      "scene": 10,
-      "scene_title": "rotina, Rufo, relação forçada",
-      "text": "Conta que teve outra mulher antes, em outra cabana.",
-      "start": 348.954,
-      "end": 352.573,
-      "dur": 3.619
+      "scene": 9,
+      "scene_title": "contubernium, revelação da regra",
+      "text": "Comprou para fabricar escravos de graça, para sempre.",
+      "start": 428.544,
+      "end": 433.238,
+      "dur": 4.694
     },
     {
       "name": "s_0074",
-      "scene": 10,
-      "scene_title": "rotina, Rufo, relação forçada",
-      "text": "Deu três filhos a ela.",
-      "start": 352.953,
-      "end": 354.637,
-      "dur": 1.684
+      "scene": 9,
+      "scene_title": "contubernium, revelação da regra",
+      "text": "Um agrônomo romano de verdade — Columela, que existiu e escreveu sobre isso — deixou escrito nos seus tratados de agricultura que o dono devia libertar a escrava que desse três ou mais filhos vivos à propriedade.",
+      "start": 433.618,
+      "end": 452.194,
+      "dur": 18.576
     },
     {
       "name": "s_0075",
-      "scene": 10,
-      "scene_title": "rotina, Rufo, relação forçada",
-      "text": "Depois a venderam, porque não conseguia mais engravidar.",
-      "start": 355.017,
-      "end": 358.762,
-      "dur": 3.745
+      "scene": 9,
+      "scene_title": "contubernium, revelação da regra",
+      "text": "Públio leu esse livro.",
+      "start": 452.574,
+      "end": 454.745,
+      "dur": 2.171
     },
     {
       "name": "s_0076",
-      "scene": 10,
-      "scene_title": "rotina, Rufo, relação forçada",
-      "text": "Você entende que ele não escolheu mais do que você.",
-      "start": 359.142,
-      "end": 362.34,
-      "dur": 3.198
+      "scene": 9,
+      "scene_title": "contubernium, revelação da regra",
+      "text": "E decidiu aplicar a regra.",
+      "start": 455.125,
+      "end": 457.396,
+      "dur": 2.272
     },
     {
       "name": "s_0077",
-      "scene": 11,
-      "scene_title": "as outras noites",
-      "text": "E depois tem as outras noites — essas de que as mulheres da vila nunca falam entre si.",
-      "start": 363.09,
-      "end": 369.064,
-      "dur": 5.974
+      "scene": 10,
+      "scene_title": "rotina, Rufo, relação forçada",
+      "text": "O homem se chama Rufo.",
+      "start": 458.146,
+      "end": 460.519,
+      "dur": 2.373
     },
     {
       "name": "s_0078",
-      "scene": 11,
-      "scene_title": "as outras noites",
-      "text": "De vez em quando um rapaz da casa vem buscar uma delas.",
-      "start": 369.444,
-      "end": 372.894,
-      "dur": 3.45
+      "scene": 10,
+      "scene_title": "rotina, Rufo, relação forçada",
+      "text": "Na primeira noite senta no canto mais longe possível.",
+      "start": 460.899,
+      "end": 465.694,
+      "dur": 4.795
     },
     {
       "name": "s_0079",
-      "scene": 11,
-      "scene_title": "as outras noites",
-      "text": "Não precisa dizer para quê.",
-      "start": 373.274,
-      "end": 375.209,
-      "dur": 1.935
+      "scene": 10,
+      "scene_title": "rotina, Rufo, relação forçada",
+      "text": "Não te toca.",
+      "start": 466.074,
+      "end": 467.437,
+      "dur": 1.363
     },
     {
       "name": "s_0080",
-      "scene": 11,
-      "scene_title": "as outras noites",
-      "text": "Em Roma, o corpo de uma escrava pertence ao seu dono.",
-      "start": 375.589,
-      "end": 379.88,
-      "dur": 4.291
+      "scene": 10,
+      "scene_title": "rotina, Rufo, relação forçada",
+      "text": "Diz, bem baixinho, que sente muito.",
+      "start": 467.817,
+      "end": 471.452,
+      "dur": 3.634
     },
     {
       "name": "s_0081",
-      "scene": 11,
-      "scene_title": "as outras noites",
-      "text": "Não é segredo, nem crime.",
-      "start": 380.26,
-      "end": 382.365,
-      "dur": 2.104
+      "scene": 10,
+      "scene_title": "rotina, Rufo, relação forçada",
+      "text": "Conta que teve outra mulher antes, em outra cabana.",
+      "start": 471.832,
+      "end": 476.324,
+      "dur": 4.493
     },
     {
       "name": "s_0082",
-      "scene": 11,
-      "scene_title": "as outras noites",
-      "text": "É a lei.",
-      "start": 382.745,
-      "end": 383.671,
-      "dur": 0.927
+      "scene": 10,
+      "scene_title": "rotina, Rufo, relação forçada",
+      "text": "Deu três filhos a ela.",
+      "start": 476.704,
+      "end": 478.774,
+      "dur": 2.07
     },
     {
       "name": "s_0083",
-      "scene": 12,
-      "scene_title": "primeiro filho, registro",
-      "text": "Você dá à luz na primavera.",
-      "start": 384.421,
-      "end": 386.4,
-      "dur": 1.979
+      "scene": 10,
+      "scene_title": "rotina, Rufo, relação forçada",
+      "text": "Depois a venderam, porque não conseguia mais engravidar.",
+      "start": 479.154,
+      "end": 483.495,
+      "dur": 4.341
     },
     {
       "name": "s_0084",
-      "scene": 12,
-      "scene_title": "primeiro filho, registro",
-      "text": "Uma parteira segura suas mãos.",
-      "start": 386.78,
-      "end": 389.137,
-      "dur": 2.357
+      "scene": 10,
+      "scene_title": "rotina, Rufo, relação forçada",
+      "text": "Você entende que ele não escolheu mais do que você.",
+      "start": 483.875,
+      "end": 487.812,
+      "dur": 3.937
     },
     {
       "name": "s_0085",
-      "scene": 12,
-      "scene_title": "primeiro filho, registro",
-      "text": "A capataz-mulher da vila está num canto, caderno sobre os joelhos.",
-      "start": 389.517,
-      "end": 394.649,
-      "dur": 5.132
+      "scene": 11,
+      "scene_title": "as outras noites",
+      "text": "E depois tem as outras noites — essas de que as mulheres da vila nunca falam entre si.",
+      "start": 488.562,
+      "end": 496.033,
+      "dur": 7.471
     },
     {
       "name": "s_0086",
-      "scene": 12,
-      "scene_title": "primeiro filho, registro",
-      "text": "Quando termina, a parteira ergue o bebê até a lamparina.",
-      "start": 395.029,
-      "end": 399.489,
-      "dur": 4.46
+      "scene": 11,
+      "scene_title": "as outras noites",
+      "text": "De vez em quando um rapaz da casa vem buscar uma delas.",
+      "start": 496.413,
+      "end": 501.209,
+      "dur": 4.795
     },
     {
       "name": "s_0087",
-      "scene": 12,
-      "scene_title": "primeiro filho, registro",
-      "text": "Olha entre as pernas.",
-      "start": 399.869,
-      "end": 401.763,
-      "dur": 1.894
+      "scene": 11,
+      "scene_title": "as outras noites",
+      "text": "Não precisa dizer para quê.",
+      "start": 501.589,
+      "end": 503.709,
+      "dur": 2.12
     },
     {
       "name": "s_0088",
-      "scene": 12,
-      "scene_title": "primeiro filho, registro",
-      "text": "Escreve algo.",
-      "start": 402.143,
-      "end": 403.448,
-      "dur": 1.305
+      "scene": 11,
+      "scene_title": "as outras noites",
+      "text": "Em Roma, o corpo de uma escrava pertence ao seu dono.",
+      "start": 504.089,
+      "end": 508.682,
+      "dur": 4.594
     },
     {
       "name": "s_0089",
-      "scene": 12,
-      "scene_title": "primeiro filho, registro",
-      "text": "Um menino.",
-      "start": 403.828,
-      "end": 404.84,
-      "dur": 1.012
+      "scene": 11,
+      "scene_title": "as outras noites",
+      "text": "Não é segredo, nem crime.",
+      "start": 509.062,
+      "end": 511.586,
+      "dur": 2.524
     },
     {
       "name": "s_0090",
-      "scene": 12,
-      "scene_title": "primeiro filho, registro",
-      "text": "Um.",
-      "start": 405.22,
-      "end": 405.894,
-      "dur": 0.674
+      "scene": 11,
+      "scene_title": "as outras noites",
+      "text": "É a lei.",
+      "start": 511.966,
+      "end": 513.026,
+      "dur": 1.06
     },
     {
       "name": "s_0091",
       "scene": 12,
       "scene_title": "primeiro filho, registro",
-      "text": "Faltam dois ou três, dependendo de como Públio decidir contar.",
-      "start": 406.274,
-      "end": 410.984,
-      "dur": 4.71
+      "text": "Você dá à luz na primavera.",
+      "start": 513.776,
+      "end": 516.553,
+      "dur": 2.776
     },
     {
       "name": "s_0092",
-      "scene": 13,
-      "scene_title": "filhos levados, Saturnais",
-      "text": "O menino tem oito meses quando o levam para ficar com as outras crianças da fazenda — porque mulher que ainda amamenta engravida mais devagar, e a fazenda não tem tempo para esperar.",
-      "start": 411.734,
-      "end": 424.817,
-      "dur": 13.084
+      "scene": 12,
+      "scene_title": "primeiro filho, registro",
+      "text": "Uma parteira segura suas mãos.",
+      "start": 516.933,
+      "end": 519.557,
+      "dur": 2.625
     },
     {
       "name": "s_0093",
-      "scene": 13,
-      "scene_title": "filhos levados, Saturnais",
-      "text": "Em dezembro há as Saturnais: alguns dias em que o mundo vira de cabeça para baixo, escravos podem beber, jogar dados, dizer o que pensam.",
-      "start": 425.197,
-      "end": 436.556,
-      "dur": 11.359
+      "scene": 12,
+      "scene_title": "primeiro filho, registro",
+      "text": "A capataz-mulher da vila está num canto, caderno sobre os joelhos.",
+      "start": 519.937,
+      "end": 525.49,
+      "dur": 5.553
     },
     {
       "name": "s_0094",
-      "scene": 13,
-      "scene_title": "filhos levados, Saturnais",
-      "text": "Nesse ano, Públio mesmo te oferece uma taça de vinho, pergunta pelo seu filho mais velho pelo nome.",
-      "start": 436.936,
-      "end": 443.711,
-      "dur": 6.774
+      "scene": 12,
+      "scene_title": "primeiro filho, registro",
+      "text": "Quando termina, a parteira ergue o bebê até a lamparina.",
+      "start": 525.87,
+      "end": 530.918,
+      "dur": 5.048
     },
     {
       "name": "s_0095",
-      "scene": 13,
-      "scene_title": "filhos levados, Saturnais",
-      "text": "Por uma noite, você quase sente que é alguém.",
-      "start": 444.091,
-      "end": 447.583,
-      "dur": 3.493
+      "scene": 12,
+      "scene_title": "primeiro filho, registro",
+      "text": "Olha entre as pernas.",
+      "start": 531.298,
+      "end": 533.872,
+      "dur": 2.574
     },
     {
       "name": "s_0096",
-      "scene": 13,
-      "scene_title": "filhos levados, Saturnais",
-      "text": "No dia seguinte, a festa acabou, e o feitor já está lembrando que faz quase um ano do seu último filho.",
-      "start": 447.963,
-      "end": 454.737,
-      "dur": 6.774
+      "scene": 12,
+      "scene_title": "primeiro filho, registro",
+      "text": "Escreve algo.",
+      "start": 534.252,
+      "end": 535.666,
+      "dur": 1.413
     },
     {
       "name": "s_0097",
-      "scene": 14,
-      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
-      "text": "A segunda é menina.",
-      "start": 455.487,
-      "end": 457.213,
-      "dur": 1.726
+      "scene": 12,
+      "scene_title": "primeiro filho, registro",
+      "text": "Um menino.",
+      "start": 536.046,
+      "end": 537.207,
+      "dur": 1.161
     },
     {
       "name": "s_0098",
-      "scene": 14,
-      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
-      "text": "Não conta — uma menina rende menos.",
-      "start": 457.593,
-      "end": 460.538,
-      "dur": 2.945
+      "scene": 12,
+      "scene_title": "primeiro filho, registro",
+      "text": "Um.",
+      "start": 537.587,
+      "end": 538.445,
+      "dur": 0.858
     },
     {
       "name": "s_0099",
-      "scene": 14,
-      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
-      "text": "O terceiro é menino, morre de febre com três semanas.",
-      "start": 460.918,
-      "end": 464.747,
-      "dur": 3.829
+      "scene": 12,
+      "scene_title": "primeiro filho, registro",
+      "text": "Faltam dois ou três, dependendo de como Públio decidir contar.",
+      "start": 538.825,
+      "end": 544.024,
+      "dur": 5.199
     },
     {
       "name": "s_0100",
-      "scene": 14,
-      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
-      "text": "Também não conta.",
-      "start": 465.127,
-      "end": 466.349,
-      "dur": 1.222
+      "scene": 13,
+      "scene_title": "filhos levados, Saturnais",
+      "text": "O menino tem oito meses quando o levam para ficar com as outras crianças da fazenda — porque mulher que ainda amamenta engravida mais devagar, e a fazenda não tem tempo para esperar.",
+      "start": 544.774,
+      "end": 560.17,
+      "dur": 15.396
     },
     {
       "name": "s_0101",
-      "scene": 14,
-      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
-      "text": "Na cabana ao lado está Flávia: chegou três anos antes de você, já tem três filhos vivos.",
-      "start": 466.729,
-      "end": 473.671,
-      "dur": 6.942
+      "scene": 13,
+      "scene_title": "filhos levados, Saturnais",
+      "text": "Em dezembro há as Saturnais: alguns dias em que o mundo vira de cabeça para baixo, escravos podem beber, jogar dados, dizer o que pensam.",
+      "start": 560.55,
+      "end": 573.674,
+      "dur": 13.124
     },
     {
       "name": "s_0102",
-      "scene": 14,
-      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
-      "text": "Mais um e será livre.",
-      "start": 474.051,
-      "end": 476.071,
-      "dur": 2.02
+      "scene": 13,
+      "scene_title": "filhos levados, Saturnais",
+      "text": "Nesse ano, Públio mesmo te oferece uma taça de vinho, pergunta pelo seu filho mais velho pelo nome.",
+      "start": 574.054,
+      "end": 582.131,
+      "dur": 8.077
     },
     {
       "name": "s_0103",
-      "scene": 14,
-      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
-      "text": "No começo ela te ajuda.",
-      "start": 476.451,
-      "end": 478.175,
-      "dur": 1.723
+      "scene": 13,
+      "scene_title": "filhos levados, Saturnais",
+      "text": "Por uma noite, você quase sente que é alguém.",
+      "start": 582.511,
+      "end": 586.347,
+      "dur": 3.836
     },
     {
       "name": "s_0104",
-      "scene": 14,
-      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
-      "text": "Depois, com seu segundo filho, algo muda entre vocês — ela tem medo.",
-      "start": 478.555,
-      "end": 484.235,
-      "dur": 5.68
+      "scene": 13,
+      "scene_title": "filhos levados, Saturnais",
+      "text": "No dia seguinte, a festa acabou, e o feitor já está lembrando que faz quase um ano do seu último filho.",
+      "start": 586.727,
+      "end": 596.217,
+      "dur": 9.49
     },
     {
       "name": "s_0105",
       "scene": 14,
       "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
-      "text": "Quanto mais mulheres derem filhos, menos pressa o dono tem de libertar alguém.",
-      "start": 484.615,
-      "end": 490.044,
-      "dur": 5.429
+      "text": "A segunda é menina.",
+      "start": 596.967,
+      "end": 599.138,
+      "dur": 2.171
     },
     {
       "name": "s_0106",
-      "scene": 15,
-      "scene_title": "CTA 2 (texto final corrigido 15-dez), meio do vídeo (~09:00)",
-      "text": "Se você ainda não se inscreveu, inscreva-se e ative o sininho agora, antes de ver o que vem a seguir.",
-      "start": 490.794,
-      "end": 498.535,
-      "dur": 7.741
+      "scene": 14,
+      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
+      "text": "Não conta — uma menina rende menos.",
+      "start": 599.518,
+      "end": 603.102,
+      "dur": 3.584
     },
     {
       "name": "s_0107",
-      "scene": 16,
-      "scene_title": "Rufo mutilado, vendido para as minas",
-      "text": "Um ano depois, uma trave esmaga a mão de Rufo.",
-      "start": 499.285,
-      "end": 503.451,
-      "dur": 4.166
+      "scene": 14,
+      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
+      "text": "O terceiro é menino, morre de febre com três semanas.",
+      "start": 603.482,
+      "end": 608.176,
+      "dur": 4.694
     },
     {
       "name": "s_0108",
-      "scene": 16,
-      "scene_title": "Rufo mutilado, vendido para as minas",
-      "text": "Três dedos param de se mexer.",
-      "start": 503.831,
-      "end": 506.146,
-      "dur": 2.315
+      "scene": 14,
+      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
+      "text": "Também não conta.",
+      "start": 608.556,
+      "end": 610.071,
+      "dur": 1.514
     },
     {
       "name": "s_0109",
-      "scene": 16,
-      "scene_title": "Rufo mutilado, vendido para as minas",
-      "text": "Um escravo das vinhas que não pode mais podar não serve para nada.",
-      "start": 506.526,
-      "end": 511.532,
-      "dur": 5.006
+      "scene": 14,
+      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
+      "text": "Na cabana ao lado está Flávia: chegou três anos antes de você, já tem três filhos vivos.",
+      "start": 610.451,
+      "end": 618.779,
+      "dur": 8.329
     },
     {
       "name": "s_0110",
-      "scene": 16,
-      "scene_title": "Rufo mutilado, vendido para as minas",
-      "text": "O feitor não bate nele — nem cuida.",
-      "start": 511.912,
-      "end": 514.606,
-      "dur": 2.693
+      "scene": 14,
+      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
+      "text": "Mais um e será livre.",
+      "start": 619.159,
+      "end": 621.532,
+      "dur": 2.373
     },
     {
       "name": "s_0111",
-      "scene": 16,
-      "scene_title": "Rufo mutilado, vendido para as minas",
-      "text": "Anota na tábua.",
-      "start": 514.986,
-      "end": 516.332,
-      "dur": 1.347
+      "scene": 14,
+      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
+      "text": "No começo ela te ajuda.",
+      "start": 621.912,
+      "end": 623.982,
+      "dur": 2.07
     },
     {
       "name": "s_0112",
-      "scene": 16,
-      "scene_title": "Rufo mutilado, vendido para as minas",
-      "text": "Um mês depois vendem Rufo para uma mina de enxofre junto a um vulcão.",
-      "start": 516.712,
-      "end": 522.476,
-      "dur": 5.764
+      "scene": 14,
+      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
+      "text": "Depois, com seu segundo filho, algo muda entre vocês — ela tem medo.",
+      "start": 624.362,
+      "end": 630.369,
+      "dur": 6.007
     },
     {
       "name": "s_0113",
-      "scene": 16,
-      "scene_title": "Rufo mutilado, vendido para as minas",
-      "text": "Ninguém volta de lá.",
-      "start": 522.856,
-      "end": 524.329,
-      "dur": 1.473
+      "scene": 14,
+      "scene_title": "segundo filho (menina), terceiro (morre), rival Flávia",
+      "text": "Quanto mais mulheres derem filhos, menos pressa o dono tem de libertar alguém.",
+      "start": 630.749,
+      "end": 637.21,
+      "dur": 6.461
     },
     {
       "name": "s_0114",
-      "scene": 16,
-      "scene_title": "Rufo mutilado, vendido para as minas",
-      "text": "Na manhã em que o levam, ele passa devagar pela sua cabana e desliza na mão do seu filho mais novo um cavalinho de madeira entalhado com a mão boa.",
-      "start": 524.709,
-      "end": 534.932,
-      "dur": 10.223
+      "scene": 15,
+      "scene_title": "CTA 2 (texto final corrigido 15-dez), meio do vídeo (~09:00)",
+      "text": "Se você ainda não se inscreveu, inscreva-se e ative o sininho agora, antes de ver o que vem a seguir.",
+      "start": 637.96,
+      "end": 647.147,
+      "dur": 9.187
     },
     {
       "name": "s_0115",
       "scene": 16,
       "scene_title": "Rufo mutilado, vendido para as minas",
-      "text": "O mesmo cavalinho de Tito, anos atrás.",
-      "start": 535.312,
-      "end": 538.424,
-      "dur": 3.112
+      "text": "Um ano depois, uma trave esmaga a mão de Rufo.",
+      "start": 647.897,
+      "end": 652.692,
+      "dur": 4.795
     },
     {
       "name": "s_0116",
       "scene": 16,
       "scene_title": "Rufo mutilado, vendido para as minas",
-      "text": "Ele não sabia.",
-      "start": 538.804,
-      "end": 540.11,
-      "dur": 1.306
+      "text": "Três dedos param de se mexer.",
+      "start": 653.072,
+      "end": 655.798,
+      "dur": 2.726
     },
     {
       "name": "s_0117",
       "scene": 16,
       "scene_title": "Rufo mutilado, vendido para as minas",
-      "text": "Você sabe.",
-      "start": 540.49,
-      "end": 541.501,
-      "dur": 1.011
+      "text": "Um escravo das vinhas que não pode mais podar não serve para nada.",
+      "start": 656.178,
+      "end": 662.034,
+      "dur": 5.856
     },
     {
       "name": "s_0118",
       "scene": 16,
       "scene_title": "Rufo mutilado, vendido para as minas",
-      "text": "É a primeira vez que você chora desde que chegou à vila.",
-      "start": 541.881,
-      "end": 545.541,
-      "dur": 3.66
+      "text": "O feitor não bate nele — nem cuida.",
+      "start": 662.414,
+      "end": 665.493,
+      "dur": 3.079
     },
     {
       "name": "s_0119",
-      "scene": 17,
-      "scene_title": "quarto filho, exigência de liberdade",
-      "text": "Você tem o quarto filho vivo aos vinte e cinco anos.",
-      "start": 546.291,
-      "end": 550.204,
-      "dur": 3.913
+      "scene": 16,
+      "scene_title": "Rufo mutilado, vendido para as minas",
+      "text": "Anota na tábua.",
+      "start": 665.873,
+      "end": 667.539,
+      "dur": 1.666
     },
     {
       "name": "s_0120",
-      "scene": 17,
-      "scene_title": "quarto filho, exigência de liberdade",
-      "text": "Parece ter quarenta.",
-      "start": 550.584,
-      "end": 552.268,
-      "dur": 1.684
+      "scene": 16,
+      "scene_title": "Rufo mutilado, vendido para as minas",
+      "text": "Um mês depois vendem Rufo para uma mina de enxofre junto a um vulcão.",
+      "start": 667.919,
+      "end": 675.036,
+      "dur": 7.117
     },
     {
       "name": "s_0121",
-      "scene": 17,
-      "scene_title": "quarto filho, exigência de liberdade",
-      "text": "Vai até o feitor, exige sua liberdade.",
-      "start": 552.648,
-      "end": 556.099,
-      "dur": 3.451
+      "scene": 16,
+      "scene_title": "Rufo mutilado, vendido para as minas",
+      "text": "Ninguém volta de lá.",
+      "start": 675.416,
+      "end": 677.233,
+      "dur": 1.817
     },
     {
       "name": "s_0122",
-      "scene": 17,
-      "scene_title": "quarto filho, exigência de liberdade",
-      "text": "Ele vai buscar Públio.",
-      "start": 556.479,
-      "end": 558.036,
-      "dur": 1.558
+      "scene": 16,
+      "scene_title": "Rufo mutilado, vendido para as minas",
+      "text": "Na manhã em que o levam, ele passa devagar pela sua cabana e desliza na mão do seu filho mais novo um cavalinho de madeira entalhado com a mão boa.",
+      "start": 677.613,
+      "end": 690.283,
+      "dur": 12.67
     },
     {
       "name": "s_0123",
-      "scene": 17,
-      "scene_title": "quarto filho, exigência de liberdade",
-      "text": "Públio nem lembra seu nome — mas lembra do próprio livro.",
-      "start": 558.416,
-      "end": 562.582,
-      "dur": 4.166
+      "scene": 16,
+      "scene_title": "Rufo mutilado, vendido para as minas",
+      "text": "O mesmo cavalinho de Tito, anos atrás.",
+      "start": 690.663,
+      "end": 694.449,
+      "dur": 3.786
     },
     {
       "name": "s_0124",
-      "scene": 17,
-      "scene_title": "quarto filho, exigência de liberdade",
-      "text": "Um dono que não cumpre a palavra é ruim para o trabalho dos outros.",
-      "start": 562.962,
-      "end": 567.8,
-      "dur": 4.838
+      "scene": 16,
+      "scene_title": "Rufo mutilado, vendido para as minas",
+      "text": "Ele não sabia.",
+      "start": 694.829,
+      "end": 696.344,
+      "dur": 1.514
     },
     {
       "name": "s_0125",
-      "scene": 17,
-      "scene_title": "quarto filho, exigência de liberdade",
-      "text": "As outras mulheres estão olhando.",
-      "start": 568.18,
-      "end": 570.706,
-      "dur": 2.525
+      "scene": 16,
+      "scene_title": "Rufo mutilado, vendido para as minas",
+      "text": "Você sabe.",
+      "start": 696.724,
+      "end": 697.935,
+      "dur": 1.212
     },
     {
       "name": "s_0126",
-      "scene": 17,
-      "scene_title": "quarto filho, exigência de liberdade",
-      "text": "Ele diz que sim.",
-      "start": 571.086,
-      "end": 572.473,
-      "dur": 1.388
+      "scene": 16,
+      "scene_title": "Rufo mutilado, vendido para as minas",
+      "text": "É a primeira vez que você chora desde que chegou à vila.",
+      "start": 698.315,
+      "end": 702.808,
+      "dur": 4.493
     },
     {
       "name": "s_0127",
-      "scene": 18,
-      "scene_title": "manumissão, imposto, twist final",
-      "text": "Levam você à cidade, diante de um magistrado.",
-      "start": 573.223,
-      "end": 576.926,
-      "dur": 3.703
+      "scene": 17,
+      "scene_title": "quarto filho, exigência de liberdade",
+      "text": "Você tem o quarto filho vivo aos vinte e cinco anos.",
+      "start": 703.558,
+      "end": 708.757,
+      "dur": 5.199
     },
     {
       "name": "s_0128",
-      "scene": 18,
-      "scene_title": "manumissão, imposto, twist final",
-      "text": "Tocam seu ombro com uma vara, alguém recita uma fórmula.",
-      "start": 577.306,
-      "end": 581.178,
-      "dur": 3.872
+      "scene": 17,
+      "scene_title": "quarto filho, exigência de liberdade",
+      "text": "Parece ter quarenta.",
+      "start": 709.137,
+      "end": 711.207,
+      "dur": 2.07
     },
     {
       "name": "s_0129",
-      "scene": 18,
-      "scene_title": "manumissão, imposto, twist final",
-      "text": "Colocam na sua cabeça o gorro de feltro dos libertos.",
-      "start": 581.558,
-      "end": 585.767,
-      "dur": 4.208
+      "scene": 17,
+      "scene_title": "quarto filho, exigência de liberdade",
+      "text": "Vai até o feitor, exige sua liberdade.",
+      "start": 711.587,
+      "end": 715.625,
+      "dur": 4.038
     },
     {
       "name": "s_0130",
-      "scene": 18,
-      "scene_title": "manumissão, imposto, twist final",
-      "text": "Você é livre.",
-      "start": 586.147,
-      "end": 587.368,
-      "dur": 1.222
+      "scene": 17,
+      "scene_title": "quarto filho, exigência de liberdade",
+      "text": "Ele vai buscar Públio.",
+      "start": 716.005,
+      "end": 717.822,
+      "dur": 1.817
     },
     {
       "name": "s_0131",
-      "scene": 18,
-      "scene_title": "manumissão, imposto, twist final",
-      "text": "Quase — falta um detalhe: Roma cobra um imposto sobre cada escravo liberado, a vigésima parte do seu valor, e cabe a você pagar.",
-      "start": 587.748,
-      "end": 597.887,
-      "dur": 10.139
+      "scene": 17,
+      "scene_title": "quarto filho, exigência de liberdade",
+      "text": "Públio nem lembra seu nome — mas lembra do próprio livro.",
+      "start": 718.202,
+      "end": 723.099,
+      "dur": 4.896
     },
     {
       "name": "s_0132",
-      "scene": 18,
-      "scene_title": "manumissão, imposto, twist final",
-      "text": "Você deve dinheiro ao Estado pelo direito de não pertencer a ninguém.",
-      "start": 598.267,
-      "end": 603.233,
-      "dur": 4.966
+      "scene": 17,
+      "scene_title": "quarto filho, exigência de liberdade",
+      "text": "Um dono que não cumpre a palavra é ruim para o trabalho dos outros.",
+      "start": 723.479,
+      "end": 729.132,
+      "dur": 5.654
     },
     {
       "name": "s_0133",
-      "scene": 18,
-      "scene_title": "manumissão, imposto, twist final",
-      "text": "E então vem a última regra, a que ninguém te contou antes: um filho nascido de escrava é escravo para sempre, mesmo que a mãe seja libertada depois.",
-      "start": 603.613,
-      "end": 614.803,
-      "dur": 11.19
+      "scene": 17,
+      "scene_title": "quarto filho, exigência de liberdade",
+      "text": "As outras mulheres estão olhando.",
+      "start": 729.512,
+      "end": 732.49,
+      "dur": 2.978
     },
     {
       "name": "s_0134",
-      "scene": 18,
-      "scene_title": "manumissão, imposto, twist final",
-      "text": "Seus quatro filhos continuam sendo de Públio.",
-      "start": 615.183,
-      "end": 618.38,
-      "dur": 3.198
+      "scene": 17,
+      "scene_title": "quarto filho, exigência de liberdade",
+      "text": "Ele diz que sim.",
+      "start": 732.87,
+      "end": 734.435,
+      "dur": 1.565
     },
     {
       "name": "s_0135",
       "scene": 18,
       "scene_title": "manumissão, imposto, twist final",
-      "text": "Você pagou sua liberdade com eles.",
-      "start": 618.76,
-      "end": 621.244,
-      "dur": 2.484
+      "text": "Levam você à cidade, diante de um magistrado.",
+      "start": 735.185,
+      "end": 739.577,
+      "dur": 4.392
     },
     {
       "name": "s_0136",
-      "scene": 19,
-      "scene_title": "encerramento, reencontro, âncora",
-      "text": "Anos depois, numa cidade próxima, um homem de cabelo grisalho e orelhas de abano para diante da sua banca no mercado.",
-      "start": 621.994,
-      "end": 630.786,
-      "dur": 8.792
+      "scene": 18,
+      "scene_title": "manumissão, imposto, twist final",
+      "text": "Tocam seu ombro com uma vara, alguém recita uma fórmula.",
+      "start": 739.957,
+      "end": 744.651,
+      "dur": 4.694
     },
     {
       "name": "s_0137",
-      "scene": 19,
-      "scene_title": "encerramento, reencontro, âncora",
-      "text": "É Tito.",
-      "start": 631.166,
-      "end": 632.093,
-      "dur": 0.927
+      "scene": 18,
+      "scene_title": "manumissão, imposto, twist final",
+      "text": "Colocam na sua cabeça o gorro de feltro dos libertos.",
+      "start": 745.031,
+      "end": 749.978,
+      "dur": 4.947
     },
     {
       "name": "s_0138",
-      "scene": 19,
-      "scene_title": "encerramento, reencontro, âncora",
-      "text": "Libertaram-no também, há anos.",
-      "start": 632.473,
-      "end": 635.167,
-      "dur": 2.695
+      "scene": 18,
+      "scene_title": "manumissão, imposto, twist final",
+      "text": "Você é livre.",
+      "start": 750.358,
+      "end": 751.721,
+      "dur": 1.363
     },
     {
       "name": "s_0139",
-      "scene": 19,
-      "scene_title": "encerramento, reencontro, âncora",
-      "text": "Pergunta se você guardou o cavalinho de madeira.",
-      "start": 635.547,
-      "end": 638.871,
-      "dur": 3.324
+      "scene": 18,
+      "scene_title": "manumissão, imposto, twist final",
+      "text": "Quase — falta um detalhe: Roma cobra um imposto sobre cada escravo liberado, a vigésima parte do seu valor, e cabe a você pagar.",
+      "start": 752.101,
+      "end": 764.569,
+      "dur": 12.468
     },
     {
       "name": "s_0140",
-      "scene": 19,
-      "scene_title": "encerramento, reencontro, âncora",
-      "text": "Você diz que não — ficou debaixo de uma esteira vinte anos atrás.",
-      "start": 639.251,
-      "end": 644.217,
-      "dur": 4.965
+      "scene": 18,
+      "scene_title": "manumissão, imposto, twist final",
+      "text": "Você deve dinheiro ao Estado pelo direito de não pertencer a ninguém.",
+      "start": 764.949,
+      "end": 770.906,
+      "dur": 5.956
     },
     {
       "name": "s_0141",
-      "scene": 19,
-      "scene_title": "encerramento, reencontro, âncora",
-      "text": "Mas que seu filho tem um quase igual.",
-      "start": 644.597,
-      "end": 647.038,
-      "dur": 2.442
+      "scene": 18,
+      "scene_title": "manumissão, imposto, twist final",
+      "text": "E então vem a última regra, a que ninguém te contou antes: um filho nascido de escrava é escravo para sempre, mesmo que a mãe seja libertada depois.",
+      "start": 771.286,
+      "end": 785.622,
+      "dur": 14.336
     },
     {
       "name": "s_0142",
-      "scene": 19,
-      "scene_title": "encerramento, reencontro, âncora",
-      "text": "Ele compra três pães, volta no dia seguinte, e no outro.",
-      "start": 647.418,
-      "end": 651.836,
-      "dur": 4.417
+      "scene": 18,
+      "scene_title": "manumissão, imposto, twist final",
+      "text": "Seus quatro filhos continuam sendo de Públio.",
+      "start": 786.002,
+      "end": 789.838,
+      "dur": 3.836
     },
     {
       "name": "s_0143",
-      "scene": 19,
-      "scene_title": "encerramento, reencontro, âncora",
-      "text": "Um dia deixa sobre sua banca uma bolsa de couro.",
-      "start": 652.216,
-      "end": 655.877,
-      "dur": 3.661
+      "scene": 18,
+      "scene_title": "manumissão, imposto, twist final",
+      "text": "Você pagou sua liberdade com eles.",
+      "start": 790.218,
+      "end": 793.348,
+      "dur": 3.13
     },
     {
       "name": "s_0144",
       "scene": 19,
       "scene_title": "encerramento, reencontro, âncora",
-      "text": "Diz que é para o primeiro filho — para recomprá-lo.",
-      "start": 656.257,
-      "end": 659.835,
-      "dur": 3.578
+      "text": "Anos depois, numa cidade próxima, um homem de cabelo grisalho e orelhas de abano para diante da sua banca no mercado.",
+      "start": 794.098,
+      "end": 804.648,
+      "dur": 10.55
     },
     {
       "name": "s_0145",
       "scene": 19,
       "scene_title": "encerramento, reencontro, âncora",
-      "text": "Você tem trinta e dois anos, cinco filhos para recomprar e sabe exatamente quanto custa uma criança forte de sete anos criada na fazenda.",
-      "start": 660.215,
-      "end": 670.228,
-      "dur": 10.013
+      "text": "É Tito.",
+      "start": 805.028,
+      "end": 806.037,
+      "dur": 1.01
     },
     {
       "name": "s_0146",
       "scene": 19,
       "scene_title": "encerramento, reencontro, âncora",
-      "text": "Sabe muito bem.",
-      "start": 670.608,
-      "end": 671.787,
-      "dur": 1.179
+      "text": "Libertaram-no também, há anos.",
+      "start": 806.417,
+      "end": 810.153,
+      "dur": 3.735
     },
     {
       "name": "s_0147",
       "scene": 19,
       "scene_title": "encerramento, reencontro, âncora",
-      "text": "Foi você quem a fabricou.",
-      "start": 672.167,
-      "end": 673.807,
-      "dur": 1.639
+      "text": "Pergunta se você guardou o cavalinho de madeira.",
+      "start": 810.533,
+      "end": 814.47,
+      "dur": 3.937
     },
     {
       "name": "s_0148",
-      "scene": 20,
-      "scene_title": "CTA 3 (texto final corrigido 15-dez), final (~17:30)",
-      "text": "E se você quiser saber que vida vai viver na próxima vez, inscreva-se e ative o sininho.",
-      "start": 674.557,
-      "end": 681.288,
-      "dur": 6.731
+      "scene": 19,
+      "scene_title": "encerramento, reencontro, âncora",
+      "text": "Você diz que não — ficou debaixo de uma esteira vinte anos atrás.",
+      "start": 814.85,
+      "end": 820.857,
+      "dur": 6.007
     },
     {
       "name": "s_0149",
+      "scene": 19,
+      "scene_title": "encerramento, reencontro, âncora",
+      "text": "Mas que seu filho tem um quase igual.",
+      "start": 821.237,
+      "end": 824.518,
+      "dur": 3.281
+    },
+    {
+      "name": "s_0150",
+      "scene": 19,
+      "scene_title": "encerramento, reencontro, âncora",
+      "text": "Ele compra três pães, volta no dia seguinte, e no outro.",
+      "start": 824.898,
+      "end": 830.097,
+      "dur": 5.199
+    },
+    {
+      "name": "s_0151",
+      "scene": 19,
+      "scene_title": "encerramento, reencontro, âncora",
+      "text": "Um dia deixa sobre sua banca uma bolsa de couro.",
+      "start": 830.477,
+      "end": 834.919,
+      "dur": 4.442
+    },
+    {
+      "name": "s_0152",
+      "scene": 19,
+      "scene_title": "encerramento, reencontro, âncora",
+      "text": "Diz que é para o primeiro filho — para recomprá-lo.",
+      "start": 835.299,
+      "end": 839.237,
+      "dur": 3.937
+    },
+    {
+      "name": "s_0153",
+      "scene": 19,
+      "scene_title": "encerramento, reencontro, âncora",
+      "text": "Você tem trinta e dois anos, cinco filhos para recomprar e sabe exatamente quanto custa uma criança forte de sete anos criada na fazenda.",
+      "start": 839.617,
+      "end": 851.883,
+      "dur": 12.266
+    },
+    {
+      "name": "s_0154",
+      "scene": 19,
+      "scene_title": "encerramento, reencontro, âncora",
+      "text": "Sabe muito bem.",
+      "start": 852.263,
+      "end": 853.727,
+      "dur": 1.464
+    },
+    {
+      "name": "s_0155",
+      "scene": 19,
+      "scene_title": "encerramento, reencontro, âncora",
+      "text": "Foi você quem a fabricou.",
+      "start": 854.107,
+      "end": 856.126,
+      "dur": 2.019
+    },
+    {
+      "name": "s_0156",
+      "scene": 20,
+      "scene_title": "CTA 3 (texto final corrigido 15-dez), final (~17:30)",
+      "text": "E se você quiser saber que vida vai viver na próxima vez, inscreva-se e ative o sininho.",
+      "start": 856.876,
+      "end": 864.599,
+      "dur": 7.723
+    },
+    {
+      "name": "s_0157",
       "scene": 20,
       "scene_title": "CTA 3 (texto final corrigido 15-dez), final (~17:30)",
       "text": "Obrigado por assistir.",
-      "start": 681.668,
-      "end": 683.349,
-      "dur": 1.681
+      "start": 864.979,
+      "end": 867.099,
+      "dur": 2.12
     }
   ]
 }
