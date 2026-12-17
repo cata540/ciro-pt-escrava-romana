@@ -26,9 +26,13 @@ const FILTER =
   // 5 huecos >=0.6s resistían a pesar de recortar los bordes: eran pausas DENTRO de la frase (un
   // respiro de Lumenon a mitad de la locución), no en el borde del clip — stop_periods=-1 las recorta
   // también, en todo el clip, no solo al principio/final.
+  // 17-dic: el usuario oyó "cortes" en la voz — el recorte interno (stop_periods=-1) empalmaba speech
+  // directamente sin dejar margen, sonando a corte seco. Se deja mas silencio residual (0.12->0.22, un
+  // respiro natural en vez de un tajo) y se añade adeclick al final para suavizar cualquier empalme.
   'silenceremove=start_periods=1:start_threshold=-22dB:start_silence=0.015:detection=peak:' +
-  'stop_periods=-1:stop_threshold=-20dB:stop_duration=0.3:stop_silence=0.12:detection=peak,' +
-  'areverse,silenceremove=start_periods=1:start_threshold=-22dB:start_silence=0.015:detection=peak,areverse';
+  'stop_periods=-1:stop_threshold=-20dB:stop_duration=0.3:stop_silence=0.22:detection=peak,' +
+  'areverse,silenceremove=start_periods=1:start_threshold=-22dB:start_silence=0.015:detection=peak,areverse,' +
+  'adeclick,afade=t=in:d=0.02,areverse,afade=t=in:d=0.02,areverse';
 
 const files = fs.readdirSync(IN_DIR).filter((f) => f.endsWith('.mp3')).sort();
 console.log(`${files.length} frases a procesar`);

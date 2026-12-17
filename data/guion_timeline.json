@@ -1,5 +1,5 @@
 {
-  "totalDur": 1085.552,
+  "totalDur": 1088.054,
   "items": [
     {
       "name": "s_c01_01",
@@ -25,16 +25,16 @@
       "scene_title": "vinhedo na Sicília, amanhecer, século I d.C.",
       "text": "Uma velha escrava te pega, te limpa com um pano — e você grita.",
       "start": 12.355,
-      "end": 16.375,
-      "dur": 4.021
+      "end": 16.475,
+      "dur": 4.12
     },
     {
       "name": "s_c01_04",
       "scene": 1,
       "scene_title": "vinhedo na Sicília, amanhecer, século I d.C.",
       "text": "Alguém sai correndo para avisar o administrador.",
-      "start": 16.775,
-      "end": 19.393,
+      "start": 16.875,
+      "end": 19.493,
       "dur": 2.617
     },
     {
@@ -42,8 +42,8 @@
       "scene": 1,
       "scene_title": "vinhedo na Sicília, amanhecer, século I d.C.",
       "text": "Não é alegria.",
-      "start": 19.793,
-      "end": 20.627,
+      "start": 19.893,
+      "end": 20.727,
       "dur": 0.834
     },
     {
@@ -51,8 +51,8 @@
       "scene": 1,
       "scene_title": "vinhedo na Sicília, amanhecer, século I d.C.",
       "text": "É para abrir seu registro.",
-      "start": 21.027,
-      "end": 22.494,
+      "start": 21.127,
+      "end": 22.594,
       "dur": 1.467
     },
     {
@@ -60,8 +60,8 @@
       "scene": 1,
       "scene_title": "vinhedo na Sicília, amanhecer, século I d.C.",
       "text": "Porque em Roma, o filho de uma escrava pertence ao dono da mãe, do mesmo jeito que o cordeiro pertence ao dono da ovelha.",
-      "start": 22.894,
-      "end": 30.186,
+      "start": 22.994,
+      "end": 30.286,
       "dur": 7.293
     },
     {
@@ -69,8 +69,8 @@
       "scene": 1,
       "scene_title": "vinhedo na Sicília, amanhecer, século I d.C.",
       "text": "Você tem menos de um minuto de vida e já virou um número no livro de contas, ao lado dos barris de vinho e das mulas.",
-      "start": 30.586,
-      "end": 37.932,
+      "start": 30.686,
+      "end": 38.032,
       "dur": 7.345
     },
     {
@@ -78,8 +78,8 @@
       "scene": 1,
       "scene_title": "vinhedo na Sicília, amanhecer, século I d.C.",
       "text": "Sua mãe se chama Veturia.",
-      "start": 38.332,
-      "end": 39.585,
+      "start": 38.432,
+      "end": 39.685,
       "dur": 1.254
     },
     {
@@ -87,17 +87,17 @@
       "scene": 1,
       "scene_title": "vinhedo na Sicília, amanhecer, século I d.C.",
       "text": "Não é o nome que teria escolhido — é o que o feitor anotou no dia em que ela chegou.",
-      "start": 39.985,
-      "end": 45.186,
-      "dur": 5.201
+      "start": 40.085,
+      "end": 45.386,
+      "dur": 5.301
     },
     {
       "name": "s_c01_11",
       "scene": 1,
       "scene_title": "vinhedo na Sicília, amanhecer, século I d.C.",
       "text": "De seu pai você nunca saberá ao certo.",
-      "start": 45.586,
-      "end": 47.619,
+      "start": 45.786,
+      "end": 47.819,
       "dur": 2.033
     },
     {
@@ -105,8 +105,8 @@
       "scene": 1,
       "scene_title": "vinhedo na Sicília, amanhecer, século I d.C.",
       "text": "Ela diz que foi um soldado de passagem.",
-      "start": 48.019,
-      "end": 49.999,
+      "start": 48.219,
+      "end": 50.199,
       "dur": 1.98
     },
     {
@@ -114,8 +114,8 @@
       "scene": 1,
       "scene_title": "vinhedo na Sicília, amanhecer, século I d.C.",
       "text": "Ninguém mais na fazenda confirma isso.",
-      "start": 50.399,
-      "end": 52.483,
+      "start": 50.599,
+      "end": 52.683,
       "dur": 2.084
     },
     {
@@ -123,8 +123,8 @@
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "Aos 4 anos, você junta uvas caídas no chão, uma a uma, com as mãos pequenas demais para a cesta.",
-      "start": 53.033,
-      "end": 59.57,
+      "start": 53.233,
+      "end": 59.77,
       "dur": 6.537
     },
     {
@@ -132,8 +132,8 @@
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "Aos 6, você leva lenha para o forno.",
-      "start": 59.97,
-      "end": 62.291,
+      "start": 60.17,
+      "end": 62.491,
       "dur": 2.321
     },
     {
@@ -141,8 +141,8 @@
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "Um dia deixa cair um feixe perto do fogo, e levam você pela orelha até o estábulo como castigo.",
-      "start": 62.691,
-      "end": 68.525,
+      "start": 62.891,
+      "end": 68.725,
       "dur": 5.834
     },
     {
@@ -150,8 +150,8 @@
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "Nunca mais deixa cair.",
-      "start": 68.925,
-      "end": 70.109,
+      "start": 69.125,
+      "end": 70.309,
       "dur": 1.183
     },
     {
@@ -159,8 +159,8 @@
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "Aos 8 anos, você vê pela primeira vez um leilão de verdade: uma menina mais nova que você, posta em cima de um banco de madeira.",
-      "start": 70.509,
-      "end": 79.044,
+      "start": 70.709,
+      "end": 79.244,
       "dur": 8.535
     },
     {
@@ -168,8 +168,8 @@
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "Um homem a leva numa mula, sem olhar para trás.",
-      "start": 79.444,
-      "end": 82.294,
+      "start": 79.644,
+      "end": 82.494,
       "dur": 2.85
     },
     {
@@ -177,17 +177,17 @@
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "Naquela noite sua mãe aperta sua mão e diz uma frase que você só vai entender anos depois: aqui dentro, o que você ama vira moeda de troca mais cedo ou mais tarde.",
-      "start": 82.694,
-      "end": 93.527,
-      "dur": 10.832
+      "start": 82.894,
+      "end": 93.775,
+      "dur": 10.881
     },
     {
       "name": "s_c02_08",
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "Mas também há as tardes de colheita.",
-      "start": 93.927,
-      "end": 96.332,
+      "start": 94.175,
+      "end": 96.581,
       "dur": 2.405
     },
     {
@@ -195,8 +195,8 @@
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "Os escravos cantam enquanto pisam a uva, descalços, o suco escorrendo pelas pernas.",
-      "start": 96.732,
-      "end": 102.473,
+      "start": 96.981,
+      "end": 102.722,
       "dur": 5.742
     },
     {
@@ -204,8 +204,8 @@
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "Tem Fausto, filho do tanoeiro, escravo também.",
-      "start": 102.873,
-      "end": 105.702,
+      "start": 103.122,
+      "end": 105.951,
       "dur": 2.829
     },
     {
@@ -213,8 +213,8 @@
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "Três anos mais velho, forte, com uma cicatriz no queixo, que sempre guarda um pedaço de queijo para te dar escondido.",
-      "start": 106.102,
-      "end": 113.265,
+      "start": 106.351,
+      "end": 113.514,
       "dur": 7.163
     },
     {
@@ -222,8 +222,8 @@
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "Aos 11 anos, ele entalha para você um passarinho num osso de carneiro polido.",
-      "start": 113.665,
-      "end": 118.381,
+      "start": 113.914,
+      "end": 118.629,
       "dur": 4.715
     },
     {
@@ -231,8 +231,8 @@
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "Você guarda dentro de um buraco na parede da sua cabana.",
-      "start": 118.781,
-      "end": 121.681,
+      "start": 119.029,
+      "end": 121.93,
       "dur": 2.901
     },
     {
@@ -240,8 +240,8 @@
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "É a única coisa que é só sua.",
-      "start": 122.081,
-      "end": 123.746,
+      "start": 122.33,
+      "end": 123.995,
       "dur": 1.664
     },
     {
@@ -249,8 +249,8 @@
       "scene": 2,
       "scene_title": "infância no vinhedo",
       "text": "E, por um tempo, você acha que talvez consiga sobreviver àquilo tudo sem se quebrar por dentro.",
-      "start": 124.146,
-      "end": 129.825,
+      "start": 124.395,
+      "end": 130.074,
       "dur": 5.679
     },
     {
@@ -258,8 +258,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Aos 16 anos, o administrador passa pelas cabanas com uma lista.",
-      "start": 130.375,
-      "end": 134.837,
+      "start": 130.624,
+      "end": 135.086,
       "dur": 4.462
     },
     {
@@ -267,8 +267,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Conta cabeças, anota nomes.",
-      "start": 135.237,
-      "end": 137.011,
+      "start": 135.486,
+      "end": 137.259,
       "dur": 1.774
     },
     {
@@ -276,8 +276,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Ele demora o olhar em você.",
-      "start": 137.411,
-      "end": 138.994,
+      "start": 137.659,
+      "end": 139.243,
       "dur": 1.584
     },
     {
@@ -285,8 +285,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "O vinhedo perdeu a colheita naquele ano.",
-      "start": 139.394,
-      "end": 141.418,
+      "start": 139.643,
+      "end": 141.667,
       "dur": 2.024
     },
     {
@@ -294,8 +294,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Precisam vender gente.",
-      "start": 141.818,
-      "end": 142.928,
+      "start": 142.067,
+      "end": 143.177,
       "dur": 1.11
     },
     {
@@ -303,8 +303,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Dias depois, você está sobre uma pedra alta no mercado de escravos de Siracusa.",
-      "start": 143.328,
-      "end": 148.568,
+      "start": 143.577,
+      "end": 148.816,
       "dur": 5.239
     },
     {
@@ -312,8 +312,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Passaram óleo na sua pele para disfarçar as marcas de trabalho.",
-      "start": 148.968,
-      "end": 152.62,
+      "start": 149.216,
+      "end": 152.869,
       "dur": 3.653
     },
     {
@@ -321,17 +321,17 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Penduraram uma tábua no seu pescoço: idade, origem, e uma frase em letras grandes — sem defeitos, nunca fugiu.",
-      "start": 153.02,
-      "end": 160.729,
-      "dur": 7.708
+      "start": 153.269,
+      "end": 161.077,
+      "dur": 7.808
     },
     {
       "name": "s_c03_09",
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Homens sobem na pedra.",
-      "start": 161.129,
-      "end": 162.328,
+      "start": 161.477,
+      "end": 162.676,
       "dur": 1.199
     },
     {
@@ -339,8 +339,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Puxam seu lábio para ver os dentes, como se avalia um boi de carga.",
-      "start": 162.728,
-      "end": 166.791,
+      "start": 163.076,
+      "end": 167.14,
       "dur": 4.063
     },
     {
@@ -348,8 +348,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Apertam seus braços, mandam você girar, erguer os pés.",
-      "start": 167.191,
-      "end": 170.961,
+      "start": 167.54,
+      "end": 171.31,
       "dur": 3.77
     },
     {
@@ -357,8 +357,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Quantos invernos você tem?",
-      "start": 171.361,
-      "end": 172.748,
+      "start": 171.71,
+      "end": 173.096,
       "dur": 1.386
     },
     {
@@ -366,8 +366,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Sua mãe pariu quantas vezes?",
-      "start": 173.148,
-      "end": 174.899,
+      "start": 173.496,
+      "end": 175.248,
       "dur": 1.752
     },
     {
@@ -375,8 +375,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "É a mesma pergunta, repetida por homem após homem, e você ainda não sabe por que importa tanto.",
-      "start": 175.299,
-      "end": 181.182,
+      "start": 175.648,
+      "end": 181.531,
       "dur": 5.883
     },
     {
@@ -384,8 +384,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Um homem de meia-idade, anel de ferro no dedo, não olha seus dentes.",
-      "start": 181.582,
-      "end": 186.157,
+      "start": 181.931,
+      "end": 186.506,
       "dur": 4.575
     },
     {
@@ -393,8 +393,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Só pergunta se sua mãe teve partos fáceis.",
-      "start": 186.557,
-      "end": 189.101,
+      "start": 186.906,
+      "end": 189.45,
       "dur": 2.544
     },
     {
@@ -402,8 +402,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "O vendedor responde que foram sete, e que seis vingaram.",
-      "start": 189.501,
-      "end": 192.837,
+      "start": 189.85,
+      "end": 193.185,
       "dur": 3.336
     },
     {
@@ -411,8 +411,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "O homem concorda com a cabeça.",
-      "start": 193.237,
-      "end": 194.727,
+      "start": 193.585,
+      "end": 195.076,
       "dur": 1.49
     },
     {
@@ -420,8 +420,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Fecha negócio sem pechinchar.",
-      "start": 195.127,
-      "end": 196.685,
+      "start": 195.476,
+      "end": 197.033,
       "dur": 1.558
     },
     {
@@ -429,8 +429,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "Você não teve nem tempo de procurar Fausto na multidão.",
-      "start": 197.085,
-      "end": 200.038,
+      "start": 197.433,
+      "end": 200.387,
       "dur": 2.953
     },
     {
@@ -438,8 +438,8 @@
       "scene": 3,
       "scene_title": "mercado de escravos de Siracusa",
       "text": "O passarinho de osso ficou escondido na parede da sua cabana antiga.",
-      "start": 200.438,
-      "end": 204.267,
+      "start": 200.787,
+      "end": 204.616,
       "dur": 3.829
     },
     {
@@ -447,8 +447,8 @@
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "Seu novo dono se chama Caio.",
-      "start": 204.817,
-      "end": 206.504,
+      "start": 205.166,
+      "end": 206.852,
       "dur": 1.687
     },
     {
@@ -456,26 +456,26 @@
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "Tem uma propriedade enorme perto de Messina, oliveiras até o horizonte, mais de duzentos escravos, e uma sala cheia de rolos de pergaminho que ele mesmo lê à noite.",
-      "start": 206.904,
-      "end": 217.38,
-      "dur": 10.476
+      "start": 207.252,
+      "end": 217.795,
+      "dur": 10.543
     },
     {
       "name": "s_c04_03",
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "Os primeiros dias enganam você: túnica nova, pão todo dia.",
-      "start": 217.78,
-      "end": 221.996,
-      "dur": 4.216
+      "start": 218.195,
+      "end": 222.48,
+      "dur": 4.285
     },
     {
       "name": "s_c04_04",
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "Não vão te pôr na terra — vão te pôr na cozinha, perto do fogo.",
-      "start": 222.396,
-      "end": 226.048,
+      "start": 222.88,
+      "end": 226.532,
       "dur": 3.652
     },
     {
@@ -483,8 +483,8 @@
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "As outras mulheres cochicham quando você passa.",
-      "start": 226.448,
-      "end": 229.118,
+      "start": 226.932,
+      "end": 229.602,
       "dur": 2.669
     },
     {
@@ -492,17 +492,17 @@
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "Uma escrava idosa, encarregada do forno, aperta seu braço e sorri de um jeito estranho: estão te guardando para outra coisa, menina.",
-      "start": 229.518,
-      "end": 237.347,
-      "dur": 7.83
+      "start": 230.002,
+      "end": 237.932,
+      "dur": 7.93
     },
     {
       "name": "s_c04_07",
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "Você não entende o aviso.",
-      "start": 237.747,
-      "end": 239.019,
+      "start": 238.332,
+      "end": 239.603,
       "dur": 1.271
     },
     {
@@ -510,26 +510,26 @@
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "A propriedade de Caio é quase uma vila inteira: mais de duzentas pessoas, um sino que marca a hora de acordar, outro a hora de comer, um terceiro a hora de apagar as lamparinas.",
-      "start": 239.419,
-      "end": 250.916,
-      "dur": 11.497
+      "start": 240.003,
+      "end": 251.569,
+      "dur": 11.566
     },
     {
       "name": "s_c04_09",
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "Há os das oliveiras, os do lagar, os da cozinha, os da casa grande.",
-      "start": 251.316,
-      "end": 256.115,
-      "dur": 4.799
+      "start": 251.969,
+      "end": 256.785,
+      "dur": 4.815
     },
     {
       "name": "s_c04_10",
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "E há os que ninguém visita.",
-      "start": 256.515,
-      "end": 258.165,
+      "start": 257.185,
+      "end": 258.835,
       "dur": 1.65
     },
     {
@@ -537,8 +537,8 @@
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "No fundo do pátio existe uma cela de pedra sem janela — chamam de carcer — onde ficam acorrentados os que tentaram escapar.",
-      "start": 258.565,
-      "end": 266.573,
+      "start": 259.235,
+      "end": 267.242,
       "dur": 8.008
     },
     {
@@ -546,8 +546,8 @@
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "De madrugada eles sobem numa fila só, presos pelo tornozelo, e saem para o campo calados.",
-      "start": 266.973,
-      "end": 272.593,
+      "start": 267.642,
+      "end": 273.263,
       "dur": 5.62
     },
     {
@@ -555,8 +555,8 @@
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "Na primeira vez que você vê isso, a velha do forno segura seu queixo: aprenda rápido.",
-      "start": 272.993,
-      "end": 278.294,
+      "start": 273.663,
+      "end": 278.964,
       "dur": 5.301
     },
     {
@@ -564,17 +564,17 @@
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "Aqui só se está de dois jeitos — sendo útil, ou sendo aquilo.",
-      "start": 278.694,
-      "end": 282.683,
-      "dur": 3.988
+      "start": 279.364,
+      "end": 283.452,
+      "dur": 4.088
     },
     {
       "name": "s_c04_15",
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "Você escolhe o primeiro.",
-      "start": 283.083,
-      "end": 284.517,
+      "start": 283.852,
+      "end": 285.286,
       "dur": 1.434
     },
     {
@@ -582,8 +582,8 @@
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "Acima das outras mulheres está Prisca, a encarregada da casa, escrava também, mas com as chaves da despensa na cintura.",
-      "start": 284.917,
-      "end": 292.689,
+      "start": 285.686,
+      "end": 293.458,
       "dur": 7.772
     },
     {
@@ -591,8 +591,8 @@
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "Nunca ri.",
-      "start": 293.089,
-      "end": 293.636,
+      "start": 293.858,
+      "end": 294.405,
       "dur": 0.547
     },
     {
@@ -600,8 +600,8 @@
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "É ela quem decide quem come o quê, quem dorme onde.",
-      "start": 294.036,
-      "end": 296.75,
+      "start": 294.805,
+      "end": 297.52,
       "dur": 2.715
     },
     {
@@ -609,8 +609,8 @@
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "Guarda um caderno de couro.",
-      "start": 297.15,
-      "end": 298.506,
+      "start": 297.92,
+      "end": 299.275,
       "dur": 1.356
     },
     {
@@ -618,8 +618,8 @@
       "scene": 4,
       "scene_title": "a propriedade de Caio",
       "text": "Você ainda não sabe o que ela registra ali.",
-      "start": 298.906,
-      "end": 301.213,
+      "start": 299.675,
+      "end": 301.982,
       "dur": 2.307
     },
     {
@@ -627,8 +627,8 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Uma noite, chamam você até a casa grande.",
-      "start": 301.763,
-      "end": 303.792,
+      "start": 302.532,
+      "end": 304.562,
       "dur": 2.03
     },
     {
@@ -636,17 +636,17 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Há um homem que você nunca viu — ombros largos, uns 28 anos, trabalha nas prensas de azeite.",
-      "start": 304.192,
-      "end": 310.891,
-      "dur": 6.699
+      "start": 304.962,
+      "end": 311.761,
+      "dur": 6.799
     },
     {
       "name": "s_c05_03",
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Ele olha para o chão.",
-      "start": 311.291,
-      "end": 312.275,
+      "start": 312.161,
+      "end": 313.145,
       "dur": 0.984
     },
     {
@@ -654,8 +654,8 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "O administrador fala olhando para o homem, não para você.",
-      "start": 312.675,
-      "end": 315.581,
+      "start": 313.545,
+      "end": 316.451,
       "dur": 2.906
     },
     {
@@ -663,8 +663,8 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Diz que ele é saudável, trabalha duro, e já provou que gera filhos fortes.",
-      "start": 315.981,
-      "end": 320.339,
+      "start": 316.851,
+      "end": 321.208,
       "dur": 4.357
     },
     {
@@ -672,8 +672,8 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Diz que, a partir daquela noite, vocês dois vão dividir o mesmo teto.",
-      "start": 320.739,
-      "end": 325.528,
+      "start": 321.608,
+      "end": 326.398,
       "dur": 4.79
     },
     {
@@ -681,8 +681,8 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Você pergunta se vai haver alguma cerimônia.",
-      "start": 325.928,
-      "end": 328.27,
+      "start": 326.798,
+      "end": 329.14,
       "dur": 2.342
     },
     {
@@ -690,8 +690,8 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "O administrador quase ri.",
-      "start": 328.67,
-      "end": 329.976,
+      "start": 329.54,
+      "end": 330.845,
       "dur": 1.305
     },
     {
@@ -699,26 +699,26 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Escravo não casa — a lei de Roma simplesmente finge que esse laço não existe.",
-      "start": 330.376,
-      "end": 335.636,
-      "dur": 5.261
+      "start": 331.245,
+      "end": 336.606,
+      "dur": 5.361
     },
     {
       "name": "s_c05_10",
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Chamam isso de contubernium: dividir barraca, como soldados em campanha, ou dois bois na mesma canga.",
-      "start": 336.036,
-      "end": 342.386,
-      "dur": 6.35
+      "start": 337.006,
+      "end": 343.456,
+      "dur": 6.45
     },
     {
       "name": "s_c05_11",
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "E é aí que você entende, finalmente, por que perguntavam tanto sobre os partos da sua mãe no mercado.",
-      "start": 342.786,
-      "end": 348.868,
+      "start": 343.856,
+      "end": 349.938,
       "dur": 6.082
     },
     {
@@ -726,8 +726,8 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Caio não te comprou para cozinhar.",
-      "start": 349.268,
-      "end": 350.886,
+      "start": 350.338,
+      "end": 351.956,
       "dur": 1.618
     },
     {
@@ -735,8 +735,8 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Te comprou para produzir mão de obra que não custa nada.",
-      "start": 351.286,
-      "end": 354.201,
+      "start": 352.356,
+      "end": 355.27,
       "dur": 2.914
     },
     {
@@ -744,8 +744,8 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Um escravo comprado custa uma fortuna.",
-      "start": 354.601,
-      "end": 356.852,
+      "start": 355.67,
+      "end": 357.921,
       "dur": 2.251
     },
     {
@@ -753,8 +753,8 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Um escravo nascido na propriedade só custa o leite que a mãe bebe.",
-      "start": 357.252,
-      "end": 361.59,
+      "start": 358.321,
+      "end": 362.66,
       "dur": 4.339
     },
     {
@@ -762,8 +762,8 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "E, nessa conta fria, uma mulher fértil vale mais que um campo inteiro de oliveiras.",
-      "start": 361.99,
-      "end": 366.692,
+      "start": 363.06,
+      "end": 367.762,
       "dur": 4.702
     },
     {
@@ -771,17 +771,17 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "O administrador conta a regra da casa, a que Caio mesmo inventou, sem citar livro nenhum: toda escrava que criar quatro filhos vivos até a idade adulta ganha a alforria.",
-      "start": 367.092,
-      "end": 378.853,
-      "dur": 11.761
+      "start": 368.162,
+      "end": 380.019,
+      "dur": 11.857
     },
     {
       "name": "s_c05_18",
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Você fica calada por um bom tempo.",
-      "start": 379.253,
-      "end": 381.055,
+      "start": 380.419,
+      "end": 382.221,
       "dur": 1.802
     },
     {
@@ -789,26 +789,26 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Depois faz a conta que toda mulher da propriedade já fez: quatro.",
-      "start": 381.455,
-      "end": 385.493,
-      "dur": 4.038
+      "start": 382.621,
+      "end": 386.759,
+      "dur": 4.138
     },
     {
       "name": "s_c05_20",
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Quatro filhos vivos, e você sai livre por aquele portão.",
-      "start": 385.893,
-      "end": 389.15,
-      "dur": 3.258
+      "start": 387.159,
+      "end": 390.419,
+      "dur": 3.26
     },
     {
       "name": "s_c05_21",
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Daquela noite em diante, você para de contar os dias em estações do ano.",
-      "start": 389.55,
-      "end": 393.857,
+      "start": 390.819,
+      "end": 395.126,
       "dur": 4.306
     },
     {
@@ -816,8 +816,8 @@
       "scene": 5,
       "scene_title": "a ordem de Caio",
       "text": "Passa a contar em gestações.",
-      "start": 394.257,
-      "end": 395.819,
+      "start": 395.526,
+      "end": 397.088,
       "dur": 1.563
     },
     {
@@ -825,8 +825,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "O homem das prensas se chama Marco.",
-      "start": 396.369,
-      "end": 398.224,
+      "start": 397.638,
+      "end": 399.493,
       "dur": 1.854
     },
     {
@@ -834,8 +834,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Na primeira noite, ele dorme encostado na porta, o mais longe que o cômodo permite.",
-      "start": 398.624,
-      "end": 403.842,
+      "start": 399.893,
+      "end": 405.111,
       "dur": 5.218
     },
     {
@@ -843,8 +843,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Não encosta em você.",
-      "start": 404.242,
-      "end": 405.32,
+      "start": 405.511,
+      "end": 406.588,
       "dur": 1.078
     },
     {
@@ -852,8 +852,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Só diz, baixo, que lamenta muito.",
-      "start": 405.72,
-      "end": 407.881,
+      "start": 406.988,
+      "end": 409.15,
       "dur": 2.161
     },
     {
@@ -861,8 +861,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Conta que teve uma companheira antes, numa fazenda diferente.",
-      "start": 408.281,
-      "end": 411.638,
+      "start": 409.55,
+      "end": 412.907,
       "dur": 3.357
     },
     {
@@ -870,8 +870,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Deu dois filhos a ela.",
-      "start": 412.038,
-      "end": 413.292,
+      "start": 413.307,
+      "end": 414.561,
       "dur": 1.254
     },
     {
@@ -879,8 +879,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Venderam os dois quando os meninos fizeram sete anos.",
-      "start": 413.692,
-      "end": 416.796,
+      "start": 414.961,
+      "end": 418.065,
       "dur": 3.104
     },
     {
@@ -888,8 +888,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Você entende, ali, que ele também não escolheu nada disso.",
-      "start": 417.196,
-      "end": 421.027,
+      "start": 418.465,
+      "end": 422.296,
       "dur": 3.831
     },
     {
@@ -897,8 +897,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "As semanas passam.",
-      "start": 421.427,
-      "end": 422.457,
+      "start": 422.696,
+      "end": 423.726,
       "dur": 1.029
     },
     {
@@ -906,8 +906,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Toda semana a velha do forno pergunta, sem rodeios, se seu sangue já veio.",
-      "start": 422.857,
-      "end": 427.615,
+      "start": 424.126,
+      "end": 428.884,
       "dur": 4.758
     },
     {
@@ -915,8 +915,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Um mês, finalmente, não vem.",
-      "start": 428.015,
-      "end": 430.214,
+      "start": 429.284,
+      "end": 431.482,
       "dur": 2.198
     },
     {
@@ -924,17 +924,17 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "E há ainda as outras visitas — as que nenhuma mulher da casa comenta entre si.",
-      "start": 430.614,
-      "end": 435.913,
-      "dur": 5.299
+      "start": 431.882,
+      "end": 437.282,
+      "dur": 5.399
     },
     {
       "name": "s_c06_13",
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "De vez em quando, um dos filhos de Caio manda chamar uma delas à noite.",
-      "start": 436.313,
-      "end": 440.078,
+      "start": 437.682,
+      "end": 441.447,
       "dur": 3.766
     },
     {
@@ -942,8 +942,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Ninguém precisa explicar o motivo.",
-      "start": 440.478,
-      "end": 442.174,
+      "start": 441.847,
+      "end": 443.543,
       "dur": 1.696
     },
     {
@@ -951,8 +951,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Em Roma, o corpo de uma escrava não é dela.",
-      "start": 442.574,
-      "end": 445.296,
+      "start": 443.943,
+      "end": 446.665,
       "dur": 2.722
     },
     {
@@ -960,8 +960,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Não é segredo, nem crime diante da lei.",
-      "start": 445.696,
-      "end": 448.172,
+      "start": 447.065,
+      "end": 449.541,
       "dur": 2.476
     },
     {
@@ -969,8 +969,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "É só como as coisas são.",
-      "start": 448.572,
-      "end": 449.919,
+      "start": 449.941,
+      "end": 451.288,
       "dur": 1.347
     },
     {
@@ -978,8 +978,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Numa dessas noites, batem na sua porta.",
-      "start": 450.319,
-      "end": 452.734,
+      "start": 451.688,
+      "end": 454.103,
       "dur": 2.415
     },
     {
@@ -987,8 +987,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Marco se levanta — e torna a sentar, devagar.",
-      "start": 453.134,
-      "end": 456.369,
+      "start": 454.503,
+      "end": 457.738,
       "dur": 3.236
     },
     {
@@ -996,8 +996,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Ele sabe que não pode fazer nada.",
-      "start": 456.769,
-      "end": 458.693,
+      "start": 458.138,
+      "end": 460.062,
       "dur": 1.924
     },
     {
@@ -1005,8 +1005,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Você também sabe.",
-      "start": 459.093,
-      "end": 459.964,
+      "start": 460.462,
+      "end": 461.333,
       "dur": 0.871
     },
     {
@@ -1014,8 +1014,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Quando você volta, ele finge dormir.",
-      "start": 460.364,
-      "end": 462.445,
+      "start": 461.733,
+      "end": 463.814,
       "dur": 2.081
     },
     {
@@ -1023,8 +1023,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "Você finge acreditar.",
-      "start": 462.845,
-      "end": 464.044,
+      "start": 464.214,
+      "end": 465.413,
       "dur": 1.199
     },
     {
@@ -1032,8 +1032,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "No dia seguinte, na cozinha, a velha do forno deixa um pedaço extra de queijo do seu lado, sem dizer nada.",
-      "start": 464.444,
-      "end": 471.03,
+      "start": 465.813,
+      "end": 472.399,
       "dur": 6.586
     },
     {
@@ -1041,8 +1041,8 @@
       "scene": 6,
       "scene_title": "Marco, o homem das prensas",
       "text": "É a forma dela de dizer que sabe o que houve.",
-      "start": 471.43,
-      "end": 473.93,
+      "start": 472.799,
+      "end": 475.299,
       "dur": 2.5
     },
     {
@@ -1050,8 +1050,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "A casa passa a te tratar bem, quase gentil demais.",
-      "start": 474.48,
-      "end": 477.615,
+      "start": 475.849,
+      "end": 478.984,
       "dur": 3.135
     },
     {
@@ -1059,8 +1059,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Te dão mais carne.",
-      "start": 478.015,
-      "end": 478.878,
+      "start": 479.384,
+      "end": 480.247,
       "dur": 0.864
     },
     {
@@ -1068,8 +1068,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Te tiram da colheita pesada.",
-      "start": 479.278,
-      "end": 480.754,
+      "start": 480.647,
+      "end": 482.122,
       "dur": 1.475
     },
     {
@@ -1077,8 +1077,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "A própria esposa de Caio vem até você uma tarde, e aperta sua barriga como quem testa se uma fruta já pode ser colhida.",
-      "start": 481.154,
-      "end": 488.815,
+      "start": 482.522,
+      "end": 490.184,
       "dur": 7.662
     },
     {
@@ -1086,8 +1086,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Você dá à luz no outono.",
-      "start": 489.215,
-      "end": 490.844,
+      "start": 490.584,
+      "end": 492.213,
       "dur": 1.629
     },
     {
@@ -1095,17 +1095,17 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Não na cabana — numa saleta aquecida perto da cozinha, sentada num banco baixo com um recorte no meio, feito só para isso.",
-      "start": 491.244,
-      "end": 498.84,
-      "dur": 7.596
+      "start": 492.613,
+      "end": 500.297,
+      "dur": 7.684
     },
     {
       "name": "s_c07_07",
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Uma parteira segura seus pulsos.",
-      "start": 499.24,
-      "end": 500.987,
+      "start": 500.697,
+      "end": 502.443,
       "dur": 1.746
     },
     {
@@ -1113,8 +1113,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Prisca está encostada na parede, caderno aberto no colo.",
-      "start": 501.387,
-      "end": 504.593,
+      "start": 502.843,
+      "end": 506.05,
       "dur": 3.206
     },
     {
@@ -1122,8 +1122,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "O parto leva a noite inteira.",
-      "start": 504.993,
-      "end": 507.009,
+      "start": 506.45,
+      "end": 508.466,
       "dur": 2.016
     },
     {
@@ -1131,8 +1131,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Sua voz falha de tanto gritar.",
-      "start": 507.409,
-      "end": 509.038,
+      "start": 508.866,
+      "end": 510.495,
       "dur": 1.629
     },
     {
@@ -1140,8 +1140,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Quando acaba, a parteira ergue o bebê perto da luz.",
-      "start": 509.438,
-      "end": 512.494,
+      "start": 510.895,
+      "end": 513.951,
       "dur": 3.056
     },
     {
@@ -1149,8 +1149,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Prisca se inclina — não para olhar você, para olhar a criança.",
-      "start": 512.894,
-      "end": 517.047,
+      "start": 514.351,
+      "end": 518.503,
       "dur": 4.153
     },
     {
@@ -1158,8 +1158,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Examina, anota alguma coisa.",
-      "start": 517.447,
-      "end": 519.328,
+      "start": 518.903,
+      "end": 520.784,
       "dur": 1.881
     },
     {
@@ -1167,8 +1167,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Um menino.",
-      "start": 519.728,
-      "end": 520.406,
+      "start": 521.184,
+      "end": 521.863,
       "dur": 0.678
     },
     {
@@ -1176,8 +1176,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Primeiro de quatro.",
-      "start": 520.806,
-      "end": 521.753,
+      "start": 522.263,
+      "end": 523.209,
       "dur": 0.947
     },
     {
@@ -1185,8 +1185,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Você tem direito de amamentar, de ficar perto por um tempo.",
-      "start": 522.153,
-      "end": 525.401,
+      "start": 523.609,
+      "end": 526.858,
       "dur": 3.248
     },
     {
@@ -1194,8 +1194,8 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Passa horas só olhando ele respirar, e por um instante esquece a conta que está fazendo.",
-      "start": 525.801,
-      "end": 531.104,
+      "start": 527.258,
+      "end": 532.56,
       "dur": 5.303
     },
     {
@@ -1203,17 +1203,17 @@
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Com dez meses, vêm buscá-lo — não para vender, para juntar com as outras crianças da propriedade, sob os cuidados de uma escrava mais velha.",
-      "start": 531.504,
-      "end": 540.203,
-      "dur": 8.699
+      "start": 532.96,
+      "end": 541.714,
+      "dur": 8.754
     },
     {
       "name": "s_c07_19",
       "scene": 7,
       "scene_title": "o primeiro parto",
       "text": "Você precisa voltar ao trabalho pesado, porque mulher que ainda amamenta demora mais para engravidar de novo, e a conta de Caio não espera.",
-      "start": 540.603,
-      "end": 548.766,
+      "start": 542.114,
+      "end": 550.277,
       "dur": 8.163
     },
     {
@@ -1221,8 +1221,8 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "Todo inverno há uma festa de alguns dias em que as regras mudam: escravos jogam dados, bebem vinho sem diluir, falam o que pensam sem medo de castigo.",
-      "start": 549.316,
-      "end": 559.369,
+      "start": 550.827,
+      "end": 560.881,
       "dur": 10.053
     },
     {
@@ -1230,8 +1230,8 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "Os donos servem a própria mesa só naqueles dias, como piada.",
-      "start": 559.769,
-      "end": 564.061,
+      "start": 561.281,
+      "end": 565.572,
       "dur": 4.292
     },
     {
@@ -1239,8 +1239,8 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "Naquele ano, o próprio Caio enche sua taça com a própria mão.",
-      "start": 564.461,
-      "end": 567.862,
+      "start": 565.972,
+      "end": 569.373,
       "dur": 3.401
     },
     {
@@ -1248,8 +1248,8 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "Pergunta pelo seu filho mais velho, chama pelo nome certo.",
-      "start": 568.262,
-      "end": 571.289,
+      "start": 569.773,
+      "end": 572.8,
       "dur": 3.027
     },
     {
@@ -1257,8 +1257,8 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "Por uma noite você quase se sente uma pessoa de verdade.",
-      "start": 571.689,
-      "end": 574.755,
+      "start": 573.2,
+      "end": 576.266,
       "dur": 3.066
     },
     {
@@ -1266,17 +1266,17 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "No dia seguinte, a festa acabou, e o administrador já está contando nos dedos quantos meses faltam para o próximo filho.",
-      "start": 575.155,
-      "end": 582.491,
-      "dur": 7.336
+      "start": 576.666,
+      "end": 584.102,
+      "dur": 7.436
     },
     {
       "name": "s_c08_07",
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "O segundo é uma menina.",
-      "start": 582.891,
-      "end": 584.064,
+      "start": 584.502,
+      "end": 585.675,
       "dur": 1.173
     },
     {
@@ -1284,17 +1284,17 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "Para Caio, ela conta menos — fêmea rende menos trabalho de campo, ele diz, sem baixar a voz.",
-      "start": 584.464,
-      "end": 590.816,
-      "dur": 6.352
+      "start": 586.075,
+      "end": 592.527,
+      "dur": 6.452
     },
     {
       "name": "s_c08_09",
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "O terceiro é um menino.",
-      "start": 591.216,
-      "end": 592.599,
+      "start": 592.927,
+      "end": 594.31,
       "dur": 1.383
     },
     {
@@ -1302,8 +1302,8 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "Morre antes de completar um mês, de uma febre que ninguém sabe nomear.",
-      "start": 592.999,
-      "end": 597.055,
+      "start": 594.71,
+      "end": 598.766,
       "dur": 4.056
     },
     {
@@ -1311,8 +1311,8 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "Para a regra da casa, esse filho nunca existiu.",
-      "start": 597.455,
-      "end": 600.744,
+      "start": 599.166,
+      "end": 602.456,
       "dur": 3.289
     },
     {
@@ -1320,8 +1320,8 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "O quarto é um menino, são.",
-      "start": 601.144,
-      "end": 602.922,
+      "start": 602.856,
+      "end": 604.633,
       "dur": 1.777
     },
     {
@@ -1329,8 +1329,8 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "Você tem 24 anos.",
-      "start": 603.322,
-      "end": 605.023,
+      "start": 605.033,
+      "end": 606.734,
       "dur": 1.702
     },
     {
@@ -1338,8 +1338,8 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "Parece ter 40.",
-      "start": 605.423,
-      "end": 606.624,
+      "start": 607.134,
+      "end": 608.336,
       "dur": 1.201
     },
     {
@@ -1347,8 +1347,8 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "Suas costas já não endireitam de manhã.",
-      "start": 607.024,
-      "end": 608.985,
+      "start": 608.736,
+      "end": 610.697,
       "dur": 1.961
     },
     {
@@ -1356,8 +1356,8 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "Perdeu um dente de cada lado.",
-      "start": 609.385,
-      "end": 610.935,
+      "start": 611.097,
+      "end": 612.646,
       "dur": 1.55
     },
     {
@@ -1365,8 +1365,8 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "As mulheres mais velhas dizem que cada parto cobra um preço do corpo.",
-      "start": 611.335,
-      "end": 615.485,
+      "start": 613.046,
+      "end": 617.197,
       "dur": 4.15
     },
     {
@@ -1374,8 +1374,8 @@
       "scene": 8,
       "scene_title": "a festa de inverno e o filho que não conta",
       "text": "Você começa a sentir que elas estão certas.",
-      "start": 615.885,
-      "end": 618.465,
+      "start": 617.597,
+      "end": 620.176,
       "dur": 2.58
     },
     {
@@ -1383,8 +1383,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Marco também envelheceu mais rápido do que deveria.",
-      "start": 619.015,
-      "end": 621.712,
+      "start": 620.726,
+      "end": 623.423,
       "dur": 2.697
     },
     {
@@ -1392,17 +1392,17 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "É gentil com as crianças — à noite, faz bonequinhos de palha trançada para elas.",
-      "start": 622.112,
-      "end": 626.883,
-      "dur": 4.771
+      "start": 623.823,
+      "end": 628.695,
+      "dur": 4.871
     },
     {
       "name": "s_c09_03",
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Isso dói em você de um jeito que não consegue explicar.",
-      "start": 627.283,
-      "end": 630.78,
+      "start": 629.095,
+      "end": 632.591,
       "dur": 3.497
     },
     {
@@ -1410,8 +1410,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "No inverno seguinte, você perde uma gravidez no quinto mês.",
-      "start": 631.18,
-      "end": 634.665,
+      "start": 632.991,
+      "end": 636.476,
       "dur": 3.485
     },
     {
@@ -1419,8 +1419,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "De manhã, na cozinha, a velha do forno puxa você para dentro da despensa antes que alguém perceba.",
-      "start": 635.065,
-      "end": 641.822,
+      "start": 636.876,
+      "end": 643.633,
       "dur": 6.757
     },
     {
@@ -1428,26 +1428,26 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Ninguém pode saber, porque na casa de Caio, mulher que perde um filho é olhada com suspeita — como se tivesse feito por vontade própria.",
-      "start": 642.222,
-      "end": 651.434,
-      "dur": 9.212
+      "start": 644.033,
+      "end": 653.272,
+      "dur": 9.239
     },
     {
       "name": "s_c09_07",
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Algumas fazem mesmo, você descobriu logo que chegou: chás de ervas trocados em segredo entre as cabanas, para nunca mais dar filho ao dono.",
-      "start": 651.834,
-      "end": 660.694,
-      "dur": 8.86
+      "start": 653.672,
+      "end": 662.553,
+      "dur": 8.882
     },
     {
       "name": "s_c09_08",
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Se Prisca desconfiar de você, é o carcer.",
-      "start": 661.094,
-      "end": 663.523,
+      "start": 662.953,
+      "end": 665.383,
       "dur": 2.43
     },
     {
@@ -1455,8 +1455,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Então a velha limpa tudo, leva você deitar, e espalha que você está com febre.",
-      "start": 663.923,
-      "end": 668.629,
+      "start": 665.783,
+      "end": 670.488,
       "dur": 4.705
     },
     {
@@ -1464,8 +1464,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Três dias depois, você volta ao trabalho sorrindo, por dentro ainda sangrando.",
-      "start": 669.029,
-      "end": 673.705,
+      "start": 670.888,
+      "end": 675.565,
       "dur": 4.676
     },
     {
@@ -1473,8 +1473,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Ninguém soube de nada.",
-      "start": 674.105,
-      "end": 675.277,
+      "start": 675.965,
+      "end": 677.137,
       "dur": 1.172
     },
     {
@@ -1482,8 +1482,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "No caderno de Prisca não entra registro nenhum.",
-      "start": 675.677,
-      "end": 678.567,
+      "start": 677.537,
+      "end": 680.427,
       "dur": 2.89
     },
     {
@@ -1491,8 +1491,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Aquela gravidez nunca aconteceu.",
-      "start": 678.967,
-      "end": 681,
+      "start": 680.827,
+      "end": 682.86,
       "dur": 2.033
     },
     {
@@ -1500,8 +1500,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Você não é a única fazendo conta.",
-      "start": 681.4,
-      "end": 683.309,
+      "start": 683.26,
+      "end": 685.168,
       "dur": 1.909
     },
     {
@@ -1509,8 +1509,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Na cabana vizinha mora Clódia.",
-      "start": 683.709,
-      "end": 685.295,
+      "start": 685.568,
+      "end": 687.155,
       "dur": 1.587
     },
     {
@@ -1518,8 +1518,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Chegou dois anos antes de você.",
-      "start": 685.695,
-      "end": 687.371,
+      "start": 687.555,
+      "end": 689.231,
       "dur": 1.676
     },
     {
@@ -1527,8 +1527,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Já tem três filhos vivos.",
-      "start": 687.771,
-      "end": 689.169,
+      "start": 689.631,
+      "end": 691.028,
       "dur": 1.397
     },
     {
@@ -1536,8 +1536,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Mais um, e sai livre.",
-      "start": 689.569,
-      "end": 691.005,
+      "start": 691.428,
+      "end": 692.865,
       "dur": 1.437
     },
     {
@@ -1545,17 +1545,17 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "No começo, ela te ensina tudo — como embrulhar um recém-nascido para o frio, como esconder um pouco de leite de cabra para as madrugadas ruins.",
-      "start": 691.405,
-      "end": 700.586,
-      "dur": 9.18
+      "start": 693.265,
+      "end": 702.547,
+      "dur": 9.282
     },
     {
       "name": "s_c09_20",
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Depois, quando nasce seu segundo filho, algo muda.",
-      "start": 700.986,
-      "end": 704.157,
+      "start": 702.947,
+      "end": 706.118,
       "dur": 3.171
     },
     {
@@ -1563,8 +1563,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Sua ração encolhe.",
-      "start": 704.557,
-      "end": 705.504,
+      "start": 706.518,
+      "end": 707.465,
       "dur": 0.947
     },
     {
@@ -1572,8 +1572,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Prisca passa a te vigiar mais de perto.",
-      "start": 705.904,
-      "end": 708.302,
+      "start": 707.865,
+      "end": 710.263,
       "dur": 2.398
     },
     {
@@ -1581,8 +1581,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Corre um boato pela cozinha: que seus filhos nascem fracos, puxando a mãe.",
-      "start": 708.702,
-      "end": 713.094,
+      "start": 710.663,
+      "end": 715.055,
       "dur": 4.392
     },
     {
@@ -1590,8 +1590,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "É Clódia espalhando isso.",
-      "start": 713.494,
-      "end": 715.336,
+      "start": 715.455,
+      "end": 717.297,
       "dur": 1.842
     },
     {
@@ -1599,8 +1599,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Está com medo.",
-      "start": 715.736,
-      "end": 716.424,
+      "start": 717.697,
+      "end": 718.385,
       "dur": 0.688
     },
     {
@@ -1608,8 +1608,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Quanto mais mulheres completarem a conta, menos pressa Caio tem de libertar qualquer uma.",
-      "start": 716.824,
-      "end": 722.032,
+      "start": 718.785,
+      "end": 723.993,
       "dur": 5.208
     },
     {
@@ -1617,8 +1617,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Você tenta guardar raiva dela.",
-      "start": 722.432,
-      "end": 723.924,
+      "start": 724.393,
+      "end": 725.885,
       "dur": 1.492
     },
     {
@@ -1626,17 +1626,17 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Não consegue — porque na primavera seguinte, Clódia dá à luz o quarto filho.",
-      "start": 724.324,
-      "end": 728.911,
-      "dur": 4.587
+      "start": 726.285,
+      "end": 730.972,
+      "dur": 4.687
     },
     {
       "name": "s_c09_29",
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Não chora.",
-      "start": 729.311,
-      "end": 729.866,
+      "start": 731.372,
+      "end": 731.927,
       "dur": 0.555
     },
     {
@@ -1644,8 +1644,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Veio cedo demais, roxo.",
-      "start": 730.266,
-      "end": 731.666,
+      "start": 732.327,
+      "end": 733.727,
       "dur": 1.4
     },
     {
@@ -1653,8 +1653,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Não conta.",
-      "start": 732.066,
-      "end": 732.629,
+      "start": 734.127,
+      "end": 734.69,
       "dur": 0.563
     },
     {
@@ -1662,8 +1662,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Na semana seguinte, vendem Clódia mesmo assim.",
-      "start": 733.029,
-      "end": 735.645,
+      "start": 735.09,
+      "end": 737.706,
       "dur": 2.616
     },
     {
@@ -1671,8 +1671,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Velha demais para engravidar de novo, diz o administrador.",
-      "start": 736.045,
-      "end": 739.584,
+      "start": 738.106,
+      "end": 741.645,
       "dur": 3.54
     },
     {
@@ -1680,8 +1680,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Vinte e nove anos.",
-      "start": 739.984,
-      "end": 741.101,
+      "start": 742.045,
+      "end": 743.162,
       "dur": 1.117
     },
     {
@@ -1689,8 +1689,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Os três filhos dela ficam na propriedade.",
-      "start": 741.501,
-      "end": 743.86,
+      "start": 743.562,
+      "end": 745.921,
       "dur": 2.359
     },
     {
@@ -1698,8 +1698,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Ela sai sozinha, na carroça que leva os barris vazios de volta ao porto.",
-      "start": 744.26,
-      "end": 748.648,
+      "start": 746.321,
+      "end": 750.709,
       "dur": 4.388
     },
     {
@@ -1707,8 +1707,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "Você vê a carroça sumir na estrada, e pela primeira vez sua conta de cabeça não é mais sobre sua própria liberdade.",
-      "start": 749.048,
-      "end": 756.15,
+      "start": 751.109,
+      "end": 758.211,
       "dur": 7.101
     },
     {
@@ -1716,8 +1716,8 @@
       "scene": 9,
       "scene_title": "Prisca descobre, e a rival Clódia",
       "text": "É sobre o dia em que a carroça vai ser para você.",
-      "start": 756.55,
-      "end": 759.644,
+      "start": 758.611,
+      "end": 761.705,
       "dur": 3.095
     },
     {
@@ -1725,8 +1725,8 @@
       "scene": 10,
       "scene_title": "o primeiro filho é vendido",
       "text": "Numa manhã, seu filho mais velho já tem oito anos.",
-      "start": 760.194,
-      "end": 763.439,
+      "start": 762.255,
+      "end": 765.5,
       "dur": 3.245
     },
     {
@@ -1734,17 +1734,17 @@
       "scene": 10,
       "scene_title": "o primeiro filho é vendido",
       "text": "Corre entre as oliveiras, grita de rir, imita o jeito do administrador andar — igual Fausto imitava o antigo feitor, há tantos anos.",
-      "start": 763.839,
-      "end": 772.353,
-      "dur": 8.514
+      "start": 765.9,
+      "end": 774.478,
+      "dur": 8.578
     },
     {
       "name": "s_c10_03",
       "scene": 10,
       "scene_title": "o primeiro filho é vendido",
       "text": "Naquela manhã, há visitantes na propriedade.",
-      "start": 772.753,
-      "end": 775.571,
+      "start": 774.878,
+      "end": 777.695,
       "dur": 2.817
     },
     {
@@ -1752,8 +1752,8 @@
       "scene": 10,
       "scene_title": "o primeiro filho é vendido",
       "text": "Um vizinho de Caio perdeu metade dos escravos para uma doença no verão.",
-      "start": 775.971,
-      "end": 780.427,
+      "start": 778.095,
+      "end": 782.552,
       "dur": 4.456
     },
     {
@@ -1761,8 +1761,8 @@
       "scene": 10,
       "scene_title": "o primeiro filho é vendido",
       "text": "Paga bem, e um menino de oito anos, forte, criado na terra, vale muito numa venda rápida.",
-      "start": 780.827,
-      "end": 786.731,
+      "start": 782.952,
+      "end": 788.856,
       "dur": 5.904
     },
     {
@@ -1770,8 +1770,8 @@
       "scene": 10,
       "scene_title": "o primeiro filho é vendido",
       "text": "Você corre, se ajoelha na frente do administrador.",
-      "start": 787.131,
-      "end": 790.187,
+      "start": 789.256,
+      "end": 792.312,
       "dur": 3.056
     },
     {
@@ -1779,8 +1779,8 @@
       "scene": 10,
       "scene_title": "o primeiro filho é vendido",
       "text": "Lembra a regra: os filhos contam para a liberdade.",
-      "start": 790.587,
-      "end": 793.956,
+      "start": 792.712,
+      "end": 796.08,
       "dur": 3.369
     },
     {
@@ -1788,8 +1788,8 @@
       "scene": 10,
       "scene_title": "o primeiro filho é vendido",
       "text": "Ele responde, calmo, que a regra fala dos filhos que ficam — não dos que Caio decide vender.",
-      "start": 794.356,
-      "end": 800.005,
+      "start": 796.48,
+      "end": 802.13,
       "dur": 5.65
     },
     {
@@ -1797,8 +1797,8 @@
       "scene": 10,
       "scene_title": "o primeiro filho é vendido",
       "text": "Seu filho é posto na carroça, chorando, sem entender nada.",
-      "start": 800.405,
-      "end": 804.079,
+      "start": 802.53,
+      "end": 806.204,
       "dur": 3.674
     },
     {
@@ -1806,8 +1806,8 @@
       "scene": 10,
       "scene_title": "o primeiro filho é vendido",
       "text": "Você entende cedo demais.",
-      "start": 804.479,
-      "end": 806.028,
+      "start": 806.604,
+      "end": 808.153,
       "dur": 1.549
     },
     {
@@ -1815,17 +1815,17 @@
       "scene": 10,
       "scene_title": "o primeiro filho é vendido",
       "text": "Lembra da frase da sua mãe: aqui dentro, o que você ama vira moeda de troca.",
-      "start": 806.428,
-      "end": 811.463,
-      "dur": 5.035
+      "start": 808.553,
+      "end": 813.687,
+      "dur": 5.135
     },
     {
       "name": "s_c10_12",
       "scene": 10,
       "scene_title": "o primeiro filho é vendido",
       "text": "Você não conseguiu evitar.",
-      "start": 811.863,
-      "end": 813.145,
+      "start": 814.087,
+      "end": 815.369,
       "dur": 1.282
     },
     {
@@ -1833,8 +1833,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Sua filha cresce.",
-      "start": 813.695,
-      "end": 814.538,
+      "start": 815.919,
+      "end": 816.763,
       "dur": 0.844
     },
     {
@@ -1842,8 +1842,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Tem o seu queixo e o jeito quieto de Marco.",
-      "start": 814.938,
-      "end": 817.692,
+      "start": 817.163,
+      "end": 819.917,
       "dur": 2.754
     },
     {
@@ -1851,8 +1851,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Aos 5 anos já te segue pela cozinha inteira, suja de farinha até o cotovelo, e a velha do forno finge bronca só para fazer ela rir.",
-      "start": 818.092,
-      "end": 826.569,
+      "start": 820.317,
+      "end": 828.793,
       "dur": 8.476
     },
     {
@@ -1860,8 +1860,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Uma noite, ao ninar ela, você escuta a própria voz repetir a frase da sua mãe, palavra por palavra.",
-      "start": 826.969,
-      "end": 833.281,
+      "start": 829.193,
+      "end": 835.506,
       "dur": 6.313
     },
     {
@@ -1869,8 +1869,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Você nem sabia que ainda guardava aquilo dentro de você.",
-      "start": 833.681,
-      "end": 836.83,
+      "start": 835.906,
+      "end": 839.055,
       "dur": 3.148
     },
     {
@@ -1878,8 +1878,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Sua filha pergunta o que a frase quer dizer.",
-      "start": 837.23,
-      "end": 839.326,
+      "start": 839.455,
+      "end": 841.551,
       "dur": 2.097
     },
     {
@@ -1887,8 +1887,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Você responde que é só uma cantiga velha, sem sentido.",
-      "start": 839.726,
-      "end": 842.571,
+      "start": 841.951,
+      "end": 844.795,
       "dur": 2.844
     },
     {
@@ -1896,17 +1896,17 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Passa a noite acordada, olhando ela dormir, sabendo exatamente o que a casa já decidiu para o futuro dela: a mesma cabana, o mesmo caderno de couro, a mesma conta de filhos.",
-      "start": 842.971,
-      "end": 854.498,
-      "dur": 11.527
+      "start": 845.195,
+      "end": 856.779,
+      "dur": 11.584
     },
     {
       "name": "s_c11_09",
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "E promete, em silêncio, tirá-la dali antes que isso aconteça.",
-      "start": 854.898,
-      "end": 859.052,
+      "start": 857.179,
+      "end": 861.333,
       "dur": 4.154
     },
     {
@@ -1914,8 +1914,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Naquele ano, uma prensa de azeite esmaga dois dedos da mão de Marco.",
-      "start": 859.452,
-      "end": 863.864,
+      "start": 861.733,
+      "end": 866.145,
       "dur": 4.412
     },
     {
@@ -1923,8 +1923,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Ele não consegue mais operar a alavanca sozinho.",
-      "start": 864.264,
-      "end": 867.175,
+      "start": 866.545,
+      "end": 869.457,
       "dur": 2.912
     },
     {
@@ -1932,8 +1932,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Um homem das prensas que não pode prensar não vale o próprio pão que come.",
-      "start": 867.575,
-      "end": 871.758,
+      "start": 869.857,
+      "end": 874.04,
       "dur": 4.183
     },
     {
@@ -1941,8 +1941,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "O administrador não castiga ele — só anota.",
-      "start": 872.158,
-      "end": 874.806,
+      "start": 874.44,
+      "end": 877.088,
       "dur": 2.648
     },
     {
@@ -1950,8 +1950,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Semanas depois, vendem Marco para trabalhar nas pedreiras de mármore do norte.",
-      "start": 875.206,
-      "end": 879.844,
+      "start": 877.488,
+      "end": 882.125,
       "dur": 4.637
     },
     {
@@ -1959,8 +1959,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Todo mundo sabe: quem vai para lá não dura muito.",
-      "start": 880.244,
-      "end": 883.133,
+      "start": 882.525,
+      "end": 885.414,
       "dur": 2.889
     },
     {
@@ -1968,8 +1968,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Na manhã em que o levam, ele passa perto da sua porta.",
-      "start": 883.533,
-      "end": 886.628,
+      "start": 885.814,
+      "end": 888.909,
       "dur": 3.095
     },
     {
@@ -1977,8 +1977,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Não tem permissão para parar.",
-      "start": 887.028,
-      "end": 888.409,
+      "start": 889.309,
+      "end": 890.69,
       "dur": 1.381
     },
     {
@@ -1986,8 +1986,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Só afasta o passo e deixa cair, na mão do filho mais novo de vocês, o pequeno passarinho de osso que carregava consigo desde sempre.",
-      "start": 888.809,
-      "end": 897.149,
+      "start": 891.09,
+      "end": 899.43,
       "dur": 8.34
     },
     {
@@ -1995,8 +1995,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "O mesmo tipo de passarinho que Fausto entalhou para você, há uma vida inteira.",
-      "start": 897.549,
-      "end": 901.947,
+      "start": 899.83,
+      "end": 904.229,
       "dur": 4.398
     },
     {
@@ -2004,8 +2004,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Marco nunca soube dessa história.",
-      "start": 902.347,
-      "end": 904.23,
+      "start": 904.629,
+      "end": 906.511,
       "dur": 1.883
     },
     {
@@ -2013,8 +2013,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "Você sabe.",
-      "start": 904.63,
-      "end": 905.136,
+      "start": 906.911,
+      "end": 907.418,
       "dur": 0.506
     },
     {
@@ -2022,8 +2022,8 @@
       "scene": 11,
       "scene_title": "a filha, e a mão de Marco",
       "text": "E é naquela noite que você chora pela primeira vez desde que chegou àquela propriedade.",
-      "start": 905.536,
-      "end": 910.743,
+      "start": 907.818,
+      "end": 913.024,
       "dur": 5.206
     },
     {
@@ -2031,8 +2031,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Semanas depois, trazem outro homem para você.",
-      "start": 911.293,
-      "end": 914.295,
+      "start": 913.574,
+      "end": 916.576,
       "dur": 3.002
     },
     {
@@ -2040,26 +2040,26 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Vêm mais dois filhos — uma menina, depois um menino saudável.",
-      "start": 914.695,
-      "end": 919.163,
-      "dur": 4.468
+      "start": 916.976,
+      "end": 921.516,
+      "dur": 4.54
     },
     {
       "name": "s_c12_03",
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Três, contando o que lhe tiraram.",
-      "start": 919.563,
-      "end": 921.541,
-      "dur": 1.978
+      "start": 921.916,
+      "end": 923.943,
+      "dur": 2.027
     },
     {
       "name": "s_c12_04",
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Aos 30 anos, você engravida pela última vez que a conta exige.",
-      "start": 921.941,
-      "end": 926.05,
+      "start": 924.343,
+      "end": 928.452,
       "dur": 4.11
     },
     {
@@ -2067,8 +2067,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Sabe antes de qualquer sintoma aparecer.",
-      "start": 926.45,
-      "end": 928.913,
+      "start": 928.852,
+      "end": 931.315,
       "dur": 2.463
     },
     {
@@ -2076,8 +2076,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Simplesmente sabe.",
-      "start": 929.313,
-      "end": 930.251,
+      "start": 931.715,
+      "end": 932.653,
       "dur": 0.938
     },
     {
@@ -2085,8 +2085,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Essa gravidez castiga seu corpo como nenhuma outra.",
-      "start": 930.651,
-      "end": 933.801,
+      "start": 933.053,
+      "end": 936.203,
       "dur": 3.15
     },
     {
@@ -2094,8 +2094,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Pernas inchadas, falta de ar, e a parteira franze a testa ao apalpar sua barriga.",
-      "start": 934.201,
-      "end": 939.373,
+      "start": 936.603,
+      "end": 941.775,
       "dur": 5.172
     },
     {
@@ -2103,8 +2103,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "A criança está virada do jeito errado.",
-      "start": 939.773,
-      "end": 941.795,
+      "start": 942.175,
+      "end": 944.197,
       "dur": 2.022
     },
     {
@@ -2112,8 +2112,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Na noite do parto, você ouve a parteira cochichar com a curandeira da propriedade.",
-      "start": 942.195,
-      "end": 946.744,
+      "start": 944.597,
+      "end": 949.146,
       "dur": 4.549
     },
     {
@@ -2121,8 +2121,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Pergunta o que salvar, se tiver que escolher entre os dois.",
-      "start": 947.144,
-      "end": 950.291,
+      "start": 949.546,
+      "end": 952.693,
       "dur": 3.148
     },
     {
@@ -2130,8 +2130,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "A resposta vem sem hesitar: a criança.",
-      "start": 950.691,
-      "end": 953.393,
+      "start": 953.093,
+      "end": 955.795,
       "dur": 2.701
     },
     {
@@ -2139,8 +2139,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Você cerra os dentes, empurra com uma força que não sabia que tinha dentro de si.",
-      "start": 953.793,
-      "end": 959.012,
+      "start": 956.195,
+      "end": 961.414,
       "dur": 5.219
     },
     {
@@ -2148,8 +2148,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Não por Caio, não pela conta de liberdade — por acordar viva no dia seguinte.",
-      "start": 959.412,
-      "end": 964.141,
+      "start": 961.814,
+      "end": 966.543,
       "dur": 4.729
     },
     {
@@ -2157,8 +2157,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Ao amanhecer, segura nos braços um menino gordo, berrando, perfeito.",
-      "start": 964.541,
-      "end": 968.864,
+      "start": 966.943,
+      "end": 971.266,
       "dur": 4.323
     },
     {
@@ -2166,8 +2166,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "E você, contra tudo, segue viva.",
-      "start": 969.264,
-      "end": 971.459,
+      "start": 971.666,
+      "end": 973.861,
       "dur": 2.195
     },
     {
@@ -2175,8 +2175,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Na cabana, conta nos dedos, em voz baixa: o primeiro, vendido, mas vivo quando partiu.",
-      "start": 971.859,
-      "end": 978.047,
+      "start": 974.261,
+      "end": 980.449,
       "dur": 6.188
     },
     {
@@ -2184,8 +2184,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "O segundo.",
-      "start": 978.447,
-      "end": 979.049,
+      "start": 980.849,
+      "end": 981.451,
       "dur": 0.602
     },
     {
@@ -2193,8 +2193,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "O terceiro.",
-      "start": 979.449,
-      "end": 979.994,
+      "start": 981.851,
+      "end": 982.396,
       "dur": 0.544
     },
     {
@@ -2202,8 +2202,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Este agora.",
-      "start": 980.394,
-      "end": 981.078,
+      "start": 982.796,
+      "end": 983.48,
       "dur": 0.685
     },
     {
@@ -2211,8 +2211,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "Quatro filhos vivos.",
-      "start": 981.478,
-      "end": 982.597,
+      "start": 983.88,
+      "end": 984.999,
       "dur": 1.119
     },
     {
@@ -2220,8 +2220,8 @@
       "scene": 12,
       "scene_title": "o quarto parto, o mais difícil",
       "text": "A alforria é sua.",
-      "start": 982.997,
-      "end": 984.017,
+      "start": 985.399,
+      "end": 986.419,
       "dur": 1.02
     },
     {
@@ -2229,8 +2229,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Caio cumpre a própria regra.",
-      "start": 984.567,
-      "end": 985.82,
+      "start": 986.969,
+      "end": 988.222,
       "dur": 1.254
     },
     {
@@ -2238,8 +2238,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Entregam a você o gorro de pano dos libertos.",
-      "start": 986.22,
-      "end": 989.038,
+      "start": 988.622,
+      "end": 991.44,
       "dur": 2.818
     },
     {
@@ -2247,8 +2247,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Pela primeira vez, seu corpo responde só a você.",
-      "start": 989.438,
-      "end": 992.715,
+      "start": 991.84,
+      "end": 995.117,
       "dur": 3.276
     },
     {
@@ -2256,8 +2256,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Mas livre para quê?",
-      "start": 993.115,
-      "end": 994.168,
+      "start": 995.517,
+      "end": 996.57,
       "dur": 1.054
     },
     {
@@ -2265,8 +2265,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Sem terra, sem a família inteira — três dos seus filhos continuam sendo propriedade de Caio, crescendo na terra dele.",
-      "start": 994.568,
-      "end": 1001.636,
+      "start": 996.97,
+      "end": 1004.038,
       "dur": 7.068
     },
     {
@@ -2274,8 +2274,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Você se instala perto do porto de Messina, aprendendo o ofício de oleira com uma liberta mais velha.",
-      "start": 1002.036,
-      "end": 1007.726,
+      "start": 1004.438,
+      "end": 1010.128,
       "dur": 5.69
     },
     {
@@ -2283,8 +2283,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Os anos passam depressa demais.",
-      "start": 1008.126,
-      "end": 1009.801,
+      "start": 1010.528,
+      "end": 1012.203,
       "dur": 1.675
     },
     {
@@ -2292,8 +2292,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Suas mãos envelhecem de verdade ali, moldando barro todo dia.",
-      "start": 1010.201,
-      "end": 1013.872,
+      "start": 1012.603,
+      "end": 1016.274,
       "dur": 3.671
     },
     {
@@ -2301,8 +2301,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Um dia, um homem entra na oficina para encomendar ânforas para um navio.",
-      "start": 1014.272,
-      "end": 1018.507,
+      "start": 1016.674,
+      "end": 1020.909,
       "dur": 4.235
     },
     {
@@ -2310,8 +2310,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Alto, barba grisalha, mãos grossas de quem trabalha com corda e madeira — um capitão de cabotagem.",
-      "start": 1018.907,
-      "end": 1024.983,
+      "start": 1021.309,
+      "end": 1027.385,
       "dur": 6.075
     },
     {
@@ -2319,8 +2319,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Ele fica olhando para você mais tempo do que o pedido exige.",
-      "start": 1025.383,
-      "end": 1029.11,
+      "start": 1027.785,
+      "end": 1031.512,
       "dur": 3.727
     },
     {
@@ -2328,8 +2328,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Pergunta, com cuidado, se você já viveu num vinhedo na Sicília, há muito tempo.",
-      "start": 1029.51,
-      "end": 1034.174,
+      "start": 1031.912,
+      "end": 1036.576,
       "dur": 4.665
     },
     {
@@ -2337,8 +2337,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Pergunta se conheceu alguém que entalhava passarinhos em osso.",
-      "start": 1034.574,
-      "end": 1037.894,
+      "start": 1036.976,
+      "end": 1040.296,
       "dur": 3.32
     },
     {
@@ -2346,8 +2346,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "É Fausto — o menino do tanoeiro, crescido.",
-      "start": 1038.294,
-      "end": 1040.887,
+      "start": 1040.696,
+      "end": 1043.289,
       "dur": 2.593
     },
     {
@@ -2355,8 +2355,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Comprou a própria liberdade navegando entre portos, anos atrás.",
-      "start": 1041.287,
-      "end": 1045.394,
+      "start": 1043.689,
+      "end": 1047.796,
       "dur": 4.107
     },
     {
@@ -2364,8 +2364,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Ele nunca soube que o passarinho que fez naquele dia tinha viajado, de mão em mão, até o filho que tiraram de você na propriedade de Caio.",
-      "start": 1045.794,
-      "end": 1054.421,
+      "start": 1048.196,
+      "end": 1056.823,
       "dur": 8.627
     },
     {
@@ -2373,8 +2373,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Ele não some em silêncio, dessa vez.",
-      "start": 1054.821,
-      "end": 1057.095,
+      "start": 1057.223,
+      "end": 1059.497,
       "dur": 2.274
     },
     {
@@ -2382,8 +2382,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Senta ali mesmo na oficina e pergunta quanto falta, exatamente, para recomprar seu primeiro filho da propriedade.",
-      "start": 1057.495,
-      "end": 1065.024,
+      "start": 1059.897,
+      "end": 1067.426,
       "dur": 7.53
     },
     {
@@ -2391,17 +2391,17 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Você tem agora mais de 30 anos, quatro filhos ainda por recomprar de volta, e sabe de cor o preço de cada um — porque foi você quem os fez valer tanto.",
-      "start": 1065.424,
-      "end": 1074.733,
-      "dur": 9.308
+      "start": 1067.826,
+      "end": 1077.235,
+      "dur": 9.408
     },
     {
       "name": "s_c13_20",
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Fausto não tem o bastante para recomprar todos de uma vez.",
-      "start": 1075.133,
-      "end": 1078.248,
+      "start": 1077.635,
+      "end": 1080.75,
       "dur": 3.116
     },
     {
@@ -2409,8 +2409,8 @@
       "scene": 13,
       "scene_title": "a liberdade, e o oleiro do porto",
       "text": "Mas promete voltar todo ano, com o que conseguir juntar carregando ânforas pela costa, até zerar a conta inteira.",
-      "start": 1078.648,
-      "end": 1085.552,
+      "start": 1081.15,
+      "end": 1088.054,
       "dur": 6.904
     }
   ]

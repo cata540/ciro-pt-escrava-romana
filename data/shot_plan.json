@@ -1,5 +1,5 @@
 {
- "totalDur": 1085.552,
+ "totalDur": 1088.054,
  "shots": [
   {
    "kind": "img",
@@ -24,7 +24,7 @@
   {
    "kind": "img",
    "img": "v3/s_c01_03",
-   "durSec": 4.021,
+   "durSec": 4.12,
    "focus": "bottom",
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
@@ -39,7 +39,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 16.775
+   "startAt": 16.875
   },
   {
    "kind": "img",
@@ -49,7 +49,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 19.793
+   "startAt": 19.893
   },
   {
    "kind": "img",
@@ -59,7 +59,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 21.027
+   "startAt": 21.127
   },
   {
    "kind": "img",
@@ -69,7 +69,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 22.894
+   "startAt": 22.994
   },
   {
    "kind": "img",
@@ -79,7 +79,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 30.586
+   "startAt": 30.686
   },
   {
    "kind": "img",
@@ -89,17 +89,17 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 38.332
+   "startAt": 38.432
   },
   {
    "kind": "img",
    "img": "v3/s_c01_10",
-   "durSec": 5.201,
+   "durSec": 5.301,
    "focus": "right",
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 39.985
+   "startAt": 40.085
   },
   {
    "kind": "img",
@@ -109,7 +109,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 45.586
+   "startAt": 45.786
   },
   {
    "kind": "img",
@@ -119,7 +119,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 48.019
+   "startAt": 48.219
   },
   {
    "kind": "img",
@@ -129,7 +129,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 50.399
+   "startAt": 50.599
   },
   {
    "kind": "img",
@@ -139,7 +139,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 53.033
+   "startAt": 53.233
   },
   {
    "kind": "img",
@@ -149,7 +149,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 59.97
+   "startAt": 60.17
   },
   {
    "kind": "img",
@@ -159,7 +159,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 62.691
+   "startAt": 62.891
   },
   {
    "kind": "img",
@@ -169,7 +169,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 68.925
+   "startAt": 69.125
   },
   {
    "kind": "img",
@@ -179,7 +179,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 70.509
+   "startAt": 70.709
   },
   {
    "kind": "img",
@@ -189,17 +189,17 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 79.444
+   "startAt": 79.644
   },
   {
    "kind": "img",
    "img": "v3/s_c02_07",
-   "durSec": 10.832,
+   "durSec": 10.881,
    "focus": "right",
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 82.694
+   "startAt": 82.894
   },
   {
    "kind": "img",
@@ -209,7 +209,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 93.927
+   "startAt": 94.175
   },
   {
    "kind": "img",
@@ -219,7 +219,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 96.732
+   "startAt": 96.981
   },
   {
    "kind": "img",
@@ -229,7 +229,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 102.873
+   "startAt": 103.122
   },
   {
    "kind": "img",
@@ -239,7 +239,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 106.102
+   "startAt": 106.351
   },
   {
    "kind": "img",
@@ -249,7 +249,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 113.665
+   "startAt": 113.914
   },
   {
    "kind": "img",
@@ -259,7 +259,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 118.781
+   "startAt": 119.029
   },
   {
    "kind": "img",
@@ -269,7 +269,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 122.081
+   "startAt": 122.33
   },
   {
    "kind": "img",
@@ -279,7 +279,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 124.146
+   "startAt": 124.395
   },
   {
    "kind": "img",
@@ -289,7 +289,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 130.375
+   "startAt": 130.624
   },
   {
    "kind": "img",
@@ -299,7 +299,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 135.237
+   "startAt": 135.486
   },
   {
    "kind": "img",
@@ -309,7 +309,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 137.411
+   "startAt": 137.659
   },
   {
    "kind": "img",
@@ -319,7 +319,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 139.394
+   "startAt": 139.643
   },
   {
    "kind": "img",
@@ -329,7 +329,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 141.818
+   "startAt": 142.067
   },
   {
    "kind": "img",
@@ -339,7 +339,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 143.328
+   "startAt": 143.577
   },
   {
    "kind": "img",
@@ -349,17 +349,17 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 148.968
+   "startAt": 149.216
   },
   {
    "kind": "img",
    "img": "v3/s_c03_08",
-   "durSec": 7.708,
+   "durSec": 7.808,
    "focus": "center",
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 153.02
+   "startAt": 153.269
   },
   {
    "kind": "img",
@@ -369,7 +369,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 161.129
+   "startAt": 161.477
   },
   {
    "kind": "img",
@@ -379,7 +379,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 162.728
+   "startAt": 163.076
   },
   {
    "kind": "img",
@@ -389,7 +389,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 167.191
+   "startAt": 167.54
   },
   {
    "kind": "img",
@@ -399,7 +399,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 171.361
+   "startAt": 171.71
   },
   {
    "kind": "img",
@@ -409,7 +409,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 173.148
+   "startAt": 173.496
   },
   {
    "kind": "img",
@@ -419,7 +419,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 175.299
+   "startAt": 175.648
   },
   {
    "kind": "img",
@@ -429,7 +429,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 181.582
+   "startAt": 181.931
   },
   {
    "kind": "img",
@@ -439,7 +439,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 186.557
+   "startAt": 186.906
   },
   {
    "kind": "img",
@@ -449,7 +449,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 189.501
+   "startAt": 189.85
   },
   {
    "kind": "img",
@@ -459,7 +459,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 193.237
+   "startAt": 193.585
   },
   {
    "kind": "img",
@@ -469,7 +469,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 195.127
+   "startAt": 195.476
   },
   {
    "kind": "img",
@@ -479,7 +479,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 197.085
+   "startAt": 197.433
   },
   {
    "kind": "img",
@@ -489,7 +489,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 200.438
+   "startAt": 200.787
   },
   {
    "kind": "img",
@@ -499,27 +499,27 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 204.817
+   "startAt": 205.166
   },
   {
    "kind": "img",
    "img": "v3/s_c04_02",
-   "durSec": 10.476,
+   "durSec": 10.543,
    "focus": "center",
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 206.904
+   "startAt": 207.252
   },
   {
    "kind": "img",
    "img": "v3/s_c04_03",
-   "durSec": 4.216,
+   "durSec": 4.285,
    "focus": "top",
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 217.78
+   "startAt": 218.195
   },
   {
    "kind": "img",
@@ -529,7 +529,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 222.396
+   "startAt": 222.88
   },
   {
    "kind": "img",
@@ -539,17 +539,17 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 226.448
+   "startAt": 226.932
   },
   {
    "kind": "img",
    "img": "v3/s_c04_06",
-   "durSec": 7.83,
+   "durSec": 7.93,
    "focus": "right",
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 229.518
+   "startAt": 230.002
   },
   {
    "kind": "img",
@@ -559,27 +559,27 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 237.747
+   "startAt": 238.332
   },
   {
    "kind": "img",
    "img": "v3/s_c04_08",
-   "durSec": 11.497,
+   "durSec": 11.566,
    "focus": "top",
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 239.419
+   "startAt": 240.003
   },
   {
    "kind": "img",
    "img": "v3/s_c04_09",
-   "durSec": 4.799,
+   "durSec": 4.815,
    "focus": "bottom",
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 251.316
+   "startAt": 251.969
   },
   {
    "kind": "img",
@@ -589,7 +589,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 256.515
+   "startAt": 257.185
   },
   {
    "kind": "img",
@@ -599,7 +599,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 258.565
+   "startAt": 259.235
   },
   {
    "kind": "img",
@@ -609,7 +609,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 266.973
+   "startAt": 267.642
   },
   {
    "kind": "img",
@@ -619,17 +619,17 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 272.993
+   "startAt": 273.663
   },
   {
    "kind": "img",
    "img": "v3/s_c04_14",
-   "durSec": 3.988,
+   "durSec": 4.088,
    "focus": "bottom",
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 278.694
+   "startAt": 279.364
   },
   {
    "kind": "img",
@@ -639,7 +639,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 283.083
+   "startAt": 283.852
   },
   {
    "kind": "img",
@@ -649,7 +649,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 284.917
+   "startAt": 285.686
   },
   {
    "kind": "img",
@@ -659,7 +659,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 293.089
+   "startAt": 293.858
   },
   {
    "kind": "img",
@@ -669,7 +669,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 294.036
+   "startAt": 294.805
   },
   {
    "kind": "img",
@@ -679,7 +679,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 297.15
+   "startAt": 297.92
   },
   {
    "kind": "img",
@@ -689,7 +689,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 298.906
+   "startAt": 299.675
   },
   {
    "kind": "img",
@@ -699,17 +699,17 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 301.763
+   "startAt": 302.532
   },
   {
    "kind": "img",
    "img": "v3/s_c05_02",
-   "durSec": 6.699,
+   "durSec": 6.799,
    "focus": "center",
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 304.192
+   "startAt": 304.962
   },
   {
    "kind": "img",
@@ -719,7 +719,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 311.291
+   "startAt": 312.161
   },
   {
    "kind": "img",
@@ -729,7 +729,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 312.675
+   "startAt": 313.545
   },
   {
    "kind": "img",
@@ -739,7 +739,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 315.981
+   "startAt": 316.851
   },
   {
    "kind": "img",
@@ -749,7 +749,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 320.739
+   "startAt": 321.608
   },
   {
    "kind": "img",
@@ -759,7 +759,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 325.928
+   "startAt": 326.798
   },
   {
    "kind": "img",
@@ -769,27 +769,27 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 328.67
+   "startAt": 329.54
   },
   {
    "kind": "img",
    "img": "v3/s_c05_09",
-   "durSec": 5.261,
+   "durSec": 5.361,
    "focus": "bottom",
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 330.376
+   "startAt": 331.245
   },
   {
    "kind": "img",
    "img": "v3/s_c05_10",
-   "durSec": 6.35,
+   "durSec": 6.45,
    "focus": "left",
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 336.036
+   "startAt": 337.006
   },
   {
    "kind": "img",
@@ -799,7 +799,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 342.786
+   "startAt": 343.856
   },
   {
    "kind": "img",
@@ -809,7 +809,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 349.268
+   "startAt": 350.338
   },
   {
    "kind": "img",
@@ -819,7 +819,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 351.286
+   "startAt": 352.356
   },
   {
    "kind": "img",
@@ -829,7 +829,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 354.601
+   "startAt": 355.67
   },
   {
    "kind": "img",
@@ -839,7 +839,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 357.252
+   "startAt": 358.321
   },
   {
    "kind": "img",
@@ -849,17 +849,17 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 361.99
+   "startAt": 363.06
   },
   {
    "kind": "img",
    "img": "v3/s_c05_17",
-   "durSec": 11.761,
+   "durSec": 11.857,
    "focus": "center",
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 367.092
+   "startAt": 368.162
   },
   {
    "kind": "img",
@@ -869,27 +869,27 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 379.253
+   "startAt": 380.419
   },
   {
    "kind": "img",
    "img": "v3/s_c05_19",
-   "durSec": 4.038,
+   "durSec": 4.138,
    "focus": "bottom",
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 381.455
+   "startAt": 382.621
   },
   {
    "kind": "img",
    "img": "v3/s_c05_20",
-   "durSec": 3.258,
+   "durSec": 3.26,
    "focus": "left",
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 385.893
+   "startAt": 387.159
   },
   {
    "kind": "img",
@@ -899,7 +899,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 389.55
+   "startAt": 390.819
   },
   {
    "kind": "img",
@@ -909,7 +909,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 394.257
+   "startAt": 395.526
   },
   {
    "kind": "img",
@@ -919,7 +919,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 396.369
+   "startAt": 397.638
   },
   {
    "kind": "img",
@@ -929,7 +929,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 398.624
+   "startAt": 399.893
   },
   {
    "kind": "img",
@@ -939,7 +939,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 404.242
+   "startAt": 405.511
   },
   {
    "kind": "img",
@@ -949,7 +949,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 405.72
+   "startAt": 406.988
   },
   {
    "kind": "img",
@@ -959,7 +959,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 408.281
+   "startAt": 409.55
   },
   {
    "kind": "img",
@@ -969,7 +969,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 412.038
+   "startAt": 413.307
   },
   {
    "kind": "img",
@@ -979,7 +979,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 413.692
+   "startAt": 414.961
   },
   {
    "kind": "img",
@@ -989,7 +989,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 417.196
+   "startAt": 418.465
   },
   {
    "kind": "img",
@@ -999,7 +999,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 421.427
+   "startAt": 422.696
   },
   {
    "kind": "img",
@@ -1009,7 +1009,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 422.857
+   "startAt": 424.126
   },
   {
    "kind": "img",
@@ -1019,17 +1019,17 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 428.015
+   "startAt": 429.284
   },
   {
    "kind": "img",
    "img": "v3/s_c06_12",
-   "durSec": 5.299,
+   "durSec": 5.399,
    "focus": "bottom",
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 430.614
+   "startAt": 431.882
   },
   {
    "kind": "img",
@@ -1039,7 +1039,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 436.313
+   "startAt": 437.682
   },
   {
    "kind": "img",
@@ -1049,7 +1049,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 440.478
+   "startAt": 441.847
   },
   {
    "kind": "img",
@@ -1059,7 +1059,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 442.574
+   "startAt": 443.943
   },
   {
    "kind": "img",
@@ -1069,7 +1069,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 445.696
+   "startAt": 447.065
   },
   {
    "kind": "img",
@@ -1079,7 +1079,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 448.572
+   "startAt": 449.941
   },
   {
    "kind": "img",
@@ -1089,7 +1089,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 450.319
+   "startAt": 451.688
   },
   {
    "kind": "img",
@@ -1099,7 +1099,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 453.134
+   "startAt": 454.503
   },
   {
    "kind": "img",
@@ -1109,7 +1109,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 456.769
+   "startAt": 458.138
   },
   {
    "kind": "img",
@@ -1119,7 +1119,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 459.093
+   "startAt": 460.462
   },
   {
    "kind": "img",
@@ -1129,7 +1129,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 460.364
+   "startAt": 461.733
   },
   {
    "kind": "img",
@@ -1139,7 +1139,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 462.845
+   "startAt": 464.214
   },
   {
    "kind": "img",
@@ -1149,7 +1149,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 464.444
+   "startAt": 465.813
   },
   {
    "kind": "img",
@@ -1159,7 +1159,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 471.43
+   "startAt": 472.799
   },
   {
    "kind": "img",
@@ -1169,7 +1169,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 474.48
+   "startAt": 475.849
   },
   {
    "kind": "img",
@@ -1179,7 +1179,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 478.015
+   "startAt": 479.384
   },
   {
    "kind": "img",
@@ -1189,7 +1189,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 479.278
+   "startAt": 480.647
   },
   {
    "kind": "img",
@@ -1199,7 +1199,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 481.154
+   "startAt": 482.522
   },
   {
    "kind": "img",
@@ -1209,17 +1209,17 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 489.215
+   "startAt": 490.584
   },
   {
    "kind": "img",
    "img": "v3/s_c07_06",
-   "durSec": 7.596,
+   "durSec": 7.684,
    "focus": "top",
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 491.244
+   "startAt": 492.613
   },
   {
    "kind": "img",
@@ -1229,7 +1229,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 499.24
+   "startAt": 500.697
   },
   {
    "kind": "img",
@@ -1239,7 +1239,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 501.387
+   "startAt": 502.843
   },
   {
    "kind": "img",
@@ -1249,7 +1249,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 504.993
+   "startAt": 506.45
   },
   {
    "kind": "img",
@@ -1259,7 +1259,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 507.409
+   "startAt": 508.866
   },
   {
    "kind": "img",
@@ -1269,7 +1269,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 509.438
+   "startAt": 510.895
   },
   {
    "kind": "img",
@@ -1279,7 +1279,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 512.894
+   "startAt": 514.351
   },
   {
    "kind": "img",
@@ -1289,7 +1289,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 517.447
+   "startAt": 518.903
   },
   {
    "kind": "img",
@@ -1299,7 +1299,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 519.728
+   "startAt": 521.184
   },
   {
    "kind": "img",
@@ -1309,7 +1309,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 520.806
+   "startAt": 522.263
   },
   {
    "kind": "img",
@@ -1319,7 +1319,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 522.153
+   "startAt": 523.609
   },
   {
    "kind": "img",
@@ -1329,17 +1329,17 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 525.801
+   "startAt": 527.258
   },
   {
    "kind": "img",
    "img": "v3/s_c07_18",
-   "durSec": 8.699,
+   "durSec": 8.754,
    "focus": "left",
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 531.504
+   "startAt": 532.96
   },
   {
    "kind": "img",
@@ -1349,7 +1349,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 540.603
+   "startAt": 542.114
   },
   {
    "kind": "img",
@@ -1359,7 +1359,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 549.316
+   "startAt": 550.827
   },
   {
    "kind": "img",
@@ -1369,7 +1369,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 559.769
+   "startAt": 561.281
   },
   {
    "kind": "img",
@@ -1379,7 +1379,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 564.461
+   "startAt": 565.972
   },
   {
    "kind": "img",
@@ -1389,7 +1389,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 568.262
+   "startAt": 569.773
   },
   {
    "kind": "img",
@@ -1399,17 +1399,17 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 571.689
+   "startAt": 573.2
   },
   {
    "kind": "img",
    "img": "v3/s_c08_06",
-   "durSec": 7.336,
+   "durSec": 7.436,
    "focus": "center",
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 575.155
+   "startAt": 576.666
   },
   {
    "kind": "img",
@@ -1419,17 +1419,17 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 582.891
+   "startAt": 584.502
   },
   {
    "kind": "img",
    "img": "v3/s_c08_08",
-   "durSec": 6.352,
+   "durSec": 6.452,
    "focus": "bottom",
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 584.464
+   "startAt": 586.075
   },
   {
    "kind": "img",
@@ -1439,7 +1439,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 591.216
+   "startAt": 592.927
   },
   {
    "kind": "img",
@@ -1449,7 +1449,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 592.999
+   "startAt": 594.71
   },
   {
    "kind": "img",
@@ -1459,7 +1459,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 597.455
+   "startAt": 599.166
   },
   {
    "kind": "img",
@@ -1469,7 +1469,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 601.144
+   "startAt": 602.856
   },
   {
    "kind": "img",
@@ -1479,7 +1479,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.35,
    "flip": true,
-   "startAt": 603.322
+   "startAt": 605.033
   },
   {
    "kind": "img",
@@ -1489,7 +1489,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.42,
    "flip": false,
-   "startAt": 605.423
+   "startAt": 607.134
   },
   {
    "kind": "img",
@@ -1499,7 +1499,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.65,
    "flip": true,
-   "startAt": 607.024
+   "startAt": 608.736
   },
   {
    "kind": "img",
@@ -1509,7 +1509,7 @@
    "zoomFrom": 1.05,
    "zoomTo": 1.27,
    "flip": false,
-   "startAt": 609.385
+   "startAt": 611.097
   },
   {
    "kind": "img",
@@ -1519,7 +1519,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.5,
    "flip": true,
-   "startAt": 611.335
+   "startAt": 613.046
   },
   {
    "kind": "img",
@@ -1529,7 +1529,7 @@
    "zoomFrom": 1.35,
    "zoomTo": 1.57,
    "flip": false,
-   "startAt": 615.885
+   "startAt": 617.597
   },
   {
    "kind": "img",
@@ -1539,17 +1539,17 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 619.015
+   "startAt": 620.726
   },
   {
    "kind": "img",
    "img": "v3/s_c09_02",
-   "durSec": 4.771,
+   "durSec": 4.871,
    "focus": "right",
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 622.112
+   "startAt": 623.823
   },
   {
    "kind": "img",
@@ -1559,7 +1559,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 627.283
+   "startAt": 629.095
   },
   {
    "kind": "img",
@@ -1569,7 +1569,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 631.18
+   "startAt": 632.991
   },
   {
    "kind": "img",
@@ -1579,27 +1579,27 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 635.065
+   "startAt": 636.876
   },
   {
    "kind": "img",
    "img": "v3/s_c09_06",
-   "durSec": 9.212,
+   "durSec": 9.239,
    "focus": "left",
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 642.222
+   "startAt": 644.033
   },
   {
    "kind": "img",
    "img": "v3/s_c09_07",
-   "durSec": 8.86,
+   "durSec": 8.882,
    "focus": "right",
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 651.834
+   "startAt": 653.672
   },
   {
    "kind": "img",
@@ -1609,7 +1609,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 661.094
+   "startAt": 662.953
   },
   {
    "kind": "img",
@@ -1619,7 +1619,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 663.923
+   "startAt": 665.783
   },
   {
    "kind": "img",
@@ -1629,7 +1629,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 669.029
+   "startAt": 670.888
   },
   {
    "kind": "img",
@@ -1639,7 +1639,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 674.105
+   "startAt": 675.965
   },
   {
    "kind": "img",
@@ -1649,7 +1649,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 675.677
+   "startAt": 677.537
   },
   {
    "kind": "img",
@@ -1659,7 +1659,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 678.967
+   "startAt": 680.827
   },
   {
    "kind": "img",
@@ -1669,7 +1669,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 681.4
+   "startAt": 683.26
   },
   {
    "kind": "img",
@@ -1679,7 +1679,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 683.709
+   "startAt": 685.568
   },
   {
    "kind": "img",
@@ -1689,7 +1689,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 685.695
+   "startAt": 687.555
   },
   {
    "kind": "img",
@@ -1699,7 +1699,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 687.771
+   "startAt": 689.631
   },
   {
    "kind": "img",
@@ -1709,17 +1709,17 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 689.569
+   "startAt": 691.428
   },
   {
    "kind": "img",
    "img": "v3/s_c09_19",
-   "durSec": 9.18,
+   "durSec": 9.282,
    "focus": "top",
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 691.405
+   "startAt": 693.265
   },
   {
    "kind": "img",
@@ -1729,7 +1729,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 700.986
+   "startAt": 702.947
   },
   {
    "kind": "img",
@@ -1739,7 +1739,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 704.557
+   "startAt": 706.518
   },
   {
    "kind": "img",
@@ -1749,7 +1749,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 705.904
+   "startAt": 707.865
   },
   {
    "kind": "img",
@@ -1759,7 +1759,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 708.702
+   "startAt": 710.663
   },
   {
    "kind": "img",
@@ -1769,7 +1769,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 713.494
+   "startAt": 715.455
   },
   {
    "kind": "img",
@@ -1779,7 +1779,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 715.736
+   "startAt": 717.697
   },
   {
    "kind": "img",
@@ -1789,7 +1789,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 716.824
+   "startAt": 718.785
   },
   {
    "kind": "img",
@@ -1799,17 +1799,17 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 722.432
+   "startAt": 724.393
   },
   {
    "kind": "img",
    "img": "v3/s_c09_28",
-   "durSec": 4.587,
+   "durSec": 4.687,
    "focus": "center",
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 724.324
+   "startAt": 726.285
   },
   {
    "kind": "img",
@@ -1819,7 +1819,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 729.311
+   "startAt": 731.372
   },
   {
    "kind": "img",
@@ -1829,7 +1829,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 730.266
+   "startAt": 732.327
   },
   {
    "kind": "img",
@@ -1839,7 +1839,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 732.066
+   "startAt": 734.127
   },
   {
    "kind": "img",
@@ -1849,7 +1849,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 733.029
+   "startAt": 735.09
   },
   {
    "kind": "img",
@@ -1859,7 +1859,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 736.045
+   "startAt": 738.106
   },
   {
    "kind": "img",
@@ -1869,7 +1869,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 739.984
+   "startAt": 742.045
   },
   {
    "kind": "img",
@@ -1879,7 +1879,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 741.501
+   "startAt": 743.562
   },
   {
    "kind": "img",
@@ -1889,7 +1889,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 744.26
+   "startAt": 746.321
   },
   {
    "kind": "img",
@@ -1899,7 +1899,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 749.048
+   "startAt": 751.109
   },
   {
    "kind": "img",
@@ -1909,7 +1909,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 756.55
+   "startAt": 758.611
   },
   {
    "kind": "img",
@@ -1919,17 +1919,17 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 760.194
+   "startAt": 762.255
   },
   {
    "kind": "img",
    "img": "v3/s_c10_02",
-   "durSec": 8.514,
+   "durSec": 8.578,
    "focus": "bottom",
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 763.839
+   "startAt": 765.9
   },
   {
    "kind": "img",
@@ -1939,7 +1939,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 772.753
+   "startAt": 774.878
   },
   {
    "kind": "img",
@@ -1949,7 +1949,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 775.971
+   "startAt": 778.095
   },
   {
    "kind": "img",
@@ -1959,7 +1959,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 780.827
+   "startAt": 782.952
   },
   {
    "kind": "img",
@@ -1969,7 +1969,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 787.131
+   "startAt": 789.256
   },
   {
    "kind": "img",
@@ -1979,7 +1979,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 790.587
+   "startAt": 792.712
   },
   {
    "kind": "img",
@@ -1989,7 +1989,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 794.356
+   "startAt": 796.48
   },
   {
    "kind": "img",
@@ -1999,7 +1999,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 800.405
+   "startAt": 802.53
   },
   {
    "kind": "img",
@@ -2009,17 +2009,17 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 804.479
+   "startAt": 806.604
   },
   {
    "kind": "img",
    "img": "v3/s_c10_11",
-   "durSec": 5.035,
+   "durSec": 5.135,
    "focus": "top",
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 806.428
+   "startAt": 808.553
   },
   {
    "kind": "img",
@@ -2029,7 +2029,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 811.863
+   "startAt": 814.087
   },
   {
    "kind": "img",
@@ -2039,7 +2039,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 813.695
+   "startAt": 815.919
   },
   {
    "kind": "img",
@@ -2049,7 +2049,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 814.938
+   "startAt": 817.163
   },
   {
    "kind": "img",
@@ -2059,7 +2059,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 818.092
+   "startAt": 820.317
   },
   {
    "kind": "img",
@@ -2069,7 +2069,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 826.969
+   "startAt": 829.193
   },
   {
    "kind": "img",
@@ -2079,7 +2079,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 833.681
+   "startAt": 835.906
   },
   {
    "kind": "img",
@@ -2089,7 +2089,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 837.23
+   "startAt": 839.455
   },
   {
    "kind": "img",
@@ -2099,17 +2099,17 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 839.726
+   "startAt": 841.951
   },
   {
    "kind": "img",
    "img": "v3/s_c11_08",
-   "durSec": 11.527,
+   "durSec": 11.584,
    "focus": "center",
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 842.971
+   "startAt": 845.195
   },
   {
    "kind": "img",
@@ -2119,7 +2119,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 854.898
+   "startAt": 857.179
   },
   {
    "kind": "img",
@@ -2129,7 +2129,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 859.452
+   "startAt": 861.733
   },
   {
    "kind": "img",
@@ -2139,7 +2139,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 864.264
+   "startAt": 866.545
   },
   {
    "kind": "img",
@@ -2149,7 +2149,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 867.575
+   "startAt": 869.857
   },
   {
    "kind": "img",
@@ -2159,7 +2159,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 872.158
+   "startAt": 874.44
   },
   {
    "kind": "img",
@@ -2169,7 +2169,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 875.206
+   "startAt": 877.488
   },
   {
    "kind": "img",
@@ -2179,7 +2179,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 880.244
+   "startAt": 882.525
   },
   {
    "kind": "img",
@@ -2189,7 +2189,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 883.533
+   "startAt": 885.814
   },
   {
    "kind": "img",
@@ -2199,7 +2199,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 887.028
+   "startAt": 889.309
   },
   {
    "kind": "img",
@@ -2209,7 +2209,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 888.809
+   "startAt": 891.09
   },
   {
    "kind": "img",
@@ -2219,7 +2219,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 897.549
+   "startAt": 899.83
   },
   {
    "kind": "img",
@@ -2229,7 +2229,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 902.347
+   "startAt": 904.629
   },
   {
    "kind": "img",
@@ -2239,7 +2239,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 904.63
+   "startAt": 906.911
   },
   {
    "kind": "img",
@@ -2249,7 +2249,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 905.536
+   "startAt": 907.818
   },
   {
    "kind": "img",
@@ -2259,27 +2259,27 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 911.293
+   "startAt": 913.574
   },
   {
    "kind": "img",
    "img": "v3/s_c12_02",
-   "durSec": 4.468,
+   "durSec": 4.54,
    "focus": "top",
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 914.695
+   "startAt": 916.976
   },
   {
    "kind": "img",
    "img": "v3/s_c12_03",
-   "durSec": 1.978,
+   "durSec": 2.027,
    "focus": "bottom",
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 919.563
+   "startAt": 921.916
   },
   {
    "kind": "img",
@@ -2289,7 +2289,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 921.941
+   "startAt": 924.343
   },
   {
    "kind": "img",
@@ -2299,7 +2299,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 926.45
+   "startAt": 928.852
   },
   {
    "kind": "img",
@@ -2309,7 +2309,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 929.313
+   "startAt": 931.715
   },
   {
    "kind": "img",
@@ -2319,7 +2319,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 930.651
+   "startAt": 933.053
   },
   {
    "kind": "img",
@@ -2329,7 +2329,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 934.201
+   "startAt": 936.603
   },
   {
    "kind": "img",
@@ -2339,7 +2339,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 939.773
+   "startAt": 942.175
   },
   {
    "kind": "img",
@@ -2349,7 +2349,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 942.195
+   "startAt": 944.597
   },
   {
    "kind": "img",
@@ -2359,7 +2359,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 947.144
+   "startAt": 949.546
   },
   {
    "kind": "img",
@@ -2369,7 +2369,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 950.691
+   "startAt": 953.093
   },
   {
    "kind": "img",
@@ -2379,7 +2379,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 953.793
+   "startAt": 956.195
   },
   {
    "kind": "img",
@@ -2389,7 +2389,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 959.412
+   "startAt": 961.814
   },
   {
    "kind": "img",
@@ -2399,7 +2399,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 964.541
+   "startAt": 966.943
   },
   {
    "kind": "img",
@@ -2409,7 +2409,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 969.264
+   "startAt": 971.666
   },
   {
    "kind": "img",
@@ -2419,7 +2419,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 971.859
+   "startAt": 974.261
   },
   {
    "kind": "img",
@@ -2429,7 +2429,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 978.447
+   "startAt": 980.849
   },
   {
    "kind": "img",
@@ -2439,7 +2439,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 979.449
+   "startAt": 981.851
   },
   {
    "kind": "img",
@@ -2449,7 +2449,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 980.394
+   "startAt": 982.796
   },
   {
    "kind": "img",
@@ -2459,7 +2459,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 981.478
+   "startAt": 983.88
   },
   {
    "kind": "img",
@@ -2469,7 +2469,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 982.997
+   "startAt": 985.399
   },
   {
    "kind": "img",
@@ -2479,7 +2479,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 984.567
+   "startAt": 986.969
   },
   {
    "kind": "img",
@@ -2489,7 +2489,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 986.22
+   "startAt": 988.622
   },
   {
    "kind": "img",
@@ -2499,7 +2499,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 989.438
+   "startAt": 991.84
   },
   {
    "kind": "img",
@@ -2509,7 +2509,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 993.115
+   "startAt": 995.517
   },
   {
    "kind": "img",
@@ -2519,7 +2519,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 994.568
+   "startAt": 996.97
   },
   {
    "kind": "img",
@@ -2529,7 +2529,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 1002.036
+   "startAt": 1004.438
   },
   {
    "kind": "img",
@@ -2539,7 +2539,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 1008.126
+   "startAt": 1010.528
   },
   {
    "kind": "img",
@@ -2549,7 +2549,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 1010.201
+   "startAt": 1012.603
   },
   {
    "kind": "img",
@@ -2559,7 +2559,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 1014.272
+   "startAt": 1016.674
   },
   {
    "kind": "img",
@@ -2569,7 +2569,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 1018.907
+   "startAt": 1021.309
   },
   {
    "kind": "img",
@@ -2579,7 +2579,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 1025.383
+   "startAt": 1027.785
   },
   {
    "kind": "img",
@@ -2589,7 +2589,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 1029.51
+   "startAt": 1031.912
   },
   {
    "kind": "img",
@@ -2599,7 +2599,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 1034.574
+   "startAt": 1036.976
   },
   {
    "kind": "img",
@@ -2609,7 +2609,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 1038.294
+   "startAt": 1040.696
   },
   {
    "kind": "img",
@@ -2619,7 +2619,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 1041.287
+   "startAt": 1043.689
   },
   {
    "kind": "img",
@@ -2629,7 +2629,7 @@
    "zoomFrom": 1.1,
    "zoomTo": 1.22,
    "flip": false,
-   "startAt": 1045.794
+   "startAt": 1048.196
   },
   {
    "kind": "img",
@@ -2639,7 +2639,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.36,
    "flip": false,
-   "startAt": 1054.821
+   "startAt": 1057.223
   },
   {
    "kind": "img",
@@ -2649,17 +2649,17 @@
    "zoomFrom": 1,
    "zoomTo": 1.12,
    "flip": false,
-   "startAt": 1057.495
+   "startAt": 1059.897
   },
   {
    "kind": "img",
    "img": "v3/s_c13_19",
-   "durSec": 9.308,
+   "durSec": 9.408,
    "focus": "center",
    "zoomFrom": 1.1,
    "zoomTo": 1.26,
    "flip": false,
-   "startAt": 1065.424
+   "startAt": 1067.826
   },
   {
    "kind": "img",
@@ -2669,7 +2669,7 @@
    "zoomFrom": 1.2,
    "zoomTo": 1.32,
    "flip": false,
-   "startAt": 1075.133
+   "startAt": 1077.635
   },
   {
    "kind": "img",
@@ -2679,7 +2679,7 @@
    "zoomFrom": 1,
    "zoomTo": 1.16,
    "flip": false,
-   "startAt": 1078.648
+   "startAt": 1081.15
   }
  ],
  "labels": [
@@ -2693,877 +2693,877 @@
   {
    "text": "\"e você grita.\"",
    "start": 12.46,
-   "end": 15.77,
+   "end": 15.86,
    "pos": "top-center",
    "variant": "highlight"
   },
   {
    "text": "uma escrava pertence",
-   "start": 22.99,
-   "end": 29.09,
+   "start": 23.09,
+   "end": 29.19,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "um minuto de vida",
-   "start": 30.69,
-   "end": 36.83,
+   "start": 30.79,
+   "end": 36.93,
    "pos": "top-left",
    "variant": "normal"
   },
   {
    "text": "\"é o que o feitor anotou no dia em que ela chegou.\"",
-   "start": 40.09,
-   "end": 44.41,
+   "start": 40.19,
+   "end": 44.59,
    "pos": "top-center",
    "variant": "highlight"
   },
   {
    "text": "um soldado de passagem",
-   "start": 48.12,
-   "end": 49.7,
+   "start": 48.32,
+   "end": 49.9,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "4 anos",
-   "start": 53.13,
-   "end": 58.59,
+   "start": 53.33,
+   "end": 58.79,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Um dia deixa cair",
-   "start": 62.79,
-   "end": 67.65,
+   "start": 62.99,
+   "end": 67.85,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "8 anos",
-   "start": 70.61,
-   "end": 77.76,
+   "start": 70.81,
+   "end": 77.96,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Um homem a leva",
-   "start": 79.54,
-   "end": 81.87,
+   "start": 79.74,
+   "end": 82.07,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "uma frase que você só",
-   "start": 82.79,
-   "end": 91.9,
+   "start": 82.99,
+   "end": 92.14,
    "pos": "top-left",
    "variant": "normal"
   },
   {
    "text": "Fausto",
-   "start": 102.97,
-   "end": 105.28,
+   "start": 103.22,
+   "end": 105.53,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Três anos mais velho",
-   "start": 106.2,
-   "end": 112.19,
+   "start": 106.45,
+   "end": 112.44,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "11 anos",
-   "start": 113.77,
-   "end": 117.67,
+   "start": 114.01,
+   "end": 117.92,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "um buraco na parede",
-   "start": 118.88,
-   "end": 121.25,
+   "start": 119.13,
+   "end": 121.49,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "um tempo, você acha",
-   "start": 124.25,
-   "end": 128.97,
+   "start": 124.49,
+   "end": 129.22,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "16 anos",
-   "start": 130.47,
-   "end": 134.17,
+   "start": 130.72,
+   "end": 134.42,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Siracusa",
-   "start": 143.43,
-   "end": 147.78,
+   "start": 143.68,
+   "end": 148.03,
    "pos": "top-left",
    "variant": "normal"
   },
   {
    "text": "\"sem defeitos, nunca fugiu.\"",
-   "start": 153.12,
-   "end": 159.57,
+   "start": 153.37,
+   "end": 159.91,
    "pos": "top-center",
    "variant": "highlight"
   },
   {
    "text": "um boi de carga",
-   "start": 162.83,
-   "end": 166.18,
+   "start": 163.18,
+   "end": 166.53,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "\"idade, anel de ferro no dedo, não olha seus dentes.\"",
-   "start": 181.68,
-   "end": 185.47,
+   "start": 182.03,
+   "end": 185.82,
    "pos": "top-center",
    "variant": "highlight"
   },
   {
    "text": "sete, e que seis",
-   "start": 189.6,
-   "end": 192.34,
+   "start": 189.95,
+   "end": 192.68,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Fausto",
-   "start": 197.19,
-   "end": 199.6,
+   "start": 197.53,
+   "end": 199.94,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 204.92,
-   "end": 206.42,
+   "start": 205.27,
+   "end": 206.77,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Messina",
-   "start": 207,
-   "end": 215.81,
+   "start": 207.35,
+   "end": 216.21,
    "pos": "top-left",
    "variant": "normal"
   },
   {
    "text": "\"vão te pôr na cozinha, perto do fogo.\"",
-   "start": 222.5,
-   "end": 225.5,
+   "start": 222.98,
+   "end": 225.98,
    "pos": "top-center",
    "variant": "highlight"
   },
   {
    "text": "Uma escrava idosa",
-   "start": 229.62,
-   "end": 236.17,
+   "start": 230.1,
+   "end": 236.74,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 239.52,
-   "end": 249.19,
+   "start": 240.1,
+   "end": 249.83,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "\"onde ficam acorrentados os que tentaram escapar.\"",
-   "start": 258.67,
-   "end": 265.37,
+   "start": 259.34,
+   "end": 266.04,
    "pos": "top-center",
    "variant": "highlight"
   },
   {
    "text": "\"sendo útil, ou sendo aquilo.\"",
-   "start": 278.79,
-   "end": 282.08,
+   "start": 279.46,
+   "end": 282.84,
    "pos": "top-center",
    "variant": "highlight"
   },
   {
    "text": "Prisca",
-   "start": 285.02,
-   "end": 291.52,
+   "start": 285.79,
+   "end": 292.29,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "um caderno de couro",
-   "start": 297.25,
-   "end": 298.51,
+   "start": 298.02,
+   "end": 299.27,
    "pos": "top-left",
    "variant": "normal"
   },
   {
    "text": "Uma noite, chamam",
-   "start": 301.86,
-   "end": 303.49,
+   "start": 302.63,
+   "end": 304.26,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "\"ombros largos, uns 28 anos, trabalha nas prensas de azeite.\"",
-   "start": 304.29,
-   "end": 309.89,
+   "start": 305.06,
+   "end": 310.74,
    "pos": "top-right",
    "variant": "highlight"
   },
   {
    "text": "dois vão dividir",
-   "start": 320.84,
-   "end": 324.81,
+   "start": 321.71,
+   "end": 325.68,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "\"a lei de Roma simplesmente finge que esse laço não existe.\"",
-   "start": 330.48,
-   "end": 334.85,
+   "start": 331.35,
+   "end": 335.8,
    "pos": "top-center",
    "variant": "highlight"
   },
   {
    "text": "dois bois na mesma",
-   "start": 336.14,
-   "end": 341.43,
+   "start": 337.11,
+   "end": 342.49,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 349.37,
-   "end": 350.87,
+   "start": 350.44,
+   "end": 351.94,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Um escravo comprado",
-   "start": 354.7,
-   "end": 356.51,
+   "start": 355.77,
+   "end": 357.58,
    "pos": "top-left",
    "variant": "normal"
   },
   {
    "text": "Um escravo nascido",
-   "start": 357.35,
-   "end": 360.94,
+   "start": 358.42,
+   "end": 362.01,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "uma mulher fértil",
-   "start": 362.09,
-   "end": 365.99,
+   "start": 363.16,
+   "end": 367.06,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 367.19,
-   "end": 377.09,
+   "start": 368.26,
+   "end": 378.24,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "um bom tempo",
-   "start": 379.35,
-   "end": 380.85,
+   "start": 380.52,
+   "end": 382.02,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "quatro",
-   "start": 381.56,
-   "end": 384.89,
+   "start": 382.72,
+   "end": 386.14,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Quatro filhos vivos",
-   "start": 385.99,
-   "end": 388.66,
+   "start": 387.26,
+   "end": 389.93,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Marco",
-   "start": 396.47,
-   "end": 397.97,
+   "start": 397.74,
+   "end": 399.24,
    "pos": "top-left",
    "variant": "normal"
   },
   {
    "text": "uma companheira",
-   "start": 408.38,
-   "end": 411.13,
+   "start": 409.65,
+   "end": 412.4,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "dois quando",
-   "start": 413.79,
-   "end": 416.33,
+   "start": 415.06,
+   "end": 417.6,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "Um mês, finalmente",
-   "start": 428.12,
-   "end": 429.88,
+   "start": 429.38,
+   "end": 431.15,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "\"as que nenhuma mulher da casa comenta entre si.\"",
-   "start": 430.71,
-   "end": 435.12,
+   "start": 431.98,
+   "end": 436.47,
    "pos": "top-center",
    "variant": "highlight"
   },
   {
    "text": "Caio",
-   "start": 436.41,
-   "end": 439.51,
+   "start": 437.78,
+   "end": 440.88,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "uma escrava não é dela",
-   "start": 442.67,
-   "end": 444.89,
+   "start": 444.04,
+   "end": 446.26,
    "pos": "top-center",
    "variant": "highlight"
   },
   {
    "text": "Marco",
-   "start": 453.23,
-   "end": 455.88,
+   "start": 454.6,
+   "end": 457.25,
    "pos": "top-left",
    "variant": "normal"
   },
   {
    "text": "um pedaço extra",
-   "start": 464.54,
-   "end": 470.04,
+   "start": 465.91,
+   "end": 471.41,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 481.25,
-   "end": 487.67,
+   "start": 482.62,
+   "end": 489.03,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "um recorte no meio",
-   "start": 491.34,
-   "end": 497.7,
+   "start": 492.71,
+   "end": 499.14,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Uma parteira segura",
-   "start": 499.34,
-   "end": 500.84,
+   "start": 500.8,
+   "end": 502.3,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Prisca",
-   "start": 501.49,
-   "end": 504.11,
+   "start": 502.94,
+   "end": 505.57,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Prisca",
-   "start": 512.99,
-   "end": 516.42,
+   "start": 514.45,
+   "end": 517.88,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "um tempo",
-   "start": 522.25,
-   "end": 524.91,
+   "start": 523.71,
+   "end": 526.37,
    "pos": "top-left",
    "variant": "normal"
   },
   {
    "text": "um instante esquece",
-   "start": 525.9,
-   "end": 530.31,
+   "start": 527.36,
+   "end": 531.76,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "dez meses, vêm",
-   "start": 531.6,
-   "end": 538.9,
+   "start": 533.06,
+   "end": 540.4,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 540.7,
-   "end": 547.54,
+   "start": 542.21,
+   "end": 549.05,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "uma festa de alguns",
-   "start": 549.42,
-   "end": 557.86,
+   "start": 550.93,
+   "end": 559.37,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 564.56,
-   "end": 567.35,
+   "start": 566.07,
+   "end": 568.86,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "uma noite você quase",
-   "start": 571.79,
-   "end": 574.3,
+   "start": 573.3,
+   "end": 575.81,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 584.56,
-   "end": 589.86,
+   "start": 586.18,
+   "end": 591.56,
    "pos": "top-left",
    "variant": "normal"
   },
   {
    "text": "um menino",
-   "start": 591.32,
-   "end": 592.6,
+   "start": 593.03,
+   "end": 594.31,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "um mês, de uma febre",
-   "start": 593.1,
-   "end": 596.45,
+   "start": 594.81,
+   "end": 598.16,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "um menino, são",
-   "start": 601.24,
-   "end": 602.74,
+   "start": 602.96,
+   "end": 604.46,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "um dente de cada lado",
-   "start": 609.49,
-   "end": 610.93,
+   "start": 611.2,
+   "end": 612.65,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "um preço do corpo",
-   "start": 611.44,
-   "end": 614.86,
+   "start": 613.15,
+   "end": 616.57,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Marco",
-   "start": 619.12,
-   "end": 621.31,
+   "start": 620.83,
+   "end": 623.02,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "\"à noite, faz bonequinhos de palha trançada para elas.\"",
-   "start": 622.21,
-   "end": 626.17,
+   "start": 623.92,
+   "end": 627.96,
    "pos": "top-left",
    "variant": "highlight"
   },
   {
    "text": "um jeito que não",
-   "start": 627.38,
-   "end": 630.26,
+   "start": 629.2,
+   "end": 632.07,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "uma gravidez",
-   "start": 631.28,
-   "end": 634.14,
+   "start": 633.09,
+   "end": 635.95,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 642.32,
-   "end": 650.05,
+   "start": 644.13,
+   "end": 651.89,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Prisca",
-   "start": 661.19,
-   "end": 663.16,
+   "start": 663.05,
+   "end": 665.02,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Três dias depois",
-   "start": 669.13,
-   "end": 673,
+   "start": 670.99,
+   "end": 674.86,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Prisca",
-   "start": 675.78,
-   "end": 678.13,
+   "start": 677.64,
+   "end": 679.99,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Clódia",
-   "start": 683.81,
-   "end": 685.29,
+   "start": 685.67,
+   "end": 687.15,
    "pos": "top-left",
    "variant": "normal"
   },
   {
    "text": "dois anos antes",
-   "start": 685.8,
-   "end": 687.3,
+   "start": 687.65,
+   "end": 689.15,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "três filhos vivos",
-   "start": 687.87,
-   "end": 689.17,
+   "start": 689.73,
+   "end": 691.03,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "um, e sai livre",
-   "start": 689.67,
-   "end": 691,
+   "start": 691.53,
+   "end": 692.87,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "um recém-nascido para",
-   "start": 691.5,
-   "end": 699.21,
+   "start": 693.37,
+   "end": 701.15,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Prisca",
-   "start": 706,
-   "end": 707.94,
+   "start": 707.97,
+   "end": 709.9,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "um boato pela",
-   "start": 708.8,
-   "end": 712.44,
+   "start": 710.76,
+   "end": 714.4,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Clódia",
-   "start": 713.59,
-   "end": 715.09,
+   "start": 715.56,
+   "end": 717.06,
    "pos": "top-left",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 716.92,
-   "end": 721.25,
+   "start": 718.88,
+   "end": 723.21,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Clódia",
-   "start": 724.42,
-   "end": 728.22,
+   "start": 726.38,
+   "end": 730.27,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "Clódia",
-   "start": 733.13,
-   "end": 735.25,
+   "start": 735.19,
+   "end": 737.31,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "três filhos dela",
-   "start": 741.6,
-   "end": 743.51,
+   "start": 743.66,
+   "end": 745.57,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "oito anos",
-   "start": 760.29,
-   "end": 762.95,
+   "start": 762.36,
+   "end": 765.01,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Fausto",
-   "start": 763.94,
-   "end": 771.08,
+   "start": 766,
+   "end": 773.19,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 776.07,
-   "end": 779.76,
+   "start": 778.2,
+   "end": 781.88,
    "pos": "top-left",
    "variant": "normal"
   },
   {
    "text": "um menino de oito",
-   "start": 780.93,
-   "end": 785.85,
+   "start": 783.05,
+   "end": 787.97,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 794.46,
-   "end": 799.16,
+   "start": 796.58,
+   "end": 801.28,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "Marco",
-   "start": 815.04,
-   "end": 817.28,
+   "start": 817.26,
+   "end": 819.5,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "5 anos",
-   "start": 818.19,
-   "end": 825.3,
+   "start": 820.42,
+   "end": 827.52,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Uma noite, ao ninar",
-   "start": 827.07,
-   "end": 832.33,
+   "start": 829.29,
+   "end": 834.56,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "uma cantiga velha",
-   "start": 839.83,
-   "end": 842.14,
+   "start": 842.05,
+   "end": 844.37,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "\"la dali antes que isso aconteça.\"",
-   "start": 855,
-   "end": 858.43,
+   "start": 857.28,
+   "end": 860.71,
    "pos": "top-left",
    "variant": "highlight"
   },
   {
    "text": "Marco",
-   "start": 859.55,
-   "end": 863.2,
+   "start": 861.83,
+   "end": 865.48,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Um homem das prensas",
-   "start": 867.68,
-   "end": 871.13,
+   "start": 869.96,
+   "end": 873.41,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "\"só anota.\"",
-   "start": 872.26,
-   "end": 874.41,
+   "start": 874.54,
+   "end": 876.69,
    "pos": "top-center",
    "variant": "highlight"
   },
   {
    "text": "Marco",
-   "start": 875.31,
-   "end": 879.15,
+   "start": 877.59,
+   "end": 881.43,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Fausto",
-   "start": 897.65,
-   "end": 901.29,
+   "start": 899.93,
+   "end": 903.57,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Marco",
-   "start": 902.45,
-   "end": 903.95,
+   "start": 904.73,
+   "end": 906.23,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "\"uma menina, depois um menino saudável.\"",
-   "start": 914.8,
-   "end": 918.49,
+   "start": 917.08,
+   "end": 920.83,
    "pos": "top-left",
    "variant": "highlight"
   },
   {
    "text": "Três, contando o",
-   "start": 919.66,
-   "end": 921.24,
+   "start": 922.02,
+   "end": 923.64,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "30 anos",
-   "start": 922.04,
-   "end": 925.43,
+   "start": 924.44,
+   "end": 927.84,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "dois",
-   "start": 947.24,
-   "end": 949.82,
+   "start": 949.65,
+   "end": 952.22,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "uma força que não",
-   "start": 953.89,
-   "end": 958.23,
+   "start": 956.3,
+   "end": 960.63,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 959.51,
-   "end": 963.43,
+   "start": 961.91,
+   "end": 965.83,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "um menino gordo",
-   "start": 964.64,
-   "end": 968.22,
+   "start": 967.04,
+   "end": 970.62,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 994.67,
-   "end": 1000.58,
+   "start": 997.07,
+   "end": 1002.98,
    "pos": "top-left",
    "variant": "normal"
   },
   {
    "text": "Messina",
-   "start": 1002.14,
-   "end": 1006.87,
+   "start": 1004.54,
+   "end": 1009.27,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Um dia, um homem",
-   "start": 1014.37,
-   "end": 1017.87,
+   "start": 1016.77,
+   "end": 1020.27,
    "pos": "top-right",
    "variant": "normal"
   },
   {
    "text": "\"um capitão de cabotagem.\"",
-   "start": 1019.01,
-   "end": 1024.07,
+   "start": 1021.41,
+   "end": 1026.47,
    "pos": "top-center",
    "variant": "highlight"
   },
   {
    "text": "Sicília",
-   "start": 1029.61,
-   "end": 1033.47,
+   "start": 1032.01,
+   "end": 1035.88,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Fausto",
-   "start": 1038.39,
-   "end": 1040.5,
+   "start": 1040.8,
+   "end": 1042.9,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "Caio",
-   "start": 1045.89,
-   "end": 1053.13,
+   "start": 1048.3,
+   "end": 1055.53,
    "pos": "top-center",
    "variant": "normal"
   },
   {
    "text": "\"porque foi você quem os fez valer tanto.\"",
-   "start": 1065.52,
-   "end": 1073.34,
+   "start": 1067.93,
+   "end": 1075.82,
    "pos": "top-left",
    "variant": "highlight"
   },
   {
    "text": "Fausto",
-   "start": 1075.23,
-   "end": 1077.78,
+   "start": 1077.73,
+   "end": 1080.28,
    "pos": "top-center",
    "variant": "normal"
   }
  ],
  "subscribeCues": [
   {
-   "start": 204.82,
-   "end": 301.21
+   "start": 205.17,
+   "end": 301.98
   },
   {
-   "start": 619.01,
-   "end": 759.64
+   "start": 620.73,
+   "end": 761.71
   },
   {
-   "start": 984.57,
-   "end": 1085.55
+   "start": 986.97,
+   "end": 1088.05
   }
  ]
 }
