@@ -1,1835 +1,3590 @@
 {
- "totalDur": 867.099,
+ "totalDur": 1188.523,
  "shots": [
   {
-   "kind": "video",
-   "src": "video/s01_aviso.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
+   "kind": "img",
+   "img": "v3/s_c01_01",
+   "durSec": 4.855,
+   "focus": "center",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
    "startAt": 0
   },
   {
    "kind": "img",
-   "img": "s01_fazenda",
-   "durSec": 4.935,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 5.042
-  },
-  {
-   "kind": "img",
-   "img": "s01_parto",
-   "durSec": 4.935,
+   "img": "v3/s_c01_02",
+   "durSec": 7.938,
    "focus": "top",
    "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 9.977
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 5.255
   },
   {
    "kind": "img",
-   "img": "s01_limpieza",
-   "durSec": 4.935,
+   "img": "v3/s_c01_03",
+   "durSec": 4.412,
    "focus": "bottom",
    "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 14.912
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 13.593
   },
   {
    "kind": "img",
-   "img": "s02_registro",
-   "durSec": 4.935,
+   "img": "v3/s_c01_04",
+   "durSec": 2.894,
    "focus": "left",
    "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 19.848
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 18.405
   },
   {
    "kind": "img",
-   "img": "s02_bezerro",
-   "durSec": 4.935,
+   "img": "v3/s_c01_05",
+   "durSec": 0.922,
    "focus": "right",
    "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 24.783
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 21.699
   },
   {
    "kind": "img",
-   "img": "s01_registro_livro",
-   "durSec": 4.935,
+   "img": "v3/s_c01_06",
+   "durSec": 1.615,
    "focus": "center",
    "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 29.719
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 23.02
   },
   {
    "kind": "img",
-   "img": "s01_fazenda",
-   "durSec": 4.935,
-   "focus": "left",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 34.654
-  },
-  {
-   "kind": "img",
-   "img": "s01_parto",
-   "durSec": 4.935,
-   "focus": "right",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 39.589
-  },
-  {
-   "kind": "img",
-   "img": "s01_limpieza",
-   "durSec": 4.935,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 44.525
-  },
-  {
-   "kind": "img",
-   "img": "s02_registro",
-   "durSec": 4.935,
+   "img": "v3/s_c01_07",
+   "durSec": 8.081,
    "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 49.46
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 25.036
   },
   {
    "kind": "img",
-   "img": "s02_bezerro",
-   "durSec": 4.935,
+   "img": "v3/s_c01_08",
+   "durSec": 8.133,
    "focus": "bottom",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 54.396
-  },
-  {
-   "kind": "img",
-   "img": "s01_registro_livro",
-   "durSec": 4.935,
-   "focus": "left",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 59.331
-  },
-  {
-   "kind": "img",
-   "img": "s01_fazenda",
-   "durSec": 4.935,
-   "focus": "top",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 64.266
-  },
-  {
-   "kind": "img",
-   "img": "s01_parto",
-   "durSec": 4.935,
-   "focus": "bottom",
-   "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 69.202
-  },
-  {
-   "kind": "img",
-   "img": "s01_limpieza",
-   "durSec": 4.935,
-   "focus": "left",
    "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 74.137
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 33.516
   },
   {
    "kind": "img",
-   "img": "s02_registro",
-   "durSec": 4.935,
-   "focus": "right",
+   "img": "v3/s_c01_09",
+   "durSec": 1.398,
+   "focus": "left",
    "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 79.073
-  },
-  {
-   "kind": "video",
-   "src": "video/s02_mae_trabalho.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 84.008
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 42.05
   },
   {
    "kind": "img",
-   "img": "s02_mae_cabana",
-   "durSec": 4.683,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 89.05
-  },
-  {
-   "kind": "img",
-   "img": "s02_pai_moinho",
-   "durSec": 4.683,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 93.733
-  },
-  {
-   "kind": "img",
-   "img": "s02_mae_cabana",
-   "durSec": 4.683,
+   "img": "v3/s_c01_10",
+   "durSec": 5.718,
    "focus": "right",
    "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 98.415
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 43.847
   },
   {
    "kind": "img",
-   "img": "s02_pai_moinho",
-   "durSec": 4.683,
+   "img": "v3/s_c01_11",
+   "durSec": 2.259,
    "focus": "center",
    "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 103.098
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 49.966
   },
   {
    "kind": "img",
-   "img": "s02_mae_cabana",
-   "durSec": 4.683,
-   "focus": "left",
+   "img": "v3/s_c01_12",
+   "durSec": 2.189,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 52.625
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c01_13",
+   "durSec": 2.312,
+   "focus": "bottom",
    "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 107.781
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 55.213
   },
   {
    "kind": "img",
-   "img": "s02_pai_moinho",
-   "durSec": 4.683,
+   "img": "v3/s_c02_01",
+   "durSec": 7.251,
+   "focus": "left",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 58.075
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c02_02",
+   "durSec": 2.565,
    "focus": "right",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 112.464
-  },
-  {
-   "kind": "video",
-   "src": "video/s03_azeitonas.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 117.147
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 65.726
   },
   {
    "kind": "img",
-   "img": "s03_agua_vara",
-   "durSec": 4.717,
+   "img": "v3/s_c02_03",
+   "durSec": 6.457,
    "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 122.189
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 68.691
   },
   {
    "kind": "img",
-   "img": "s03_venda_menino",
-   "durSec": 4.717,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 126.905
-  },
-  {
-   "kind": "img",
-   "img": "s03_tito_ossinhos",
-   "durSec": 4.717,
-   "focus": "bottom",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 131.622
-  },
-  {
-   "kind": "img",
-   "img": "s03_abraco_mae",
-   "durSec": 4.717,
-   "focus": "left",
-   "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 136.339
-  },
-  {
-   "kind": "img",
-   "img": "s03_agua_vara",
-   "durSec": 4.717,
+   "img": "v3/s_c02_04",
+   "durSec": 1.321,
    "focus": "top",
    "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 141.056
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 75.548
   },
   {
    "kind": "img",
-   "img": "s03_venda_menino",
-   "durSec": 4.717,
+   "img": "v3/s_c02_05",
+   "durSec": 9.439,
    "focus": "bottom",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 145.772
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 77.269
   },
   {
    "kind": "img",
-   "img": "s03_tito_ossinhos",
-   "durSec": 4.717,
+   "img": "v3/s_c02_06",
+   "durSec": 3.172,
    "focus": "left",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 150.489
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 87.108
   },
   {
    "kind": "img",
-   "img": "s03_abraco_mae",
-   "durSec": 4.717,
+   "img": "v3/s_c02_07",
+   "durSec": 11.968,
    "focus": "right",
    "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 155.206
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 90.679
   },
   {
    "kind": "img",
-   "img": "s03_agua_vara",
-   "durSec": 4.717,
+   "img": "v3/s_c02_08",
+   "durSec": 2.664,
+   "focus": "center",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 103.048
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c02_09",
+   "durSec": 6.352,
+   "focus": "top",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 106.112
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c02_10",
+   "durSec": 3.129,
    "focus": "bottom",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 159.922
-  },
-  {
-   "kind": "img",
-   "img": "s03_venda_menino",
-   "durSec": 4.717,
-   "focus": "left",
    "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 164.639
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 112.864
   },
   {
    "kind": "img",
-   "img": "s03_tito_ossinhos",
-   "durSec": 4.717,
+   "img": "v3/s_c02_11",
+   "durSec": 7.927,
+   "focus": "left",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 116.393
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c02_12",
+   "durSec": 5.212,
    "focus": "right",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 169.356
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 124.719
   },
   {
    "kind": "img",
-   "img": "s03_abraco_mae",
-   "durSec": 4.717,
+   "img": "v3/s_c02_13",
+   "durSec": 3.202,
    "focus": "center",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 174.073
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 130.332
   },
   {
    "kind": "img",
-   "img": "s03_agua_vara",
-   "durSec": 4.717,
-   "focus": "left",
-   "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 178.789
-  },
-  {
-   "kind": "video",
-   "src": "video/s04_cavalinho.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 183.506
-  },
-  {
-   "kind": "img",
-   "img": "s04_noite_verao",
-   "durSec": 4.36,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 188.548
-  },
-  {
-   "kind": "img",
-   "img": "s04_tito_orelhas",
-   "durSec": 4.36,
+   "img": "v3/s_c02_14",
+   "durSec": 1.842,
    "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 192.908
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 133.934
   },
   {
    "kind": "img",
-   "img": "s04_esteira_esconde",
-   "durSec": 4.36,
+   "img": "v3/s_c02_15",
+   "durSec": 6.276,
    "focus": "bottom",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 197.268
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 136.175
   },
   {
    "kind": "img",
-   "img": "s04_noite_verao",
-   "durSec": 4.36,
-   "focus": "center",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 201.628
-  },
-  {
-   "kind": "img",
-   "img": "s04_tito_orelhas",
-   "durSec": 4.36,
-   "focus": "top",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 205.988
-  },
-  {
-   "kind": "img",
-   "img": "s04_esteira_esconde",
-   "durSec": 4.36,
-   "focus": "bottom",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 210.348
-  },
-  {
-   "kind": "img",
-   "img": "s04_noite_verao",
-   "durSec": 4.36,
-   "focus": "center",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 214.708
-  },
-  {
-   "kind": "video",
-   "src": "video/s05_mercado_estrado.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 219.068
-  },
-  {
-   "kind": "img",
-   "img": "s05_feitor_tabua",
-   "durSec": 4.618,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 224.11
-  },
-  {
-   "kind": "img",
-   "img": "s05_publio_compra",
-   "durSec": 4.618,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 228.728
-  },
-  {
-   "kind": "img",
-   "img": "s05_oleo_pele",
-   "durSec": 4.618,
-   "focus": "bottom",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 233.345
-  },
-  {
-   "kind": "img",
-   "img": "s05_cartaz_pescoco",
-   "durSec": 4.618,
-   "focus": "left",
-   "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 237.963
-  },
-  {
-   "kind": "img",
-   "img": "s05_moedas",
-   "durSec": 4.618,
-   "focus": "right",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 242.581
-  },
-  {
-   "kind": "img",
-   "img": "s05_feitor_tabua",
-   "durSec": 4.618,
-   "focus": "bottom",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 247.199
-  },
-  {
-   "kind": "img",
-   "img": "s05_publio_compra",
-   "durSec": 4.618,
+   "img": "v3/s_c03_01",
+   "durSec": 4.948,
    "focus": "left",
    "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 251.817
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 143.002
   },
   {
    "kind": "img",
-   "img": "s05_oleo_pele",
-   "durSec": 4.618,
+   "img": "v3/s_c03_02",
+   "durSec": 1.946,
    "focus": "right",
    "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 256.435
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 148.349
   },
   {
    "kind": "img",
-   "img": "s05_cartaz_pescoco",
-   "durSec": 4.618,
+   "img": "v3/s_c03_03",
+   "durSec": 1.749,
    "focus": "center",
    "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 261.053
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 150.696
   },
   {
    "kind": "img",
-   "img": "s05_moedas",
-   "durSec": 4.618,
+   "img": "v3/s_c03_04",
+   "durSec": 2.237,
    "focus": "top",
    "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 265.67
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 152.844
   },
   {
    "kind": "img",
-   "img": "s05_feitor_tabua",
-   "durSec": 4.618,
-   "focus": "right",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 270.288
-  },
-  {
-   "kind": "img",
-   "img": "s05_publio_compra",
-   "durSec": 4.618,
-   "focus": "center",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 274.906
-  },
-  {
-   "kind": "video",
-   "src": "video/s06_cozinha.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 279.524
-  },
-  {
-   "kind": "img",
-   "img": "s06_vila_imensa",
-   "durSec": 4.664,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 284.566
-  },
-  {
-   "kind": "img",
-   "img": "s06_tunica_limpa",
-   "durSec": 4.664,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 289.23
-  },
-  {
-   "kind": "img",
-   "img": "s06_mulheres_olhar",
-   "durSec": 4.664,
+   "img": "v3/s_c03_05",
+   "durSec": 1.24,
    "focus": "bottom",
    "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 293.894
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 155.481
   },
   {
    "kind": "img",
-   "img": "s06_barriga_toque",
-   "durSec": 4.664,
+   "img": "v3/s_c03_06",
+   "durSec": 5.793,
    "focus": "left",
    "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 298.557
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 157.121
   },
   {
    "kind": "img",
-   "img": "s06_vila_imensa",
-   "durSec": 4.664,
-   "focus": "top",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 303.221
-  },
-  {
-   "kind": "img",
-   "img": "s06_tunica_limpa",
-   "durSec": 4.664,
-   "focus": "bottom",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 307.885
-  },
-  {
-   "kind": "img",
-   "img": "s06_mulheres_olhar",
-   "durSec": 4.664,
-   "focus": "left",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 312.549
-  },
-  {
-   "kind": "img",
-   "img": "s06_barriga_toque",
-   "durSec": 4.664,
-   "focus": "right",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 317.213
-  },
-  {
-   "kind": "video",
-   "src": "video/s07_fila_acorrentada.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 321.877
-  },
-  {
-   "kind": "img",
-   "img": "s07_ergastulum",
-   "durSec": 4.44,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 326.919
-  },
-  {
-   "kind": "img",
-   "img": "s07_velha_aviso",
-   "durSec": 4.44,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 331.358
-  },
-  {
-   "kind": "img",
-   "img": "s07_sino_amanhecer",
-   "durSec": 4.44,
-   "focus": "bottom",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 335.798
-  },
-  {
-   "kind": "img",
-   "img": "s07_ergastulum",
-   "durSec": 4.44,
-   "focus": "center",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 340.238
-  },
-  {
-   "kind": "img",
-   "img": "s07_velha_aviso",
-   "durSec": 4.44,
-   "focus": "top",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 344.677
-  },
-  {
-   "kind": "img",
-   "img": "s07_sino_amanhecer",
-   "durSec": 4.44,
-   "focus": "bottom",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 349.117
-  },
-  {
-   "kind": "img",
-   "img": "s07_ergastulum",
-   "durSec": 4.44,
-   "focus": "center",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 353.557
-  },
-  {
-   "kind": "img",
-   "img": "s07_velha_aviso",
-   "durSec": 4.44,
-   "focus": "top",
-   "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 357.996
-  },
-  {
-   "kind": "video",
-   "src": "video/s08_patio_amanhecer.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 362.436
-  },
-  {
-   "kind": "img",
-   "img": "s08_corrente_detalhe",
-   "durSec": 3.95,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 367.478
-  },
-  {
-   "kind": "img",
-   "img": "s08_corrente_detalhe",
-   "durSec": 3.95,
-   "focus": "left",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 371.428
-  },
-  {
-   "kind": "video",
-   "src": "video/s09_estabulo.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 375.378
-  },
-  {
-   "kind": "img",
-   "img": "s09_contubernium",
-   "durSec": 4.834,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 380.42
-  },
-  {
-   "kind": "img",
-   "img": "s09_rufo_rosto",
-   "durSec": 4.834,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 385.254
-  },
-  {
-   "kind": "img",
-   "img": "s09_feitor_chama",
-   "durSec": 4.834,
-   "focus": "bottom",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 390.089
-  },
-  {
-   "kind": "img",
-   "img": "s09_homem_olhos",
-   "durSec": 4.834,
-   "focus": "left",
-   "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 394.923
-  },
-  {
-   "kind": "img",
-   "img": "s09_mesma_tenda",
-   "durSec": 4.834,
+   "img": "v3/s_c03_07",
+   "durSec": 4.051,
    "focus": "right",
    "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 399.758
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 163.314
   },
   {
    "kind": "img",
-   "img": "s09_columela_livro",
-   "durSec": 4.834,
+   "img": "v3/s_c03_08",
+   "durSec": 8.481,
    "focus": "center",
    "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 404.592
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 167.765
   },
   {
    "kind": "img",
-   "img": "s09_publio_le",
-   "durSec": 4.834,
+   "img": "v3/s_c03_09",
+   "durSec": 1.309,
    "focus": "top",
    "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 409.426
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 176.646
   },
   {
    "kind": "img",
-   "img": "s09_contubernium",
-   "durSec": 4.834,
-   "focus": "right",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 414.261
-  },
-  {
-   "kind": "img",
-   "img": "s09_rufo_rosto",
-   "durSec": 4.834,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 419.095
-  },
-  {
-   "kind": "img",
-   "img": "s09_feitor_chama",
-   "durSec": 4.834,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 423.93
-  },
-  {
-   "kind": "img",
-   "img": "s09_homem_olhos",
-   "durSec": 4.834,
+   "img": "v3/s_c03_10",
+   "durSec": 4.513,
    "focus": "bottom",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 428.764
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 178.354
   },
   {
    "kind": "img",
-   "img": "s09_mesma_tenda",
-   "durSec": 4.834,
+   "img": "v3/s_c03_11",
+   "durSec": 4.197,
    "focus": "left",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 433.599
-  },
-  {
-   "kind": "img",
-   "img": "s09_columela_livro",
-   "durSec": 4.834,
-   "focus": "right",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 438.433
-  },
-  {
-   "kind": "img",
-   "img": "s09_publio_le",
-   "durSec": 4.834,
-   "focus": "center",
    "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 443.268
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 183.267
   },
   {
    "kind": "img",
-   "img": "s09_contubernium",
-   "durSec": 4.834,
-   "focus": "left",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 448.102
-  },
-  {
-   "kind": "img",
-   "img": "s09_rufo_rosto",
-   "durSec": 4.834,
-   "focus": "right",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 452.937
-  },
-  {
-   "kind": "video",
-   "src": "video/s10_vendida.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 457.771
-  },
-  {
-   "kind": "img",
-   "img": "s10_rufo_canto",
-   "durSec": 4.229,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 462.813
-  },
-  {
-   "kind": "img",
-   "img": "s10_rufo_rosto2",
-   "durSec": 4.229,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 467.042
-  },
-  {
-   "kind": "img",
-   "img": "s10_mulher_antes",
-   "durSec": 4.229,
-   "focus": "bottom",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 471.271
-  },
-  {
-   "kind": "img",
-   "img": "s10_rufo_canto",
-   "durSec": 4.229,
-   "focus": "center",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 475.5
-  },
-  {
-   "kind": "img",
-   "img": "s10_rufo_rosto2",
-   "durSec": 4.229,
-   "focus": "top",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 479.729
-  },
-  {
-   "kind": "img",
-   "img": "s10_mulher_antes",
-   "durSec": 4.229,
-   "focus": "bottom",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 483.958
-  },
-  {
-   "kind": "video",
-   "src": "video/s11_mulheres_silencio.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 488.187
-  },
-  {
-   "kind": "img",
-   "img": "s11_porta_noite",
-   "durSec": 4.034,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 493.229
-  },
-  {
-   "kind": "img",
-   "img": "s11_dia_seguinte",
-   "durSec": 4.034,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 497.263
-  },
-  {
-   "kind": "img",
-   "img": "s11_porta_noite",
-   "durSec": 4.034,
+   "img": "v3/s_c03_12",
+   "durSec": 1.549,
    "focus": "right",
    "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 501.298
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 187.864
   },
   {
    "kind": "img",
-   "img": "s11_dia_seguinte",
-   "durSec": 4.034,
+   "img": "v3/s_c03_13",
+   "durSec": 1.94,
    "focus": "center",
    "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 505.332
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 189.813
   },
   {
    "kind": "img",
-   "img": "s11_porta_noite",
-   "durSec": 4.034,
-   "focus": "left",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 509.367
-  },
-  {
-   "kind": "video",
-   "src": "video/s12_bebe_lamparina.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 513.401
-  },
-  {
-   "kind": "img",
-   "img": "s12_parto_registro",
-   "durSec": 4.326,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 518.443
-  },
-  {
-   "kind": "img",
-   "img": "s12_parteira_maos",
-   "durSec": 4.326,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 522.769
-  },
-  {
-   "kind": "img",
-   "img": "s12_contagem_dedos",
-   "durSec": 4.326,
-   "focus": "bottom",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 527.095
-  },
-  {
-   "kind": "img",
-   "img": "s12_parto_registro",
-   "durSec": 4.326,
-   "focus": "center",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 531.421
-  },
-  {
-   "kind": "img",
-   "img": "s12_parteira_maos",
-   "durSec": 4.326,
+   "img": "v3/s_c03_14",
+   "durSec": 6.522,
    "focus": "top",
    "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 535.747
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 192.153
   },
   {
    "kind": "img",
-   "img": "s12_contagem_dedos",
-   "durSec": 4.326,
+   "img": "v3/s_c03_15",
+   "durSec": 5.054,
    "focus": "bottom",
    "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 540.073
-  },
-  {
-   "kind": "video",
-   "src": "video/s13_saturnais.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 544.399
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 199.076
   },
   {
    "kind": "img",
-   "img": "s13_saturnais_dados",
-   "durSec": 4.715,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 549.441
-  },
-  {
-   "kind": "img",
-   "img": "s13_saturnais_brinde_publio",
-   "durSec": 4.715,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 554.156
-  },
-  {
-   "kind": "img",
-   "img": "s13_crianca_levada",
-   "durSec": 4.715,
-   "focus": "bottom",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 558.871
-  },
-  {
-   "kind": "img",
-   "img": "s13_publio_brinda",
-   "durSec": 4.715,
-   "focus": "left",
-   "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 563.586
-  },
-  {
-   "kind": "img",
-   "img": "s13_saturnais_dados",
-   "durSec": 4.715,
-   "focus": "top",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 568.301
-  },
-  {
-   "kind": "img",
-   "img": "s13_saturnais_brinde_publio",
-   "durSec": 4.715,
-   "focus": "bottom",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 573.016
-  },
-  {
-   "kind": "img",
-   "img": "s13_crianca_levada",
-   "durSec": 4.715,
+   "img": "v3/s_c03_16",
+   "durSec": 2.818,
    "focus": "left",
    "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 577.731
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 204.529
   },
   {
    "kind": "img",
-   "img": "s13_publio_brinda",
-   "durSec": 4.715,
+   "img": "v3/s_c03_17",
+   "durSec": 3.698,
    "focus": "right",
    "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 582.447
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 207.747
   },
   {
    "kind": "img",
-   "img": "s13_saturnais_dados",
-   "durSec": 4.715,
-   "focus": "bottom",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 587.162
-  },
-  {
-   "kind": "img",
-   "img": "s13_saturnais_brinde_publio",
-   "durSec": 4.715,
-   "focus": "left",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 591.877
-  },
-  {
-   "kind": "video",
-   "src": "video/s14_flavia_criancas.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 596.592
-  },
-  {
-   "kind": "img",
-   "img": "s14_flavia",
-   "durSec": 4.494,
+   "img": "v3/s_c03_18",
+   "durSec": 1.652,
    "focus": "center",
    "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 601.634
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 211.846
   },
   {
    "kind": "img",
-   "img": "s14_segunda_filha",
-   "durSec": 4.494,
+   "img": "v3/s_c03_19",
+   "durSec": 1.737,
    "focus": "top",
    "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 606.128
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 213.898
   },
   {
    "kind": "img",
-   "img": "s14_terceiro_morre",
-   "durSec": 4.494,
+   "img": "v3/s_c03_20",
+   "durSec": 3.271,
    "focus": "bottom",
    "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 610.622
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 216.035
   },
   {
    "kind": "img",
-   "img": "s14_flavia",
-   "durSec": 4.494,
-   "focus": "center",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 615.115
-  },
-  {
-   "kind": "img",
-   "img": "s14_segunda_filha",
-   "durSec": 4.494,
-   "focus": "top",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 619.609
-  },
-  {
-   "kind": "img",
-   "img": "s14_terceiro_morre",
-   "durSec": 4.494,
-   "focus": "bottom",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 624.103
-  },
-  {
-   "kind": "img",
-   "img": "s14_flavia",
-   "durSec": 4.494,
-   "focus": "center",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 628.597
-  },
-  {
-   "kind": "img",
-   "img": "s14_segunda_filha",
-   "durSec": 4.494,
-   "focus": "top",
-   "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 633.091
-  },
-  {
-   "kind": "video",
-   "src": "video/s15_vinhas_trabalhadores.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 637.585
-  },
-  {
-   "kind": "img",
-   "img": "s15_vinhas_tarde",
-   "durSec": 4.895,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 642.627
-  },
-  {
-   "kind": "video",
-   "src": "video/s16_rufo_mao.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 647.522
-  },
-  {
-   "kind": "img",
-   "img": "s16_rufo_partida",
-   "durSec": 4.602,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 652.564
-  },
-  {
-   "kind": "img",
-   "img": "s16_vulcao_distante",
-   "durSec": 4.602,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 657.165
-  },
-  {
-   "kind": "img",
-   "img": "s16_trave_cai",
-   "durSec": 4.602,
-   "focus": "bottom",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 661.767
-  },
-  {
-   "kind": "img",
-   "img": "s16_mina_enxofre",
-   "durSec": 4.602,
+   "img": "v3/s_c03_21",
+   "durSec": 4.239,
    "focus": "left",
    "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 666.369
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 219.705
   },
   {
    "kind": "img",
-   "img": "s16_rufo_partida",
-   "durSec": 4.602,
-   "focus": "top",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 670.971
-  },
-  {
-   "kind": "img",
-   "img": "s16_vulcao_distante",
-   "durSec": 4.602,
-   "focus": "bottom",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 675.572
-  },
-  {
-   "kind": "img",
-   "img": "s16_trave_cai",
-   "durSec": 4.602,
-   "focus": "left",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 680.174
-  },
-  {
-   "kind": "img",
-   "img": "s16_mina_enxofre",
-   "durSec": 4.602,
+   "img": "v3/s_c04_01",
+   "durSec": 1.862,
    "focus": "right",
    "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 684.776
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 224.494
   },
   {
    "kind": "img",
-   "img": "s16_rufo_partida",
-   "durSec": 4.602,
+   "img": "v3/s_c04_02",
+   "durSec": 11.572,
+   "focus": "center",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 226.756
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c04_03",
+   "durSec": 4.6,
+   "focus": "top",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 238.728
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c04_04",
+   "durSec": 4.014,
    "focus": "bottom",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 689.378
+   "zoomFrom": 1.2,
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 243.728
   },
   {
    "kind": "img",
-   "img": "s16_vulcao_distante",
-   "durSec": 4.602,
+   "img": "v3/s_c04_05",
+   "durSec": 2.944,
+   "focus": "left",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 248.142
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c04_06",
+   "durSec": 8.609,
+   "focus": "right",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 251.486
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c04_07",
+   "durSec": 1.401,
+   "focus": "center",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 260.495
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c04_08",
+   "durSec": 12.673,
+   "focus": "top",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 262.296
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c04_09",
+   "durSec": 5.278,
+   "focus": "bottom",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 275.368
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c04_10",
+   "durSec": 1.848,
    "focus": "left",
    "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 693.979
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 281.047
   },
   {
    "kind": "img",
-   "img": "s16_trave_cai",
-   "durSec": 4.602,
+   "img": "v3/s_c04_11",
+   "durSec": 8.863,
    "focus": "right",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 698.581
-  },
-  {
-   "kind": "video",
-   "src": "video/s17_exigencia.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 703.183
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 283.294
   },
   {
    "kind": "img",
-   "img": "s17_publio_reacao",
-   "durSec": 4.431,
+   "img": "v3/s_c04_12",
+   "durSec": 6.227,
    "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 708.225
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 292.557
   },
   {
    "kind": "img",
-   "img": "s17_feitor_busca",
-   "durSec": 4.431,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 712.656
-  },
-  {
-   "kind": "img",
-   "img": "s17_mulheres_olhando",
-   "durSec": 4.431,
-   "focus": "bottom",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 717.086
-  },
-  {
-   "kind": "img",
-   "img": "s17_publio_reacao",
-   "durSec": 4.431,
-   "focus": "center",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 721.517
-  },
-  {
-   "kind": "img",
-   "img": "s17_feitor_busca",
-   "durSec": 4.431,
+   "img": "v3/s_c04_13",
+   "durSec": 5.854,
    "focus": "top",
    "zoomFrom": 1.2,
-   "zoomTo": 1.33,
-   "startAt": 725.948
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 299.185
   },
   {
    "kind": "img",
-   "img": "s17_mulheres_olhando",
-   "durSec": 4.431,
+   "img": "v3/s_c04_14",
+   "durSec": 4.465,
    "focus": "bottom",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 730.379
-  },
-  {
-   "kind": "video",
-   "src": "video/s18_manumissao.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 734.81
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 305.439
   },
   {
    "kind": "img",
-   "img": "s18_gorro_feltro",
-   "durSec": 4.897,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 739.852
-  },
-  {
-   "kind": "img",
-   "img": "s18_magistrado_vara",
-   "durSec": 4.897,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 744.749
-  },
-  {
-   "kind": "img",
-   "img": "s18_formula_recitada",
-   "durSec": 4.897,
-   "focus": "bottom",
-   "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 749.646
-  },
-  {
-   "kind": "img",
-   "img": "s18_imposto_moedas",
-   "durSec": 4.897,
+   "img": "v3/s_c04_15",
+   "durSec": 1.606,
    "focus": "left",
-   "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 754.544
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 310.303
   },
   {
    "kind": "img",
-   "img": "s18_filhos_ficam",
-   "durSec": 4.897,
-   "focus": "right",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 759.441
-  },
-  {
-   "kind": "img",
-   "img": "s18_gorro_feltro",
-   "durSec": 4.897,
-   "focus": "bottom",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 764.339
-  },
-  {
-   "kind": "img",
-   "img": "s18_magistrado_vara",
-   "durSec": 4.897,
-   "focus": "left",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 769.236
-  },
-  {
-   "kind": "img",
-   "img": "s18_formula_recitada",
-   "durSec": 4.897,
+   "img": "v3/s_c04_16",
+   "durSec": 8.619,
    "focus": "right",
    "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 774.133
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 312.309
   },
   {
    "kind": "img",
-   "img": "s18_imposto_moedas",
-   "durSec": 4.897,
+   "img": "v3/s_c04_17",
+   "durSec": 0.604,
    "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 779.031
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 321.328
   },
   {
    "kind": "img",
-   "img": "s18_filhos_ficam",
-   "durSec": 4.897,
+   "img": "v3/s_c04_18",
+   "durSec": 2.994,
    "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 783.928
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 322.332
   },
   {
    "kind": "img",
-   "img": "s18_gorro_feltro",
-   "durSec": 4.897,
-   "focus": "right",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 788.826
-  },
-  {
-   "kind": "video",
-   "src": "video/s19_reencontro.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 793.723
-  },
-  {
-   "kind": "img",
-   "img": "s19_bolsa_couro",
-   "durSec": 4.811,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 798.765
-  },
-  {
-   "kind": "img",
-   "img": "s19_padarias_cestas",
-   "durSec": 4.811,
-   "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 803.576
-  },
-  {
-   "kind": "img",
-   "img": "s19_tres_paes",
-   "durSec": 4.811,
+   "img": "v3/s_c04_19",
+   "durSec": 1.506,
    "focus": "bottom",
    "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 808.387
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 325.726
   },
   {
    "kind": "img",
-   "img": "s19_filho_recomprar",
-   "durSec": 4.811,
+   "img": "v3/s_c04_20",
+   "durSec": 2.544,
    "focus": "left",
-   "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 813.199
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 327.632
   },
   {
    "kind": "img",
-   "img": "s19_calculo_preco",
-   "durSec": 4.811,
+   "img": "v3/s_c05_01",
+   "durSec": 2.246,
    "focus": "right",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 818.01
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 330.726
   },
   {
    "kind": "img",
-   "img": "s19_bolsa_couro",
-   "durSec": 4.811,
-   "focus": "bottom",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 822.821
-  },
-  {
-   "kind": "img",
-   "img": "s19_padarias_cestas",
-   "durSec": 4.811,
-   "focus": "left",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 827.633
-  },
-  {
-   "kind": "img",
-   "img": "s19_tres_paes",
-   "durSec": 4.811,
-   "focus": "right",
+   "img": "v3/s_c05_02",
+   "durSec": 7.362,
+   "focus": "center",
    "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 832.444
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 333.372
   },
   {
    "kind": "img",
-   "img": "s19_filho_recomprar",
-   "durSec": 4.811,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.13,
-   "startAt": 837.256
-  },
-  {
-   "kind": "img",
-   "img": "s19_calculo_preco",
-   "durSec": 4.811,
+   "img": "v3/s_c05_03",
+   "durSec": 1.092,
    "focus": "top",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.2,
-   "startAt": 842.067
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 341.134
   },
   {
    "kind": "img",
-   "img": "s19_bolsa_couro",
-   "durSec": 4.811,
-   "focus": "right",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 846.878
+   "img": "v3/s_c05_04",
+   "durSec": 3.212,
+   "focus": "bottom",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 342.626
   },
   {
    "kind": "img",
-   "img": "s19_padarias_cestas",
-   "durSec": 4.811,
-   "focus": "center",
-   "zoomFrom": 1.1,
-   "zoomTo": 1.23,
-   "startAt": 851.69
-  },
-  {
-   "kind": "video",
-   "src": "video/s20_despedida.mp4",
-   "durSec": 5.042,
-   "playbackRate": 1,
-   "startAt": 856.501
-  },
-  {
-   "kind": "img",
-   "img": "s20_mercado_tarde",
-   "durSec": 2.778,
-   "focus": "center",
-   "zoomFrom": 1,
-   "zoomTo": 1.1,
-   "startAt": 861.543
-  },
-  {
-   "kind": "img",
-   "img": "s20_mercado_tarde",
-   "durSec": 2.778,
+   "img": "v3/s_c05_05",
+   "durSec": 4.812,
    "focus": "left",
    "zoomFrom": 1.2,
-   "zoomTo": 1.3,
-   "startAt": 864.321
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 346.238
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_06",
+   "durSec": 5.303,
+   "focus": "right",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 351.45
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_07",
+   "durSec": 2.584,
+   "focus": "center",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 357.153
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_08",
+   "durSec": 1.483,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 360.137
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_09",
+   "durSec": 5.783,
+   "focus": "bottom",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 362.02
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_10",
+   "durSec": 6.968,
+   "focus": "left",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 368.203
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_11",
+   "durSec": 6.723,
+   "focus": "right",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 375.571
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_12",
+   "durSec": 1.782,
+   "focus": "center",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 382.695
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_13",
+   "durSec": 3.228,
+   "focus": "top",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 384.876
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_14",
+   "durSec": 2.481,
+   "focus": "bottom",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 388.504
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_15",
+   "durSec": 4.801,
+   "focus": "left",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 391.385
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_16",
+   "durSec": 5.189,
+   "focus": "right",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 396.586
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_17",
+   "durSec": 12.977,
+   "focus": "center",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 402.175
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_18",
+   "durSec": 1.983,
+   "focus": "top",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 415.553
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_19",
+   "durSec": 4.421,
+   "focus": "bottom",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 417.936
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_20",
+   "durSec": 3.545,
+   "focus": "left",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 422.757
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_21",
+   "durSec": 4.774,
+   "focus": "right",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 426.702
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c05_22",
+   "durSec": 1.75,
+   "focus": "center",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 431.876
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_01",
+   "durSec": 2.048,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 434.176
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_02",
+   "durSec": 5.759,
+   "focus": "bottom",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 436.624
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_03",
+   "durSec": 1.181,
+   "focus": "left",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 442.782
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_04",
+   "durSec": 2.393,
+   "focus": "right",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 444.363
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_05",
+   "durSec": 3.724,
+   "focus": "center",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 447.157
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_06",
+   "durSec": 1.396,
+   "focus": "top",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 451.281
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_07",
+   "durSec": 3.41,
+   "focus": "bottom",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 453.077
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_08",
+   "durSec": 4.23,
+   "focus": "left",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 456.887
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_09",
+   "durSec": 1.138,
+   "focus": "right",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 461.518
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_10",
+   "durSec": 5.258,
+   "focus": "center",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 463.056
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_11",
+   "durSec": 2.445,
+   "focus": "top",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 468.714
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_12",
+   "durSec": 5.821,
+   "focus": "bottom",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 471.558
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_13",
+   "durSec": 4.178,
+   "focus": "left",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 477.779
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_14",
+   "durSec": 1.879,
+   "focus": "right",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 482.357
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_15",
+   "durSec": 3.027,
+   "focus": "center",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 484.636
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_16",
+   "durSec": 2.731,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 488.063
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_17",
+   "durSec": 1.504,
+   "focus": "bottom",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 491.194
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_18",
+   "durSec": 2.622,
+   "focus": "left",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 493.098
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_19",
+   "durSec": 3.581,
+   "focus": "right",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 496.12
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_20",
+   "durSec": 2.127,
+   "focus": "center",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 500.101
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_21",
+   "durSec": 0.983,
+   "focus": "top",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 502.628
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_22",
+   "durSec": 2.306,
+   "focus": "bottom",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 504.01
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_23",
+   "durSec": 1.341,
+   "focus": "left",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 506.717
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_24",
+   "durSec": 7.286,
+   "focus": "right",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 508.458
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c06_25",
+   "durSec": 2.771,
+   "focus": "center",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 516.144
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_01",
+   "durSec": 3.454,
+   "focus": "top",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 519.465
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_02",
+   "durSec": 0.959,
+   "focus": "bottom",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 523.319
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_03",
+   "durSec": 1.633,
+   "focus": "left",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 524.679
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_04",
+   "durSec": 8.482,
+   "focus": "right",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 526.712
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_05",
+   "durSec": 1.802,
+   "focus": "center",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 535.595
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_06",
+   "durSec": 8.369,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 537.797
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_07",
+   "durSec": 1.942,
+   "focus": "bottom",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 546.566
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_08",
+   "durSec": 3.555,
+   "focus": "left",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 548.907
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_09",
+   "durSec": 2.226,
+   "focus": "right",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 552.862
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_10",
+   "durSec": 1.793,
+   "focus": "center",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 555.487
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_11",
+   "durSec": 3.404,
+   "focus": "top",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 557.68
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_12",
+   "durSec": 4.555,
+   "focus": "bottom",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 561.485
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_13",
+   "durSec": 2.085,
+   "focus": "left",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 566.439
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_14",
+   "durSec": 0.752,
+   "focus": "right",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 568.925
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_15",
+   "durSec": 1.032,
+   "focus": "center",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 570.077
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_16",
+   "durSec": 3.583,
+   "focus": "top",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 571.509
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_17",
+   "durSec": 5.863,
+   "focus": "bottom",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 575.492
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_18",
+   "durSec": 9.549,
+   "focus": "left",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 581.754
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c07_19",
+   "durSec": 9.02,
+   "focus": "right",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 591.703
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_01",
+   "durSec": 11.12,
+   "focus": "center",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 601.273
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_02",
+   "durSec": 4.728,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 612.792
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_03",
+   "durSec": 3.763,
+   "focus": "bottom",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 617.92
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_04",
+   "durSec": 3.345,
+   "focus": "left",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 622.083
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_05",
+   "durSec": 3.379,
+   "focus": "right",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 625.828
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_06",
+   "durSec": 8.07,
+   "focus": "center",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 629.607
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_07",
+   "durSec": 1.295,
+   "focus": "top",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 638.077
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_08",
+   "durSec": 7.066,
+   "focus": "bottom",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 639.772
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_09",
+   "durSec": 1.532,
+   "focus": "left",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 647.238
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_10",
+   "durSec": 4.488,
+   "focus": "right",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 649.17
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_11",
+   "durSec": 3.649,
+   "focus": "center",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 654.057
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_12",
+   "durSec": 1.975,
+   "focus": "top",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 658.106
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_13",
+   "durSec": 1.883,
+   "focus": "bottom",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.35,
+   "flip": true,
+   "startAt": 660.481
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_14",
+   "durSec": 1.33,
+   "focus": "left",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.42,
+   "flip": false,
+   "startAt": 662.765
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_15",
+   "durSec": 2.18,
+   "focus": "right",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.65,
+   "flip": true,
+   "startAt": 664.494
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_16",
+   "durSec": 1.716,
+   "focus": "center",
+   "zoomFrom": 1.05,
+   "zoomTo": 1.27,
+   "flip": false,
+   "startAt": 667.074
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_17",
+   "durSec": 4.588,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.5,
+   "flip": true,
+   "startAt": 669.19
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c08_18",
+   "durSec": 2.858,
+   "focus": "bottom",
+   "zoomFrom": 1.35,
+   "zoomTo": 1.57,
+   "flip": false,
+   "startAt": 674.178
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_01",
+   "durSec": 2.993,
+   "focus": "left",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 677.586
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_02",
+   "durSec": 5.268,
+   "focus": "right",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 680.979
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_03",
+   "durSec": 3.879,
+   "focus": "center",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 686.648
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_04",
+   "durSec": 3.859,
+   "focus": "top",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 690.927
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_05",
+   "durSec": 7.488,
+   "focus": "bottom",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 695.186
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_06",
+   "durSec": 10.117,
+   "focus": "left",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 703.074
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_07",
+   "durSec": 9.769,
+   "focus": "right",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 713.591
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_08",
+   "durSec": 2.725,
+   "focus": "center",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 723.76
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_09",
+   "durSec": 5.226,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 726.885
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_10",
+   "durSec": 5.186,
+   "focus": "bottom",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 732.511
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_11",
+   "durSec": 1.296,
+   "focus": "left",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 738.097
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_12",
+   "durSec": 3.191,
+   "focus": "right",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 739.793
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_13",
+   "durSec": 2.269,
+   "focus": "center",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 743.384
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_14",
+   "durSec": 2.114,
+   "focus": "top",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 746.052
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_15",
+   "durSec": 1.753,
+   "focus": "bottom",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 748.566
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_16",
+   "durSec": 1.846,
+   "focus": "left",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 750.72
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_17",
+   "durSec": 1.54,
+   "focus": "right",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 752.966
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_18",
+   "durSec": 1.591,
+   "focus": "center",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 754.905
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_19",
+   "durSec": 10.075,
+   "focus": "top",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 756.896
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_20",
+   "durSec": 3.52,
+   "focus": "bottom",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 767.371
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_21",
+   "durSec": 1.074,
+   "focus": "left",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 771.291
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_22",
+   "durSec": 2.673,
+   "focus": "right",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 772.765
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_23",
+   "durSec": 4.853,
+   "focus": "center",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 775.838
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_24",
+   "durSec": 2.041,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 781.091
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_25",
+   "durSec": 0.781,
+   "focus": "bottom",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 783.532
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_26",
+   "durSec": 5.755,
+   "focus": "left",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 784.713
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_27",
+   "durSec": 1.659,
+   "focus": "right",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 790.867
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_28",
+   "durSec": 5.018,
+   "focus": "center",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 792.927
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_29",
+   "durSec": 0.613,
+   "focus": "top",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 798.345
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_30",
+   "durSec": 1.546,
+   "focus": "bottom",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 799.358
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_31",
+   "durSec": 0.613,
+   "focus": "left",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 801.305
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_32",
+   "durSec": 2.9,
+   "focus": "right",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 802.317
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_33",
+   "durSec": 3.926,
+   "focus": "center",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 805.618
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_34",
+   "durSec": 1.232,
+   "focus": "top",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 809.944
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_35",
+   "durSec": 2.62,
+   "focus": "bottom",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 811.576
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_36",
+   "durSec": 4.904,
+   "focus": "left",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 814.595
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_37",
+   "durSec": 7.868,
+   "focus": "right",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 819.899
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c09_38",
+   "durSec": 3.415,
+   "focus": "center",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 828.167
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c10_01",
+   "durSec": 3.588,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 832.132
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c10_02",
+   "durSec": 9.359,
+   "focus": "bottom",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 836.12
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c10_03",
+   "durSec": 3.107,
+   "focus": "left",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 845.879
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c10_04",
+   "durSec": 4.932,
+   "focus": "right",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 849.386
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c10_05",
+   "durSec": 6.526,
+   "focus": "center",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 854.718
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c10_06",
+   "durSec": 3.395,
+   "focus": "top",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 861.643
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c10_07",
+   "durSec": 3.727,
+   "focus": "bottom",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 865.438
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c10_08",
+   "durSec": 6.216,
+   "focus": "left",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 869.565
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c10_09",
+   "durSec": 4.089,
+   "focus": "right",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 876.18
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c10_10",
+   "durSec": 1.703,
+   "focus": "center",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 880.67
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c10_11",
+   "durSec": 5.481,
+   "focus": "top",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 882.773
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c10_12",
+   "durSec": 1.423,
+   "focus": "bottom",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 888.654
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_01",
+   "durSec": 0.938,
+   "focus": "left",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 890.627
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_02",
+   "durSec": 3.023,
+   "focus": "right",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 891.965
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_03",
+   "durSec": 9.389,
+   "focus": "center",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 895.389
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_04",
+   "durSec": 6.996,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 905.178
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_05",
+   "durSec": 3.489,
+   "focus": "bottom",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 912.574
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_06",
+   "durSec": 2.332,
+   "focus": "left",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 916.463
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_07",
+   "durSec": 3.126,
+   "focus": "right",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 919.196
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_08",
+   "durSec": 12.739,
+   "focus": "center",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 922.721
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_09",
+   "durSec": 4.6,
+   "focus": "top",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 935.86
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_10",
+   "durSec": 4.876,
+   "focus": "bottom",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 940.86
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_11",
+   "durSec": 3.22,
+   "focus": "left",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 946.136
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_12",
+   "durSec": 4.616,
+   "focus": "right",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 949.756
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_13",
+   "durSec": 2.916,
+   "focus": "center",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 954.771
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_14",
+   "durSec": 5.135,
+   "focus": "top",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 958.087
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_15",
+   "durSec": 3.197,
+   "focus": "bottom",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 963.622
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_16",
+   "durSec": 3.428,
+   "focus": "left",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 967.22
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_17",
+   "durSec": 1.514,
+   "focus": "right",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 971.047
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_18",
+   "durSec": 9.222,
+   "focus": "center",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 972.962
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_19",
+   "durSec": 4.869,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 982.583
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_20",
+   "durSec": 2.078,
+   "focus": "bottom",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 987.852
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_21",
+   "durSec": 0.567,
+   "focus": "left",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 990.33
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c11_22",
+   "durSec": 5.772,
+   "focus": "right",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 991.297
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_01",
+   "durSec": 3.32,
+   "focus": "center",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 997.619
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_02",
+   "durSec": 4.91,
+   "focus": "top",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 1001.339
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_03",
+   "durSec": 2.177,
+   "focus": "bottom",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 1006.649
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_04",
+   "durSec": 4.569,
+   "focus": "left",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 1009.225
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_05",
+   "durSec": 2.723,
+   "focus": "right",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 1014.194
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_06",
+   "durSec": 1.041,
+   "focus": "center",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 1017.317
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_07",
+   "durSec": 3.485,
+   "focus": "top",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 1018.758
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_08",
+   "durSec": 5.739,
+   "focus": "bottom",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 1022.643
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_09",
+   "durSec": 2.225,
+   "focus": "left",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 1028.782
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_10",
+   "durSec": 5.032,
+   "focus": "right",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 1031.407
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_11",
+   "durSec": 3.452,
+   "focus": "center",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 1036.839
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_12",
+   "durSec": 2.986,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 1040.691
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_13",
+   "durSec": 5.787,
+   "focus": "bottom",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 1044.077
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_14",
+   "durSec": 5.197,
+   "focus": "left",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 1050.264
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_15",
+   "durSec": 4.784,
+   "focus": "right",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 1055.861
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_16",
+   "durSec": 2.429,
+   "focus": "center",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 1061.045
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_17",
+   "durSec": 6.855,
+   "focus": "top",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 1063.873
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_18",
+   "durSec": 0.644,
+   "focus": "bottom",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 1071.128
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_19",
+   "durSec": 0.641,
+   "focus": "left",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 1072.172
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_20",
+   "durSec": 0.772,
+   "focus": "right",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 1073.213
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_21",
+   "durSec": 1.235,
+   "focus": "center",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 1074.385
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c12_22",
+   "durSec": 1.126,
+   "focus": "top",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 1076.021
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_01",
+   "durSec": 1.38,
+   "focus": "bottom",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 1077.696
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_02",
+   "durSec": 3.12,
+   "focus": "left",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 1079.476
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_03",
+   "durSec": 3.626,
+   "focus": "right",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 1082.996
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_04",
+   "durSec": 1.175,
+   "focus": "center",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 1087.022
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_05",
+   "durSec": 7.756,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 1088.596
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_06",
+   "durSec": 6.301,
+   "focus": "bottom",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 1096.752
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_07",
+   "durSec": 1.848,
+   "focus": "left",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 1103.453
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_08",
+   "durSec": 4.063,
+   "focus": "right",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 1105.701
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_09",
+   "durSec": 4.684,
+   "focus": "center",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 1110.164
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_10",
+   "durSec": 6.713,
+   "focus": "top",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 1115.248
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_11",
+   "durSec": 4.121,
+   "focus": "bottom",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 1122.361
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_12",
+   "durSec": 5.162,
+   "focus": "left",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 1126.883
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_13",
+   "durSec": 3.656,
+   "focus": "right",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 1132.444
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_14",
+   "durSec": 2.852,
+   "focus": "center",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 1136.501
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_15",
+   "durSec": 4.639,
+   "focus": "top",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 1139.752
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_16",
+   "durSec": 9.54,
+   "focus": "bottom",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.22,
+   "flip": false,
+   "startAt": 1144.791
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_17",
+   "durSec": 2.535,
+   "focus": "left",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.36,
+   "flip": false,
+   "startAt": 1154.731
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_18",
+   "durSec": 8.339,
+   "focus": "right",
+   "zoomFrom": 1,
+   "zoomTo": 1.12,
+   "flip": false,
+   "startAt": 1157.667
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_19",
+   "durSec": 10.226,
+   "focus": "center",
+   "zoomFrom": 1.1,
+   "zoomTo": 1.26,
+   "flip": false,
+   "startAt": 1166.406
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_20",
+   "durSec": 3.443,
+   "focus": "top",
+   "zoomFrom": 1.2,
+   "zoomTo": 1.32,
+   "flip": false,
+   "startAt": 1177.032
+  },
+  {
+   "kind": "img",
+   "img": "v3/s_c13_21",
+   "durSec": 7.648,
+   "focus": "bottom",
+   "zoomFrom": 1,
+   "zoomTo": 1.16,
+   "flip": false,
+   "startAt": 1180.875
   }
  ],
  "labels": [
   {
-   "text": "1º século d.C.",
-   "start": 0.15,
-   "end": 1.8,
-   "pos": "top-left"
+   "text": "Sicília",
+   "start": 0.1,
+   "end": 4.13,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "Camila, sua mãe",
-   "start": 84.53,
-   "end": 86.18,
-   "pos": "top-right"
+   "text": "\"e você grita.\"",
+   "start": 13.69,
+   "end": 17.34,
+   "pos": "top-center",
+   "variant": "highlight"
   },
   {
-   "text": "Tito",
-   "start": 196.96,
-   "end": 198.61,
-   "pos": "bottom-left"
+   "text": "uma escrava pertence",
+   "start": 25.14,
+   "end": 31.9,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "10 anos",
-   "start": 205.97,
-   "end": 207.62,
-   "pos": "top-center"
+   "text": "um minuto de vida",
+   "start": 33.62,
+   "end": 40.43,
+   "pos": "top-left",
+   "variant": "normal"
   },
   {
-   "text": "17 anos",
-   "start": 219.59,
-   "end": 221.24,
-   "pos": "bottom-right"
+   "text": "Veturia",
+   "start": 42.15,
+   "end": 43.45,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "Puteoli",
-   "start": 236.69,
-   "end": 238.34,
-   "pos": "top-left"
+   "text": "\"é o que o feitor anotou no dia em que ela chegou.\"",
+   "start": 43.95,
+   "end": 48.71,
+   "pos": "top-right",
+   "variant": "highlight"
   },
   {
-   "text": "Públio",
-   "start": 280.05,
-   "end": 281.7,
-   "pos": "top-right"
+   "text": "um soldado de passagem",
+   "start": 52.73,
+   "end": 54.48,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "Cápua",
-   "start": 282.9,
-   "end": 284.55,
-   "pos": "bottom-left"
+   "text": "4 anos",
+   "start": 58.18,
+   "end": 64.24,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "400+ escravos",
-   "start": 322.4,
-   "end": 324.05,
-   "pos": "top-center"
+   "text": "Um dia deixa cair",
+   "start": 68.79,
+   "end": 74.18,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "ergastulum",
-   "start": 330.99,
+   "text": "8 anos",
+   "start": 77.37,
+   "end": 85.29,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Um homem a leva",
+   "start": 87.21,
+   "end": 89.8,
+   "pos": "top-left",
+   "variant": "normal"
+  },
+  {
+   "text": "uma frase que você só",
+   "start": 90.78,
+   "end": 100.85,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Fausto",
+   "start": 112.96,
+   "end": 115.52,
+   "pos": "top-right",
+   "variant": "normal"
+  },
+  {
+   "text": "Três anos mais velho",
+   "start": 116.49,
+   "end": 123.13,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "11 anos",
+   "start": 124.82,
+   "end": 129.15,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "um buraco na parede",
+   "start": 130.43,
+   "end": 133.05,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "um tempo, você acha",
+   "start": 136.28,
+   "end": 141.51,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "16 anos",
+   "start": 143.1,
+   "end": 147.21,
+   "pos": "top-left",
+   "variant": "normal"
+  },
+  {
+   "text": "Siracusa",
+   "start": 157.22,
+   "end": 162.05,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "\"sem defeitos, nunca fugiu.\"",
+   "start": 167.86,
+   "end": 174.97,
+   "pos": "top-right",
+   "variant": "highlight"
+  },
+  {
+   "text": "um boi de carga",
+   "start": 178.45,
+   "end": 182.19,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "\"idade, anel de ferro no dedo, não olha seus dentes.\"",
+   "start": 199.18,
+   "end": 203.37,
+   "pos": "top-center",
+   "variant": "highlight"
+  },
+  {
+   "text": "sete, e que seis",
+   "start": 207.85,
+   "end": 210.89,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Fausto",
+   "start": 216.13,
+   "end": 218.81,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Caio",
+   "start": 224.59,
+   "end": 226.09,
+   "pos": "top-left",
+   "variant": "normal"
+  },
+  {
+   "text": "Messina",
+   "start": 226.86,
+   "end": 236.59,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "\"vão te pôr na cozinha, perto do fogo.\"",
+   "start": 243.83,
+   "end": 247.14,
+   "pos": "top-right",
+   "variant": "highlight"
+  },
+  {
+   "text": "Uma escrava idosa",
+   "start": 251.59,
+   "end": 258.8,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Caio",
+   "start": 262.4,
+   "end": 273.07,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "\"onde ficam acorrentados os que tentaram escapar.\"",
+   "start": 283.39,
+   "end": 290.83,
+   "pos": "top-center",
+   "variant": "highlight"
+  },
+  {
+   "text": "\"sendo útil, ou sendo aquilo.\"",
+   "start": 305.54,
+   "end": 309.23,
+   "pos": "top-center",
+   "variant": "highlight"
+  },
+  {
+   "text": "Prisca",
+   "start": 312.41,
+   "end": 319.64,
+   "pos": "top-left",
+   "variant": "normal"
+  },
+  {
+   "text": "um caderno de couro",
+   "start": 325.83,
+   "end": 327.23,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Uma noite, chamam",
+   "start": 330.83,
    "end": 332.64,
-   "pos": "bottom-right"
+   "pos": "top-right",
+   "variant": "normal"
   },
   {
-   "text": "contubernium",
-   "start": 410.44,
-   "end": 412.09,
-   "pos": "top-left"
+   "text": "\"ombros largos, uns 28 anos, trabalha nas prensas de azeite.\"",
+   "start": 333.47,
+   "end": 339.63,
+   "pos": "top-center",
+   "variant": "highlight"
   },
   {
-   "text": "Públio",
-   "start": 425.33,
-   "end": 426.99,
-   "pos": "top-right"
+   "text": "dois vão dividir",
+   "start": 351.55,
+   "end": 355.96,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "Columela (agrônomo romano real)",
-   "start": 433.77,
-   "end": 435.42,
-   "pos": "bottom-left"
+   "text": "\"a lei de Roma simplesmente finge que esse laço não existe.\"",
+   "start": 362.12,
+   "end": 366.94,
+   "pos": "top-center",
+   "variant": "highlight"
   },
   {
-   "text": "Públio",
-   "start": 452.72,
-   "end": 454.37,
-   "pos": "top-center"
+   "text": "dois bois na mesma",
+   "start": 368.3,
+   "end": 374.13,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "Rufo",
-   "start": 458.3,
-   "end": 459.95,
-   "pos": "bottom-right"
+   "text": "Caio",
+   "start": 382.8,
+   "end": 384.3,
+   "pos": "top-left",
+   "variant": "normal"
   },
   {
-   "text": "Públio",
-   "start": 538.98,
-   "end": 540.63,
-   "pos": "top-left"
+   "text": "Um escravo comprado",
+   "start": 388.6,
+   "end": 390.61,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "Públio",
-   "start": 574.2,
-   "end": 575.85,
-   "pos": "top-right"
+   "text": "Um escravo nascido",
+   "start": 391.49,
+   "end": 395.47,
+   "pos": "top-right",
+   "variant": "normal"
   },
   {
-   "text": "Flávia",
-   "start": 610.6,
-   "end": 612.25,
-   "pos": "bottom-left"
+   "text": "uma mulher fértil",
+   "start": 396.69,
+   "end": 401,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "Rufo",
-   "start": 648.05,
-   "end": 649.7,
-   "pos": "top-center"
+   "text": "Caio",
+   "start": 402.28,
+   "end": 413.21,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "Rufo",
-   "start": 668.07,
-   "end": 669.72,
-   "pos": "bottom-right"
+   "text": "um bom tempo",
+   "start": 415.65,
+   "end": 417.24,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "Tito",
-   "start": 690.81,
-   "end": 692.46,
-   "pos": "top-left"
+   "text": "quatro",
+   "start": 418.04,
+   "end": 421.69,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "25 anos",
-   "start": 703.71,
-   "end": 705.36,
-   "pos": "top-right"
+   "text": "Quatro filhos vivos",
+   "start": 422.86,
+   "end": 425.77,
+   "pos": "top-left",
+   "variant": "normal"
   },
   {
-   "text": "Públio",
-   "start": 716.15,
-   "end": 717.8,
-   "pos": "bottom-left"
+   "text": "Marco",
+   "start": 434.28,
+   "end": 435.92,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "magistrado",
-   "start": 735.33,
-   "end": 736.98,
-   "pos": "top-center"
+   "text": "uma companheira",
+   "start": 447.26,
+   "end": 450.32,
+   "pos": "top-right",
+   "variant": "normal"
   },
   {
-   "text": "gorro de feltro (liberta)",
-   "start": 745.18,
-   "end": 746.83,
-   "pos": "bottom-right"
+   "text": "dois filhos a ela",
+   "start": 451.38,
+   "end": 452.68,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "imposto: 1/20 do valor",
-   "start": 752.25,
-   "end": 753.9,
-   "pos": "top-left"
+   "text": "dois quando",
+   "start": 453.18,
+   "end": 455.98,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "Públio",
-   "start": 786.15,
-   "end": 787.8,
-   "pos": "top-right"
+   "text": "Um mês, finalmente",
+   "start": 468.81,
+   "end": 470.79,
+   "pos": "top-center",
+   "variant": "normal"
   },
   {
-   "text": "anos depois",
-   "start": 794.25,
-   "end": 795.9,
-   "pos": "bottom-left"
+   "text": "\"as que nenhuma mulher da casa comenta entre si.\"",
+   "start": 471.66,
+   "end": 476.51,
+   "pos": "top-center",
+   "variant": "highlight"
   },
   {
-   "text": "Tito",
-   "start": 805.18,
-   "end": 806.04,
-   "pos": "top-center"
+   "text": "Caio",
+   "start": 477.88,
+   "end": 481.33,
+   "pos": "top-left",
+   "variant": "normal"
   },
   {
-   "text": "32 anos",
-   "start": 839.77,
-   "end": 841.42,
-   "pos": "bottom-right"
+   "text": "uma escrava não é dela",
+   "start": 484.74,
+   "end": 487.21,
+   "pos": "top-center",
+   "variant": "highlight"
+  },
+  {
+   "text": "Marco",
+   "start": 496.22,
+   "end": 499.16,
+   "pos": "top-right",
+   "variant": "normal"
+  },
+  {
+   "text": "um pedaço extra",
+   "start": 508.56,
+   "end": 514.65,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Caio",
+   "start": 526.81,
+   "end": 533.92,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "um recorte no meio",
+   "start": 537.9,
+   "end": 544.91,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Uma parteira segura",
+   "start": 546.67,
+   "end": 548.22,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Prisca",
+   "start": 549.01,
+   "end": 551.93,
+   "pos": "top-left",
+   "variant": "normal"
+  },
+  {
+   "text": "Prisca",
+   "start": 561.59,
+   "end": 565.36,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "um tempo",
+   "start": 571.61,
+   "end": 574.55,
+   "pos": "top-right",
+   "variant": "normal"
+  },
+  {
+   "text": "um instante esquece",
+   "start": 575.59,
+   "end": 580.47,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "dez meses, vêm",
+   "start": 581.85,
+   "end": 589.87,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Caio",
+   "start": 591.8,
+   "end": 599.37,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "uma festa de alguns",
+   "start": 601.37,
+   "end": 610.72,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Caio",
+   "start": 618.02,
+   "end": 621.12,
+   "pos": "top-left",
+   "variant": "normal"
+  },
+  {
+   "text": "uma noite você quase",
+   "start": 625.93,
+   "end": 628.7,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Caio",
+   "start": 639.87,
+   "end": 645.78,
+   "pos": "top-right",
+   "variant": "normal"
+  },
+  {
+   "text": "um menino",
+   "start": 647.34,
+   "end": 648.77,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "um mês, de uma febre",
+   "start": 649.27,
+   "end": 652.98,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "um menino, são",
+   "start": 658.21,
+   "end": 659.78,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "um dente de cada lado",
+   "start": 667.17,
+   "end": 668.67,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "um preço do corpo",
+   "start": 669.29,
+   "end": 673.09,
+   "pos": "top-left",
+   "variant": "normal"
+  },
+  {
+   "text": "Marco",
+   "start": 677.69,
+   "end": 680.13,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "\"à noite, faz bonequinhos de palha trançada para elas.\"",
+   "start": 681.08,
+   "end": 685.46,
+   "pos": "top-right",
+   "variant": "highlight"
+  },
+  {
+   "text": "um jeito que não",
+   "start": 686.75,
+   "end": 689.95,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "uma gravidez",
+   "start": 691.03,
+   "end": 694.21,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Caio",
+   "start": 703.17,
+   "end": 711.67,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Prisca",
+   "start": 723.86,
+   "end": 726.08,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Três dias depois",
+   "start": 732.61,
+   "end": 736.92,
+   "pos": "top-left",
+   "variant": "normal"
+  },
+  {
+   "text": "Prisca",
+   "start": 739.89,
+   "end": 742.51,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Clódia",
+   "start": 748.67,
+   "end": 750.17,
+   "pos": "top-right",
+   "variant": "normal"
+  },
+  {
+   "text": "dois anos antes",
+   "start": 750.82,
+   "end": 752.32,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "três filhos vivos",
+   "start": 753.07,
+   "end": 754.5,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "um, e sai livre",
+   "start": 755,
+   "end": 756.5,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "um recém-nascido para",
+   "start": 757,
+   "end": 765.46,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Prisca",
+   "start": 772.87,
+   "end": 775.04,
+   "pos": "top-left",
+   "variant": "normal"
+  },
+  {
+   "text": "um boato pela",
+   "start": 775.94,
+   "end": 779.96,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Clódia",
+   "start": 781.19,
+   "end": 782.83,
+   "pos": "top-right",
+   "variant": "normal"
+  },
+  {
+   "text": "Caio",
+   "start": 784.81,
+   "end": 789.6,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Clódia",
+   "start": 793.03,
+   "end": 797.19,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Clódia",
+   "start": 802.42,
+   "end": 804.78,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "três filhos dela",
+   "start": 811.68,
+   "end": 813.8,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "oito anos",
+   "start": 832.23,
+   "end": 835.18,
+   "pos": "top-left",
+   "variant": "normal"
+  },
+  {
+   "text": "Fausto",
+   "start": 836.22,
+   "end": 844.08,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Caio",
+   "start": 849.49,
+   "end": 853.58,
+   "pos": "top-right",
+   "variant": "normal"
+  },
+  {
+   "text": "um menino de oito",
+   "start": 854.82,
+   "end": 860.26,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Caio",
+   "start": 869.67,
+   "end": 874.85,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Marco",
+   "start": 892.07,
+   "end": 894.54,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "5 anos",
+   "start": 895.49,
+   "end": 903.37,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Uma noite, ao ninar",
+   "start": 905.28,
+   "end": 911.12,
+   "pos": "top-left",
+   "variant": "normal"
+  },
+  {
+   "text": "uma cantiga velha",
+   "start": 919.3,
+   "end": 921.85,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "\"la dali antes que isso aconteça.\"",
+   "start": 935.96,
+   "end": 939.77,
+   "pos": "top-right",
+   "variant": "highlight"
+  },
+  {
+   "text": "Marco",
+   "start": 940.96,
+   "end": 945,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Um homem das prensas",
+   "start": 949.86,
+   "end": 953.68,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "\"só anota.\"",
+   "start": 954.87,
+   "end": 957.25,
+   "pos": "top-center",
+   "variant": "highlight"
+  },
+  {
+   "text": "Marco",
+   "start": 958.19,
+   "end": 962.45,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Fausto",
+   "start": 982.68,
+   "end": 986.72,
+   "pos": "top-left",
+   "variant": "normal"
+  },
+  {
+   "text": "Marco",
+   "start": 987.95,
+   "end": 989.62,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "\"uma menina, depois um menino saudável.\"",
+   "start": 1001.44,
+   "end": 1005.51,
+   "pos": "top-right",
+   "variant": "highlight"
+  },
+  {
+   "text": "Três, contando o",
+   "start": 1006.75,
+   "end": 1008.5,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "30 anos",
+   "start": 1009.33,
+   "end": 1013.11,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "dois",
+   "start": 1036.94,
+   "end": 1039.77,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "uma força que não",
+   "start": 1044.18,
+   "end": 1049,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Caio",
+   "start": 1050.36,
+   "end": 1054.68,
+   "pos": "top-left",
+   "variant": "normal"
+  },
+  {
+   "text": "um menino gordo",
+   "start": 1055.96,
+   "end": 1059.93,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Caio",
+   "start": 1077.8,
+   "end": 1079.08,
+   "pos": "top-right",
+   "variant": "normal"
+  },
+  {
+   "text": "Caio",
+   "start": 1088.7,
+   "end": 1095.19,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Messina",
+   "start": 1096.85,
+   "end": 1102.11,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Um dia, um homem",
+   "start": 1110.26,
+   "end": 1114.15,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "\"um capitão de cabotagem.\"",
+   "start": 1115.35,
+   "end": 1120.95,
+   "pos": "top-center",
+   "variant": "highlight"
+  },
+  {
+   "text": "Sicília",
+   "start": 1126.98,
+   "end": 1131.27,
+   "pos": "top-left",
+   "variant": "normal"
+  },
+  {
+   "text": "Fausto",
+   "start": 1136.6,
+   "end": 1138.92,
+   "pos": "top-center",
+   "variant": "normal"
+  },
+  {
+   "text": "Caio",
+   "start": 1144.89,
+   "end": 1152.9,
+   "pos": "top-right",
+   "variant": "normal"
+  },
+  {
+   "text": "\"porque foi você quem os fez valer tanto.\"",
+   "start": 1166.51,
+   "end": 1175.1,
+   "pos": "top-center",
+   "variant": "highlight"
+  },
+  {
+   "text": "Fausto",
+   "start": 1177.13,
+   "end": 1179.96,
+   "pos": "top-center",
+   "variant": "normal"
   }
  ],
  "subscribeCues": [
   {
-   "start": 362.44,
-   "end": 375.38
+   "start": 224.49,
+   "end": 330.18
   },
   {
-   "start": 637.59,
-   "end": 647.52
+   "start": 677.59,
+   "end": 831.58
   },
   {
-   "start": 856.5,
-   "end": 867.1
+   "start": 1077.7,
+   "end": 1188.52
   }
  ]
 }
