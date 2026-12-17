@@ -11,32 +11,31 @@ export const SubscribeOverlay: React.FC<{cues: {start: number; end: number}[]}> 
   const t = frame / FPS;
   const active = cues.some((c) => t >= c.start && t < c.end);
   if (!active) return null;
-  // 17-dic: el usuario pidio arriba, no abajo. top:130 para no chocar con los bocadillos (top:18/60).
+  // 17-dic: con top:130/left:40 tapaba la cara en planos foco 'left'/'top' (fotograma real t=62s).
+  // Movido a arriba-derecha, pero en primeros planos muy cerrados seguia rozando pelo/cabeza (fotograma
+  // real t=550s/1060s) — reducido el tamaño a la mitad (sin @usuario, iconos/fuente mas chicos) para
+  // que ocupe mucho menos esquina y el roce, cuando lo hay, sea minimo.
   return (
-    <div style={{position: 'absolute', left: 40, top: 130}}>
+    <div style={{position: 'absolute', right: 24, top: 24}}>
       <div
         style={{
-          display: 'flex', alignItems: 'center', gap: 10, background: 'rgba(15,15,15,0.72)',
-          borderRadius: 40, padding: '8px 14px 8px 8px', fontFamily: 'Arial, sans-serif',
+          display: 'flex', alignItems: 'center', gap: 6, background: 'rgba(15,15,15,0.72)',
+          borderRadius: 28, padding: '5px 10px 5px 5px', fontFamily: 'Arial, sans-serif',
         }}
       >
         <div
           style={{
-            width: 48, height: 48, borderRadius: '50%', background: '#C0392B',
+            width: 28, height: 28, borderRadius: '50%', background: '#C0392B',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
-            color: '#fff', fontWeight: 900, fontSize: 22,
+            color: '#fff', fontWeight: 900, fontSize: 14,
           }}
         >
           E
         </div>
-        <div style={{display: 'flex', flexDirection: 'column', marginRight: 6}}>
-          <span style={{color: '#fff', fontWeight: 800, fontSize: 17, lineHeight: 1.1}}>Escrava na Roma</span>
-          <span style={{color: '#bbb', fontSize: 13, lineHeight: 1.1}}>@EscravaNaRoma</span>
-        </div>
-        <div style={{background: '#E8314C', color: '#fff', fontWeight: 800, fontSize: 16, padding: '8px 18px', borderRadius: 20}}>
+        <div style={{background: '#E8314C', color: '#fff', fontWeight: 800, fontSize: 12, padding: '5px 11px', borderRadius: 14}}>
           INSCREVA-SE
         </div>
-        <div style={{fontSize: 20}}>🔔</div>
+        <div style={{fontSize: 13}}>🔔</div>
       </div>
     </div>
   );

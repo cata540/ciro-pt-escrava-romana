@@ -81,7 +81,12 @@ for (const it of items) {
   const posible = ESCENAS_POSE_REPETIDA.has(it.scene);
   const flip = posible && fi % 2 === 1;
   const zoomFrom = posible ? 1.05 + 0.15 * (fi % 3) : 1.0 + 0.1 * (fi % 3);
-  const zoomTo = zoomFrom + (posible ? 0.22 + 0.08 * (fi % 2) : 0.12 + 0.04 * (fi % 2));
+  const rawDelta = posible ? 0.22 + 0.08 * (fi % 2) : 0.12 + 0.04 * (fi % 2);
+  // 17-dic: el usuario vio zooms bruscos — 49 planos duran <1.5s y comprimian el MISMO salto de zoom
+  // que uno de 10s, saliendo como un golpe de zoom en vez de un barrido suave. Limita el delta a una
+  // velocidad fija (~0.055/s), asi un plano corto apenas se mueve y uno largo conserva el barrido entero.
+  const delta = Math.min(rawDelta, 0.015 + it.dur * 0.045);
+  const zoomTo = zoomFrom + delta;
   shots.push({kind: 'img', img: `v3/${it.name}`, durSec: it.dur, focus, zoomFrom: +zoomFrom.toFixed(2), zoomTo: +zoomTo.toFixed(2), flip, startAt: it.start});
   fi++;
 
