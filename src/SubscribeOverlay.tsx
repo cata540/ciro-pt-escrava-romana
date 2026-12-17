@@ -11,8 +11,8 @@ export const SubscribeOverlay: React.FC<{cues: {start: number; end: number}[]}> 
   const t = frame / FPS;
   const active = cues.some((c) => t >= c.start && t < c.end);
   if (!active) return null;
+  // 17-dic: el usuario pidio arriba, no abajo. top:130 para no chocar con los bocadillos (top:18/60).
   return (
-    {/* 17-dic: el usuario pidio arriba, no abajo. top:130 para no chocar con los bocadillos (top:18/60). */}
     <div style={{position: 'absolute', left: 40, top: 130}}>
       <div
         style={{
